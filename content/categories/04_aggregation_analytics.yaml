@@ -1,0 +1,124 @@
+id: aggregation_analytics
+name: "Data aggregation and analytics"
+blurb: "Computing statistics and summaries over enormous datasets."
+leaves:
+  - name: "Counting occurrences"
+    algos: ["Hash maps"]
+    dim: time
+    line: "Tallying how many times each distinct key appears by accumulating counters in a hash map."
+    when: "The number of distinct keys fits in memory and you need exact counts per key."
+    kw: ["hash-based counting", "hash map aggregation", "exact frequency counting"]
+    papers:
+      - [graefe1993, 8, "Survey of query evaluation, including hash-based grouping and duplicate removal on large inputs."]
+      - [muller2015, 8, "Treats hash aggregation and sorting as one cache-efficient partitioning problem."]
+      - [cormode2005, 7, "The Count-Min sketch, the standard fallback when exact per-key counters no longer fit."]
+  - name: "Frequency distribution"
+    algos: ["Frequency counters"]
+    dim: space
+    line: "Summarising how often values occur across the whole dataset, as a histogram or as moments of the frequency vector."
+    when: "You want the shape of the distribution, such as skew or self-join size, not individual counts."
+    kw: ["frequency moments", "histogram synopsis", "frequency estimation"]
+    papers:
+      - [alon1999, 10, "Shows which frequency moments of a stream can be approximated in small space; a founding paper of streaming theory."]
+      - [charikar2004, 9, "Count Sketch: estimates item frequencies in one pass with small space."]
+      - [cormode2012, 8, "Survey of synopses for massive data: samples, histograms, wavelets and sketches."]
+  - name: "Finding most frequent elements"
+    algos: ["Heavy hitters algorithms"]
+    dim: space
+    line: "Identifying the items whose frequency exceeds a threshold using far fewer counters than distinct items."
+    when: "You need the heavy hitters of a huge key space and cannot afford a counter per key."
+    kw: ["heavy hitters", "frequent items", "Space-Saving algorithm"]
+    papers:
+      - [misra1982, 10, "The Misra-Gries algorithm: finds every item above a frequency threshold with a bounded set of counters."]
+      - [metwally2005, 10, "Space-Saving: tracks frequent and top-k elements with a fixed number of counters."]
+      - [cormode2008, 9, "Experimental comparison of counter-based and sketch-based frequent-item algorithms."]
+  - name: "Calculating averages"
+    algos: ["Running aggregation"]
+    dim: throughput
+    line: "Maintaining means and variances incrementally, or estimating them early from a sample, instead of rescanning the data."
+    when: "An average must stay current as rows arrive, or be reported before the full scan completes."
+    kw: ["running mean", "online aggregation", "approximate query processing"]
+    papers:
+      - [welford1962, 9, "Gives the one-pass update for mean and corrected sum of squares used in running statistics."]
+      - [hellerstein1997, 9, "Online aggregation: reports a running estimate with confidence intervals while the query executes."]
+      - [blinkdb2013, 8, "BlinkDB: answers aggregate queries from samples within a stated error or response-time bound."]
+  - name: "Calculating sums"
+    algos: ["Prefix sums"]
+    dim: time
+    line: "Precomputing cumulative totals so the sum over any contiguous range is a subtraction of two stored values."
+    when: "Many range-sum queries hit data that changes rarely."
+    kw: ["prefix sums", "cumulative sum", "parallel prefix"]
+    papers:
+      - [ladner1980, 9, "Shows prefix computations can be done by circuits of logarithmic depth and linear size."]
+      - [ho1997, 8, "Applies prefix sums to OLAP cubes so range-sum queries take constant time."]
+      - [kahan1965, 8, "Compensated summation, which limits the rounding error accumulated in long floating-point sums."]
+  - name: "Range aggregation"
+    algos: ["Fenwick tree", "Segment tree"]
+    dim: time
+    line: "Answering sum, min or max over an arbitrary index range while the underlying values keep changing."
+    when: "Both updates and range queries are frequent, so plain prefix sums would be rebuilt too often."
+    kw: ["Fenwick tree", "segment tree", "dynamic range query"]
+    papers:
+      - [fenwick1994, 10, "Introduces the binary indexed (Fenwick) tree for cumulative frequencies with logarithmic update and query."]
+      - [bentley1980, 8, "Multidimensional divide-and-conquer, the technique behind range trees and related range-query structures."]
+      - [chazelle1988, 8, "A functional approach to range-searching structures that reduces their space."]
+  - name: "Distinct element counting"
+    algos: ["HyperLogLog"]
+    dim: accuracy
+    line: "Estimating how many different values a dataset contains from a tiny fixed-size sketch."
+    when: "You need count-distinct over billions of rows and an error of a few percent is acceptable."
+    kw: ["cardinality estimation", "count distinct", "HyperLogLog sketch"]
+    papers:
+      - [flajolet2007, 10, "Introduces HyperLogLog, estimating cardinality from the maximum leading-zero runs across registers."]
+      - [flajolet1985, 9, "Probabilistic counting: the bit-pattern idea from which later cardinality sketches descend."]
+      - [heule2013, 9, "Engineering refinements to HyperLogLog (bias correction, sparse encoding) for production use."]
+  - name: "Approximate quantiles"
+    algos: ["t-digest", "KLL sketch"]
+    dim: accuracy
+    line: "Estimating percentiles of a huge dataset from a compact summary with a known rank or relative error."
+    when: "Exact percentiles would require a full sort and a bounded-error answer is enough."
+    kw: ["quantile sketch", "percentile estimation", "rank error summary"]
+    papers:
+      - [karnin2016, 10, "The KLL sketch, with optimal space for additive rank-error quantile estimation."]
+      - [dunning2021, 10, "Describes the t-digest, which clusters values so tail quantiles are estimated most accurately."]
+      - [greenwald2001, 9, "The Greenwald-Khanna summary: deterministic quantiles with guaranteed rank error."]
+  - name: "Median calculation"
+    algos: ["Two heaps"]
+    dim: time
+    line: "Maintaining the exact middle value of a growing collection, classically with a max-heap and a min-heap."
+    when: "The exact median must be available after every insertion and all values can be kept."
+    kw: ["running median", "selection algorithm", "median maintenance"]
+    papers:
+      - [blum1973, 9, "The median-of-medians algorithm: exact median selection in worst-case linear time."]
+      - [munro1980, 8, "Shows how much storage exact selection needs when the data may only be read in a few passes."]
+      - [floyd1975, 8, "Randomised selection with a near-minimal expected number of comparisons."]
+  - name: "Group-by operations"
+    algos: ["Hash aggregation"]
+    dim: time
+    line: "Partitioning rows by grouping key and computing an aggregate per group, usually with a hash table of running states."
+    when: "A query aggregates per key and the number of groups is large but each group's state is small."
+    kw: ["hash aggregation", "group-by operator", "grouping and aggregation"]
+    papers:
+      - [graefe1993, 9, "Describes sort-based and hash-based aggregation and when each wins."]
+      - [muller2015, 9, "Shows hashing and sorting for aggregation are equivalent in cache complexity and gives a hybrid operator."]
+      - [larson2002, 8, "Partial pre-aggregation: collapses groups early to cut the input to later joins and aggregation."]
+  - name: "Real-time statistics"
+    algos: ["Streaming algorithms"]
+    dim: throughput
+    line: "Keeping summary statistics up to date as data flows past, in one pass and sublinear memory."
+    when: "Dashboards or alerts need statistics on data that is never stored in full."
+    kw: ["data stream algorithms", "one-pass statistics", "mergeable summaries"]
+    papers:
+      - [muthukrishnan2005, 10, "Monograph on the data-stream model: its algorithms, lower bounds and applications."]
+      - [babcock2002, 9, "Lays out the models and research issues of data stream management systems."]
+      - [agarwal2013, 8, "Defines mergeable summaries, so partial statistics from many machines combine without losing accuracy."]
+  - name: "Multi-dimensional aggregation"
+    algos: ["Data cubes", "Multidimensional indexes"]
+    dim: time
+    line: "Precomputing aggregates across combinations of dimensions so slice-and-dice queries avoid rescanning facts."
+    when: "Analysts group the same fact table by many different dimension subsets."
+    kw: ["data cube", "OLAP aggregation", "view materialization lattice"]
+    papers:
+      - [gray1997, 10, "Introduces the CUBE operator, generalising group-by to all combinations of dimensions."]
+      - [harinarayan1996, 9, "A greedy algorithm for choosing which cube views to materialise under a space budget."]
+      - [ho1997, 8, "Prefix-sum cubes for fast range aggregation over OLAP dimensions."]

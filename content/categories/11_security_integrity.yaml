@@ -1,0 +1,84 @@
+id: security_integrity
+name: "Data security and integrity"
+blurb: "Algorithms and data structures that improve the reliability and integrity of massive data systems."
+leaves:
+  - name: "Detecting corrupted records"
+    algos: ["Checksums"]
+    dim: accuracy
+    line: "Catching records that were silently altered by faulty disks, memory or networks."
+    when: "Hardware is assumed fallible and each read should prove the data is what was written."
+    kw: ["silent data corruption", "storage checksums", "bit rot detection"]
+    papers:
+      - [bairavasundaram2008, 9, "Large field study of checksum mismatches and other corruption across production storage systems."]
+      - [stone2000, 8, "Traces real packets whose CRC and TCP checksum disagree, and what causes the errors."]
+      - [schroeder2009, 8, "Field study of memory errors across a large server fleet."]
+  - name: "Data integrity verification"
+    algos: ["Merkle trees"]
+    dim: accuracy
+    line: "Proving that a large dataset is unmodified by checking one root hash derived from all of its parts."
+    when: "You must verify integrity of big data, or of one piece of it, against a small trusted digest."
+    kw: ["Merkle tree", "hash tree verification", "authenticated data structure"]
+    papers:
+      - [merkle1988, 10, "The paper in which the hash tree is used to authenticate many values under one root."]
+      - [merkle1980, 9, "Earlier presentation of tree authentication for public-key protocols."]
+      - [ateniese2007, 8, "Provable data possession: a client checks that a server still holds its data without retrieving it."]
+  - name: "Secure data fingerprinting"
+    algos: ["Cryptographic hashing"]
+    dim: accuracy
+    line: "Deriving a short digest that identifies data and cannot feasibly be forged or collided."
+    when: "The fingerprint must hold up against an adversary, not just against accidents."
+    kw: ["cryptographic hash function", "collision resistance", "message digest"]
+    papers:
+      - [rogaway2004, 9, "Defines and relates collision, preimage and second-preimage resistance."]
+      - [damgard1990, 9, "Shows how to build a collision-resistant hash from a compression function (Merkle-Damgård)."]
+      - [wang2005, 8, "Demonstrates practical collisions for MD5."]
+  - name: "Verifying large datasets"
+    algos: ["Merkle proofs"]
+    dim: io
+    line: "Checking that one item belongs to a committed dataset using a logarithmic-size proof instead of the whole set."
+    when: "A verifier holds only a root digest and cannot download everything."
+    kw: ["Merkle inclusion proof", "proof of retrievability", "verifiable log"]
+    papers:
+      - [laurie2014, 9, "Certificate Transparency: append-only Merkle logs with inclusion and consistency proofs."]
+      - [juels2007, 9, "Proofs of retrievability: compact checks that an archive still stores a large file intact."]
+      - [ateniese2007, 9, "Sampling-based possession proofs with constant-size responses."]
+  - name: "Detecting unauthorized modifications"
+    algos: ["Digital signatures"]
+    dim: accuracy
+    line: "Binding data to its author so that any later change by anyone else is detectable."
+    when: "Integrity must be verifiable by third parties who share no secret with the writer."
+    kw: ["digital signature", "public-key authentication", "tamper evidence"]
+    papers:
+      - [rivest1978, 10, "RSA: the first practical public-key scheme for encryption and digital signatures."]
+      - [diffie1976, 9, "Introduces public-key cryptography and the concept of digital signatures."]
+      - [johnson2001, 8, "Describes the elliptic-curve digital signature algorithm, ECDSA."]
+  - name: "Efficient integrity verification"
+    algos: ["Hash trees"]
+    dim: time
+    line: "Keeping verification cheap as data changes by re-hashing only the path from a changed block to the root."
+    when: "Verified data is updated or queried often and full re-hashing would be prohibitive."
+    kw: ["authenticated index", "Merkle B-tree", "query result verification"]
+    papers:
+      - [li2006, 9, "Dynamic authenticated index structures: Merkle-style B-trees for verifiable query results."]
+      - [mykletun2006, 9, "Authenticity and integrity of query replies from outsourced databases."]
+      - [merkle1988, 8, "The hash tree on which authenticated indexes are built."]
+  - name: "Secure distributed consensus"
+    algos: ["Byzantine fault-tolerant algorithms"]
+    dim: scale
+    line: "Reaching agreement among replicas even when some of them lie or behave arbitrarily."
+    when: "Participants may be compromised, not merely crashed."
+    kw: ["Byzantine fault tolerance", "PBFT", "BFT consensus"]
+    papers:
+      - [lamport1982, 10, "Formulates the Byzantine generals problem and its bound of more than two-thirds loyal participants."]
+      - [castro2002, 10, "Practical Byzantine fault tolerance, with proactive recovery of replicas."]
+      - [yin2019, 9, "HotStuff: BFT consensus with linear communication per view change."]
+  - name: "Data consistency checking"
+    algos: ["Version vectors"]
+    dim: accuracy
+    line: "Detecting when replicas have diverged by comparing compact per-replica update counters."
+    when: "Copies are updated independently and must be reconciled or flagged as conflicting."
+    kw: ["version vectors", "conflict detection", "replica reconciliation"]
+    papers:
+      - [parker1983, 10, "Introduces version vectors for detecting mutually inconsistent replicas."]
+      - [shapiro2011, 8, "Conflict-free replicated data types, which converge without coordination."]
+      - [decandia2007, 8, "Dynamo: vector clocks, Merkle-tree anti-entropy and read repair in a production store."]

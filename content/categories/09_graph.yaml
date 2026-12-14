@@ -1,0 +1,120 @@
+id: graph
+name: "Graph processing and network analytics"
+blurb: "Processing massive interconnected datasets such as social networks, transportation networks, and communication networks."
+leaves:
+  - name: "Finding shortest paths"
+    algos: ["Dijkstra", "Bellman-Ford"]
+    dim: time
+    line: "Computing minimum-cost routes between nodes of a weighted graph."
+    when: "The question is the cheapest or fastest way from A to B."
+    kw: ["shortest path algorithm", "route planning", "single-source shortest paths"]
+    papers:
+      - [dijkstra1959, 10, "Dijkstra's algorithm for shortest paths with non-negative edge weights."]
+      - [bellman1958, 10, "The relaxation method for shortest paths that also handles negative weights (Bellman-Ford)."]
+      - [geisberger2008, 9, "Contraction hierarchies: preprocessing that makes road-network queries orders of magnitude faster."]
+  - name: "Finding connected components"
+    algos: ["Union-Find"]
+    dim: time
+    line: "Grouping nodes into sets that are mutually reachable, typically with a disjoint-set forest."
+    when: "You need to know which nodes belong together, or whether two nodes are linked at all."
+    kw: ["union-find", "disjoint-set forest", "connected components"]
+    papers:
+      - [tarjan1975, 10, "Proves the near-constant inverse-Ackermann bound for union-find with path compression."]
+      - [galler1964, 10, "Introduces the disjoint-set forest for maintaining equivalence classes."]
+      - [hopcroft1973, 8, "Linear-time depth-first algorithms for connected and biconnected components."]
+  - name: "Detecting communities"
+    algos: ["Louvain algorithm"]
+    dim: scale
+    line: "Partitioning a network into groups of nodes that are more densely connected to each other than to the rest."
+    when: "You look for clusters in a network with no predefined group labels."
+    kw: ["community detection", "modularity optimization", "Louvain method"]
+    papers:
+      - [blondel2008, 10, "The Louvain method: greedy multilevel modularity optimisation that scales to very large networks."]
+      - [traag2019, 9, "The Leiden algorithm, which repairs badly connected communities that Louvain can produce."]
+      - [girvan2002, 9, "Formulates community structure in networks and detects it by removing high-betweenness edges."]
+  - name: "Finding influential nodes"
+    algos: ["PageRank"]
+    dim: scale
+    line: "Scoring nodes by their structural importance, where a link from an important node counts for more."
+    when: "You rank pages, accounts or entities by position in the link structure rather than by content."
+    kw: ["PageRank", "link analysis", "node centrality ranking"]
+    papers:
+      - [brin1998, 10, "Presents PageRank as the link-based ranking at the core of the original Google search engine."]
+      - [kleinberg1999, 9, "HITS: hubs and authorities computed from the link structure around a query."]
+      - [haveliwala2002, 8, "Topic-sensitive PageRank: biased rank vectors precomputed per topic."]
+  - name: "Detecting cycles"
+    algos: ["DFS"]
+    dim: time
+    line: "Determining whether a directed graph contains a cycle, and listing cycles when it does."
+    when: "Dependencies, transactions or references must be acyclic, or the loops are themselves the signal."
+    kw: ["cycle detection", "back edge detection", "elementary circuits"]
+    papers:
+      - [tarjan1972, 9, "Depth-first search as a linear-time tool; back edges found by DFS reveal cycles."]
+      - [johnson1975, 9, "Enumerates all elementary circuits of a directed graph with bounded time per circuit."]
+  - name: "Finding strongly connected components"
+    algos: ["Tarjan", "Kosaraju"]
+    dim: time
+    line: "Decomposing a directed graph into maximal sets of nodes that can all reach one another."
+    when: "You need the cyclic cores of a directed graph, or its condensation into a DAG."
+    kw: ["strongly connected components", "Tarjan SCC", "graph condensation"]
+    papers:
+      - [tarjan1972, 10, "Tarjan's single-pass, linear-time algorithm for strongly connected components."]
+      - [sharir1981, 10, "The two-pass strong-connectivity algorithm (Kosaraju-Sharir) and its use in data-flow analysis."]
+  - name: "Finding minimum spanning trees"
+    algos: ["Kruskal", "Prim"]
+    dim: time
+    line: "Selecting the cheapest set of edges that connects every node of a weighted graph."
+    when: "You design a minimum-cost backbone or need the spanning tree as a step in clustering."
+    kw: ["minimum spanning tree", "Kruskal algorithm", "Prim algorithm"]
+    papers:
+      - [kruskal1956, 10, "Kruskal's algorithm: add edges in increasing weight order, skipping those that close a cycle."]
+      - [prim1957, 10, "Prim's algorithm: grow one tree by repeatedly attaching the nearest outside node."]
+      - [karger1995, 8, "A randomised algorithm that finds minimum spanning trees in expected linear time."]
+  - name: "Graph traversal"
+    algos: ["BFS", "DFS"]
+    dim: time
+    line: "Visiting every node reachable from a start node in breadth-first or depth-first order."
+    when: "Reachability, levels or a visiting order is the primitive the rest of the analysis needs."
+    kw: ["breadth-first search", "depth-first search", "parallel graph traversal"]
+    papers:
+      - [beamer2012, 9, "Direction-optimising BFS, switching between top-down and bottom-up steps on low-diameter graphs."]
+      - [tarjan1972, 9, "Establishes depth-first search as the basis for linear-time graph algorithms."]
+      - [hopcroft1973, 8, "Efficient depth-first graph manipulation algorithms with adjacency-list structures."]
+  - name: "Graph pattern matching"
+    algos: ["Subgraph isomorphism"]
+    dim: time
+    line: "Finding every occurrence of a small query graph inside a large data graph."
+    when: "The query is a structural shape and the match must respect it exactly."
+    kw: ["subgraph isomorphism", "subgraph matching", "graph query processing"]
+    papers:
+      - [ullmann1976, 10, "Ullmann's backtracking algorithm with refinement for subgraph isomorphism."]
+      - [cordella2004, 10, "VF2: a state-space matching algorithm practical for large graphs."]
+  - name: "Finding network anomalies"
+    algos: ["Graph analytics"]
+    dim: accuracy
+    line: "Spotting nodes, edges or subgraphs whose connectivity deviates from the rest of the network."
+    when: "Fraud rings, intrusions or bots show up in who connects to whom rather than in any single record."
+    kw: ["graph anomaly detection", "network outliers", "fraud ring detection"]
+    papers:
+      - [akoglu2015, 10, "Survey of anomaly detection in static, dynamic and attributed graphs."]
+      - [noble2003, 9, "Early graph-based anomaly detection using substructure regularity."]
+  - name: "Large graph storage"
+    algos: ["Compressed sparse row (CSR)"]
+    dim: space
+    line: "Storing billions of edges compactly while keeping neighbour iteration fast."
+    when: "The edge list will not fit in memory as pointers or objects."
+    kw: ["compressed sparse row", "graph compression", "adjacency representation"]
+    papers:
+      - [boldi2004, 9, "WebGraph: compression techniques that store web graphs in a few bits per link."]
+      - [shun2013, 8, "Ligra: a shared-memory graph framework over compact adjacency arrays."]
+      - [buluc2009, 7, "Compressed sparse blocks, a sparse-matrix layout usable for both a matrix and its transpose."]
+  - name: "Distributed graph computation"
+    algos: ["Pregel-style algorithms"]
+    dim: scale
+    line: "Running iterative graph algorithms across a cluster with vertices exchanging messages in synchronised rounds."
+    when: "The graph exceeds a single machine and the algorithm is naturally iterative per vertex."
+    kw: ["vertex-centric computation", "bulk synchronous parallel", "distributed graph engine"]
+    papers:
+      - [malewicz2010, 10, "Pregel: the vertex-centric, superstep-based model for large-scale graph processing."]
+      - [low2012, 9, "Distributed GraphLab: asynchronous graph-parallel computation with consistency guarantees."]
+      - [valiant1990, 8, "The bulk-synchronous parallel model that Pregel's supersteps follow."]

@@ -1,0 +1,5800 @@
+{
+ "resolved_at": "2026-12-08T18:31:50.912673+00:00",
+ "registry": "crossref",
+ "papers": {
+  "bayer1972": {
+   "title": "Organization and Maintenance of Large Ordered Indexes",
+   "authors": [
+    "R. Bayer",
+    "E. M. McCreight"
+   ],
+   "year": 1972,
+   "venue": "Pioneers and Their Contributions to Software Engineering",
+   "doi": "10.1007/978-3-642-48354-7_3",
+   "citation_count": 6,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "comer1979": {
+   "title": "Ubiquitous B-Tree",
+   "authors": [
+    "Douglas Comer"
+   ],
+   "year": 1979,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/356770.356776",
+   "citation_count": 1321,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "graefe2011": {
+   "title": "Modern B-Tree Techniques",
+   "authors": [
+    "Goetz Graefe"
+   ],
+   "year": 2010,
+   "venue": "",
+   "doi": "10.1561/9781601984838",
+   "citation_count": 0,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "oneil1996": {
+   "title": "The log-structured merge-tree (LSM-tree)",
+   "authors": [
+    "Patrick O’Neil",
+    "Edward Cheng",
+    "Dieter Gawlick",
+    "Elizabeth O’Neil"
+   ],
+   "year": 1996,
+   "venue": "Acta Informatica",
+   "doi": "10.1007/s002360050048",
+   "citation_count": 1108,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "luo2020": {
+   "title": "LSM-based storage techniques: a survey",
+   "authors": [
+    "Chen Luo",
+    "Michael J. Carey"
+   ],
+   "year": 2019,
+   "venue": "The VLDB Journal",
+   "doi": "10.1007/s00778-019-00555-y",
+   "citation_count": 192,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "dayan2017": {
+   "title": "Monkey: Optimal Navigable Key-Value Store",
+   "authors": [
+    "Niv Dayan",
+    "Manos Athanassoulis",
+    "Stratos Idreos"
+   ],
+   "year": 2017,
+   "venue": "Proceedings of the 2017 ACM International Conference on Management of Data",
+   "doi": "10.1145/3035918.3064054",
+   "citation_count": 222,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "chang2008": {
+   "title": "Bigtable: A Distributed Storage System for Structured Data",
+   "authors": [
+    "Fay Chang",
+    "Jeffrey Dean",
+    "Sanjay Ghemawat",
+    "Wilson C. Hsieh",
+    "Deborah A. Wallach",
+    "Mike Burrows",
+    "Tushar Chandra",
+    "Andrew Fikes",
+    "Robert E. Gruber"
+   ],
+   "year": 2008,
+   "venue": "ACM Transactions on Computer Systems",
+   "doi": "10.1145/1365815.1365816",
+   "citation_count": 2250,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "knowlton1965": {
+   "title": "A fast storage allocator",
+   "authors": [
+    "Kenneth C. Knowlton"
+   ],
+   "year": 1965,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/365628.365655",
+   "citation_count": 229,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "wilson1995": {
+   "title": "Dynamic storage allocation: A survey and critical review",
+   "authors": [
+    "Paul R. Wilson",
+    "Mark S. Johnstone",
+    "Michael Neely",
+    "David Boles"
+   ],
+   "year": 1995,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/3-540-60368-9_19",
+   "citation_count": 205,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "berger2000": {
+   "title": "Hoard: a scalable memory allocator for multithreaded applications",
+   "authors": [
+    "Emery D. Berger",
+    "Kathryn S. McKinley",
+    "Robert D. Blumofe",
+    "Paul R. Wilson"
+   ],
+   "year": 2000,
+   "venue": "ACM SIGPLAN Notices",
+   "doi": "10.1145/356989.357000",
+   "citation_count": 124,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "jacobson1989": {
+   "title": "Space-efficient static trees and graphs",
+   "authors": [
+    "G. Jacobson"
+   ],
+   "year": 1989,
+   "venue": "30th Annual Symposium on Foundations of Computer Science",
+   "doi": "10.1109/sfcs.1989.63533",
+   "citation_count": 433,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "navarro2007": {
+   "title": "Compressed full-text indexes",
+   "authors": [
+    "Gonzalo Navarro",
+    "Veli Mäkinen"
+   ],
+   "year": 2007,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/1216370.1216372",
+   "citation_count": 531,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "muthitacharoen2001": {
+   "title": "A low-bandwidth network file system",
+   "authors": [
+    "Athicha Muthitacharoen",
+    "Benjie Chen",
+    "David Mazières"
+   ],
+   "year": 2001,
+   "venue": "Proceedings of the eighteenth ACM symposium on Operating systems principles - SOSP '01",
+   "doi": "10.1145/502051.502052",
+   "citation_count": 21,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "xia2016": {
+   "title": "A Comprehensive Study of the Past, Present, and Future of Data Deduplication",
+   "authors": [
+    "Wen Xia",
+    "Hong Jiang",
+    "Dan Feng",
+    "Fred Douglis",
+    "Philip Shilane",
+    "Yu Hua",
+    "Min Fu",
+    "Yucheng Zhang",
+    "Yukun Zhou"
+   ],
+   "year": 2016,
+   "venue": "Proceedings of the IEEE",
+   "doi": "10.1109/jproc.2016.2571298",
+   "citation_count": 301,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "meyer2012": {
+   "title": "A study of practical deduplication",
+   "authors": [
+    "Dutch T. Meyer",
+    "William J. Bolosky"
+   ],
+   "year": 2012,
+   "venue": "ACM Transactions on Storage",
+   "doi": "10.1145/2078861.2078864",
+   "citation_count": 325,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bhagwat2009": {
+   "title": "Extreme Binning: Scalable, parallel deduplication for chunk-based file backup",
+   "authors": [
+    "D. Bhagwat",
+    "K. Eshghi",
+    "D.D.E. Long",
+    "M. Lillibridge"
+   ],
+   "year": 2009,
+   "venue": "2009 IEEE International Symposium on Modeling, Analysis & Simulation of Computer and Telecommunication Systems",
+   "doi": "10.1109/mascot.2009.5366623",
+   "citation_count": 228,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "huffman1952": {
+   "title": "A Method for the Construction of Minimum-Redundancy Codes",
+   "authors": [
+    "David Huffman"
+   ],
+   "year": 1952,
+   "venue": "Proceedings of the IRE",
+   "doi": "10.1109/jrproc.1952.273898",
+   "citation_count": 4293,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ziv1977": {
+   "title": "A universal algorithm for sequential data compression",
+   "authors": [
+    "J. Ziv",
+    "A. Lempel"
+   ],
+   "year": 1977,
+   "venue": "IEEE Transactions on Information Theory",
+   "doi": "10.1109/tit.1977.1055714",
+   "citation_count": 3807,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ziv1978": {
+   "title": "Compression of individual sequences via variable-rate coding",
+   "authors": [
+    "J. Ziv",
+    "A. Lempel"
+   ],
+   "year": 1978,
+   "venue": "IEEE Transactions on Information Theory",
+   "doi": "10.1109/tit.1978.1055934",
+   "citation_count": 2466,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "welch1984": {
+   "title": "A Technique for High-Performance Data Compression",
+   "authors": [
+    "Welch"
+   ],
+   "year": 1984,
+   "venue": "Computer",
+   "doi": "10.1109/mc.1984.1659158",
+   "citation_count": 1490,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "golomb1966": {
+   "title": "Run-length encodings (Corresp.)",
+   "authors": [
+    "S. Golomb"
+   ],
+   "year": 1966,
+   "venue": "IEEE Transactions on Information Theory",
+   "doi": "10.1109/tit.1966.1053907",
+   "citation_count": 942,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "shannon1948": {
+   "title": "A Mathematical Theory of Communication",
+   "authors": [
+    "C. E. Shannon"
+   ],
+   "year": 1948,
+   "venue": "Bell System Technical Journal",
+   "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+   "citation_count": 57204,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "witten1987": {
+   "title": "Arithmetic coding for data compression",
+   "authors": [
+    "Ian H. Witten",
+    "Radford M. Neal",
+    "John G. Cleary"
+   ],
+   "year": 1987,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/214762.214771",
+   "citation_count": 2055,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "fagin1979": {
+   "title": "Extendible hashing—a fast access method for dynamic files",
+   "authors": [
+    "Ronald Fagin",
+    "Jurg Nievergelt",
+    "Nicholas Pippenger",
+    "H. Raymond Strong"
+   ],
+   "year": 1979,
+   "venue": "ACM Transactions on Database Systems",
+   "doi": "10.1145/320083.320092",
+   "citation_count": 463,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "pagh2004": {
+   "title": "Cuckoo hashing",
+   "authors": [
+    "Rasmus Pagh",
+    "Flemming Friche Rodler"
+   ],
+   "year": 2004,
+   "venue": "Journal of Algorithms",
+   "doi": "10.1016/j.jalgor.2003.12.002",
+   "citation_count": 834,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "carter1979": {
+   "title": "Universal classes of hash functions",
+   "authors": [
+    "J.Lawrence Carter",
+    "Mark N. Wegman"
+   ],
+   "year": 1979,
+   "venue": "Journal of Computer and System Sciences",
+   "doi": "10.1016/0022-0000(79)90044-8",
+   "citation_count": 1564,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "fredman1984": {
+   "title": "Storing a Sparse Table with 0 (1) Worst Case Access Time",
+   "authors": [
+    "Michael L. Fredman",
+    "János Komlós",
+    "Endre Szemerédi"
+   ],
+   "year": 1984,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/828.1884",
+   "citation_count": 539,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "oneil1997": {
+   "title": "Improved query performance with variant indexes",
+   "authors": [
+    "Patrick O'Neil",
+    "Dallan Quass"
+   ],
+   "year": 1997,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/253262.253268",
+   "citation_count": 111,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "chan1998": {
+   "title": "Bitmap index design and evaluation",
+   "authors": [
+    "Chee-Yong Chan",
+    "Yannis E. Ioannidis"
+   ],
+   "year": 1998,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/276305.276336",
+   "citation_count": 74,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "chambi2016": {
+   "title": "Better bitmap performance with Roaring bitmaps",
+   "authors": [
+    "Samy Chambi",
+    "Daniel Lemire",
+    "Owen Kaser",
+    "Robert Godin"
+   ],
+   "year": 2015,
+   "venue": "Software: Practice and Experience",
+   "doi": "10.1002/spe.2325",
+   "citation_count": 119,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "aggarwal1988": {
+   "title": "The input/output complexity of sorting and related problems",
+   "authors": [
+    "Alok Aggarwal",
+    "Jeffrey,S. Vitter"
+   ],
+   "year": 1988,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/48529.48535",
+   "citation_count": 835,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "vitter2001": {
+   "title": "External memory algorithms and data structures: dealing with massive data",
+   "authors": [
+    "Jeffrey Scott Vitter"
+   ],
+   "year": 2001,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/384192.384193",
+   "citation_count": 410,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "arge2003": {
+   "title": "The Buffer Tree: A Technique for Designing Batched External Data Structures",
+   "authors": [
+    "Lars Arge"
+   ],
+   "year": 2003,
+   "venue": "Algorithmica",
+   "doi": "10.1007/s00453-003-1021-x",
+   "citation_count": 119,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "frigo1999": {
+   "title": "Cache-oblivious algorithms",
+   "authors": [
+    "M. Frigo",
+    "C.E. Leiserson",
+    "H. Prokop",
+    "S. Ramachandran"
+   ],
+   "year": 1999,
+   "venue": "40th Annual Symposium on Foundations of Computer Science (Cat. No.99CB37039)",
+   "doi": "10.1109/sffcs.1999.814600",
+   "citation_count": 367,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "megiddo2004": {
+   "title": "Outperforming LRU with an adaptive replacement cache algorithm",
+   "authors": [
+    "N. Megiddo",
+    "D.S. Modha"
+   ],
+   "year": 2004,
+   "venue": "Computer",
+   "doi": "10.1109/mc.2004.1297303",
+   "citation_count": 164,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "oneil1993": {
+   "title": "The LRU-K page replacement algorithm for database disk buffering",
+   "authors": [
+    "Elizabeth J. O'Neil",
+    "Patrick E. O'Neil",
+    "Gerhard Weikum"
+   ],
+   "year": 1993,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/170036.170081",
+   "citation_count": 320,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "belady1966": {
+   "title": "A study of replacement algorithms for a virtual-storage computer",
+   "authors": [
+    "L. A. Belady"
+   ],
+   "year": 1966,
+   "venue": "IBM Systems Journal",
+   "doi": "10.1147/sj.52.0078",
+   "citation_count": 1189,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "sleator1985": {
+   "title": "Amortized efficiency of list update and paging rules",
+   "authors": [
+    "Daniel D. Sleator",
+    "Robert E. Tarjan"
+   ],
+   "year": 1985,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/2786.2793",
+   "citation_count": 1585,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "einziger2017": {
+   "title": "TinyLFU: A Highly Efficient Cache Admission Policy",
+   "authors": [
+    "Gil Einziger",
+    "Roy Friedman",
+    "Ben Manes"
+   ],
+   "year": 2017,
+   "venue": "ACM Transactions on Storage",
+   "doi": "10.1145/3149371",
+   "citation_count": 154,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "bloom1970": {
+   "title": "Space/time trade-offs in hash coding with allowable errors",
+   "authors": [
+    "Burton H. Bloom"
+   ],
+   "year": 1970,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/362686.362692",
+   "citation_count": 5785,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "fan2014": {
+   "title": "Cuckoo Filter: Practically Better Than Bloom",
+   "authors": [
+    "Bin Fan",
+    "Dave G. Andersen",
+    "Michael Kaminsky",
+    "Michael D. Mitzenmacher"
+   ],
+   "year": 2014,
+   "venue": "Proceedings of the 10th ACM International on Conference on emerging Networking Experiments and Technologies",
+   "doi": "10.1145/2674005.2674994",
+   "citation_count": 677,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "broder2004": {
+   "title": "Network Applications of Bloom Filters: A Survey",
+   "authors": [
+    "Andrei Broder",
+    "Michael Mitzenmacher"
+   ],
+   "year": 2004,
+   "venue": "Internet Mathematics",
+   "doi": "10.1080/15427951.2004.10129096",
+   "citation_count": 1306,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "fan2000": {
+   "title": "Summary cache: a scalable wide-area Web cache sharing protocol",
+   "authors": [
+    "Li Fan",
+    "Pei Cao",
+    "J. Almeida",
+    "A.Z. Broder"
+   ],
+   "year": 2000,
+   "venue": "IEEE/ACM Transactions on Networking",
+   "doi": "10.1109/90.851975",
+   "citation_count": 1222,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "putze2009": {
+   "title": "Cache-, hash-, and space-efficient bloom filters",
+   "authors": [
+    "Felix Putze",
+    "Peter Sanders",
+    "Johannes Singler"
+   ],
+   "year": 2009,
+   "venue": "ACM Journal of Experimental Algorithmics",
+   "doi": "10.1145/1498698.1594230",
+   "citation_count": 66,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "lang2019": {
+   "title": "Performance-optimal filtering: Bloom overtakes Cuckoo at high throughput",
+   "authors": [
+    "Harald Lang",
+    "Thomas Neumann",
+    "Alfons Kemper",
+    "Peter Boncz"
+   ],
+   "year": 2019,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/3303753.3303757",
+   "citation_count": 45,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "kraska2018": {
+   "title": "The Case for Learned Index Structures",
+   "authors": [
+    "Tim Kraska",
+    "Alex Beutel",
+    "Ed H. Chi",
+    "Jeffrey Dean",
+    "Neoklis Polyzotis"
+   ],
+   "year": 2018,
+   "venue": "Proceedings of the 2018 International Conference on Management of Data",
+   "doi": "10.1145/3183713.3196909",
+   "citation_count": 732,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "khuong2017": {
+   "title": "Array Layouts for Comparison-Based Searching",
+   "authors": [
+    "Paul-Virak Khuong",
+    "Pat Morin"
+   ],
+   "year": 2017,
+   "venue": "ACM Journal of Experimental Algorithmics",
+   "doi": "10.1145/3053370",
+   "citation_count": 23,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "fredkin1960": {
+   "title": "Trie memory",
+   "authors": [
+    "Edward Fredkin"
+   ],
+   "year": 1960,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/367390.367400",
+   "citation_count": 760,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "morrison1968": {
+   "title": "PATRICIA—Practical Algorithm To Retrieve Information Coded in Alphanumeric",
+   "authors": [
+    "Donald R. Morrison"
+   ],
+   "year": 1968,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/321479.321481",
+   "citation_count": 640,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "leis2013": {
+   "title": "The adaptive radix tree: ARTful indexing for main-memory databases",
+   "authors": [
+    "V. Leis",
+    "Alfons Kemper",
+    "T. Neumann"
+   ],
+   "year": 2013,
+   "venue": "2013 IEEE 29th International Conference on Data Engineering (ICDE)",
+   "doi": "10.1109/icde.2013.6544812",
+   "citation_count": 332,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "zobel2006": {
+   "title": "Inverted files for text search engines",
+   "authors": [
+    "Justin Zobel",
+    "Alistair Moffat"
+   ],
+   "year": 2006,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/1132956.1132959",
+   "citation_count": 778,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "brin1998": {
+   "title": "The anatomy of a large-scale hypertextual Web search engine",
+   "authors": [
+    "Sergey Brin",
+    "Lawrence Page"
+   ],
+   "year": 1998,
+   "venue": "Computer Networks and ISDN Systems",
+   "doi": "10.1016/s0169-7552(98)00110-x",
+   "citation_count": 9420,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "robertson2009": {
+   "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+   "authors": [
+    "Stephen Robertson",
+    "Hugo Zaragoza"
+   ],
+   "year": 2009,
+   "venue": "Foundations and Trends® in Information Retrieval",
+   "doi": "10.1561/1500000019",
+   "citation_count": 2986,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "indyk1998": {
+   "title": "Approximate nearest neighbors: towards removing the curse of dimensionality",
+   "authors": [
+    "Piotr Indyk",
+    "Rajeev Motwani"
+   ],
+   "year": 1998,
+   "venue": "Proceedings of the thirtieth annual ACM symposium on Theory of computing - STOC '98",
+   "doi": "10.1145/276698.276876",
+   "citation_count": 3016,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "datar2004": {
+   "title": "Locality-sensitive hashing scheme based on p-stable distributions",
+   "authors": [
+    "Mayur Datar",
+    "Nicole Immorlica",
+    "Piotr Indyk",
+    "Vahab S. Mirrokni"
+   ],
+   "year": 2004,
+   "venue": "Proceedings of the twentieth annual symposium on Computational geometry",
+   "doi": "10.1145/997817.997857",
+   "citation_count": 2155,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "andoni2008": {
+   "title": "Near-optimal hashing algorithms for approximate nearest neighbor in high dimensions",
+   "authors": [
+    "Alexandr Andoni",
+    "Piotr Indyk"
+   ],
+   "year": 2008,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/1327452.1327494",
+   "citation_count": 882,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bentley1975": {
+   "title": "Multidimensional binary search trees used for associative searching",
+   "authors": [
+    "Jon Louis Bentley"
+   ],
+   "year": 1975,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/361002.361007",
+   "citation_count": 5979,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "guttman1984": {
+   "title": "R-trees: a dynamic index structure for spatial searching",
+   "authors": [
+    "Antonin Guttman"
+   ],
+   "year": 1984,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/971697.602266",
+   "citation_count": 1614,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "finkel1974": {
+   "title": "Quad trees a data structure for retrieval on composite keys",
+   "authors": [
+    "R. A. Finkel",
+    "J. L. Bentley"
+   ],
+   "year": 1974,
+   "venue": "Acta Informatica",
+   "doi": "10.1007/bf00288933",
+   "citation_count": 1529,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "beckmann1990": {
+   "title": "The R*-tree: an efficient and robust access method for points and rectangles",
+   "authors": [
+    "Norbert Beckmann",
+    "Hans-Peter Kriegel",
+    "Ralf Schneider",
+    "Bernhard Seeger"
+   ],
+   "year": 1990,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/93605.98741",
+   "citation_count": 1104,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "gaede1998": {
+   "title": "Multidimensional access methods",
+   "authors": [
+    "Volker Gaede",
+    "Oliver Günther"
+   ],
+   "year": 1998,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/280277.280279",
+   "citation_count": 1081,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "nievergelt1984": {
+   "title": "The Grid File: An Adaptable, Symmetric Multikey File Structure",
+   "authors": [
+    "J. Nievergelt",
+    "Hans Hinterberger",
+    "Kenneth C. Sevcik"
+   ],
+   "year": 1984,
+   "venue": "ACM Transactions on Database Systems",
+   "doi": "10.1145/348.318586",
+   "citation_count": 847,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "lomet1990": {
+   "title": "The hB-tree: a multiattribute indexing method with good guaranteed performance",
+   "authors": [
+    "David B. Lomet",
+    "Betty Salzberg"
+   ],
+   "year": 1990,
+   "venue": "ACM Transactions on Database Systems",
+   "doi": "10.1145/99935.99949",
+   "citation_count": 174,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "faloutsos1994": {
+   "title": "Fast subsequence matching in time-series databases",
+   "authors": [
+    "Christos Faloutsos",
+    "M. Ranganathan",
+    "Yannis Manolopoulos"
+   ],
+   "year": 1994,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/191843.191925",
+   "citation_count": 585,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "keogh2001": {
+   "title": "Dimensionality Reduction for Fast Similarity Search in Large Time Series Databases",
+   "authors": [
+    "Eamonn Keogh",
+    "Kaushik Chakrabarti",
+    "Michael Pazzani",
+    "Sharad Mehrotra"
+   ],
+   "year": 2001,
+   "venue": "Knowledge and Information Systems",
+   "doi": "10.1007/pl00011669",
+   "citation_count": 1173,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "lin2007": {
+   "title": "Experiencing SAX: a novel symbolic representation of time series",
+   "authors": [
+    "Jessica Lin",
+    "Eamonn Keogh",
+    "Li Wei",
+    "Stefano Lonardi"
+   ],
+   "year": 2007,
+   "venue": "Data Mining and Knowledge Discovery",
+   "doi": "10.1007/s10618-007-0064-z",
+   "citation_count": 1350,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "stoica2001": {
+   "title": "Chord: a scalable peer-to-peer lookup protocol for internet applications",
+   "authors": [
+    "I. Stoica",
+    "R. Morris",
+    "D. Liben-Nowell",
+    "D.R. Karger",
+    "M.F. Kaashoek",
+    "F. Dabek",
+    "H. Balakrishnan"
+   ],
+   "year": 2003,
+   "venue": "IEEE/ACM Transactions on Networking",
+   "doi": "10.1109/tnet.2002.808407",
+   "citation_count": 2028,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "maymounkov2002": {
+   "title": "Kademlia: A Peer-to-Peer Information System Based on the XOR Metric",
+   "authors": [
+    "Petar Maymounkov",
+    "David Mazières"
+   ],
+   "year": 2002,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/3-540-45748-8_5",
+   "citation_count": 1429,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "rowstron2001": {
+   "title": "Pastry: Scalable, Decentralized Object Location, and Routing for Large-Scale Peer-to-Peer Systems",
+   "authors": [
+    "Antony Rowstron",
+    "Peter Druschel"
+   ],
+   "year": 2001,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/3-540-45518-3_18",
+   "citation_count": 2397,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "cover1967": {
+   "title": "Nearest neighbor pattern classification",
+   "authors": [
+    "T. Cover",
+    "P. Hart"
+   ],
+   "year": 1967,
+   "venue": "IEEE Transactions on Information Theory",
+   "doi": "10.1109/tit.1967.1053964",
+   "citation_count": 15106,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "friedman1977": {
+   "title": "An Algorithm for Finding Best Matches in Logarithmic Expected Time",
+   "authors": [
+    "Jerome H. Friedman",
+    "Jon Louis Bentley",
+    "Raphael Ari Finkel"
+   ],
+   "year": 1977,
+   "venue": "ACM Transactions on Mathematical Software",
+   "doi": "10.1145/355744.355745",
+   "citation_count": 2090,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "malkov2018": {
+   "title": "Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs",
+   "authors": [
+    "Yu A. Malkov",
+    "D. A. Yashunin"
+   ],
+   "year": 2020,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "doi": "10.1109/tpami.2018.2889473",
+   "citation_count": 1750,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "jegou2011": {
+   "title": "Product Quantization for Nearest Neighbor Search",
+   "authors": [
+    "H Jégou",
+    "M Douze",
+    "C Schmid"
+   ],
+   "year": 2011,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "doi": "10.1109/tpami.2010.57",
+   "citation_count": 2495,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "johnson2019": {
+   "title": "Billion-Scale Similarity Search with GPUs",
+   "authors": [
+    "Jeff Johnson",
+    "Matthijs Douze",
+    "Herve Jegou"
+   ],
+   "year": 2021,
+   "venue": "IEEE Transactions on Big Data",
+   "doi": "10.1109/tbdata.2019.2921572",
+   "citation_count": 3251,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "babenko2015": {
+   "title": "The Inverted Multi-Index",
+   "authors": [
+    "Artem Babenko",
+    "Victor Lempitsky"
+   ],
+   "year": 2015,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "doi": "10.1109/tpami.2014.2361319",
+   "citation_count": 171,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "wang2021": {
+   "title": "Milvus: A Purpose-Built Vector Data Management System",
+   "authors": [
+    "Jianguo Wang",
+    "Xiaomeng Yi",
+    "Rentong Guo",
+    "Hai Jin",
+    "Peng Xu",
+    "Shengjun Li",
+    "Xiangyu Wang",
+    "Xiangzhou Guo",
+    "Chengming Li",
+    "Xiaohai Xu",
+    "Kun Yu",
+    "Yuxing Yuan",
+    "Yinghao Zou",
+    "Jiquan Long",
+    "Yudong Cai",
+    "Zhenxiang Li",
+    "Zhifeng Zhang",
+    "Yihua Mo",
+    "Jun Gu",
+    "Ruiyi Jiang",
+    "Yi Wei",
+    "Charles Xie"
+   ],
+   "year": 2021,
+   "venue": "Proceedings of the 2021 International Conference on Management of Data",
+   "doi": "10.1145/3448016.3457550",
+   "citation_count": 465,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "sivic2003": {
+   "title": "Video Google: a text retrieval approach to object matching in videos",
+   "authors": [
+    "Sivic",
+    "Zisserman"
+   ],
+   "year": 2003,
+   "venue": "Proceedings Ninth IEEE International Conference on Computer Vision",
+   "doi": "10.1109/iccv.2003.1238663",
+   "citation_count": 4300,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bayardo2007": {
+   "title": "Scaling up all pairs similarity search",
+   "authors": [
+    "Roberto J. Bayardo",
+    "Yiming Ma",
+    "Ramakrishnan Srikant"
+   ],
+   "year": 2007,
+   "venue": "Proceedings of the 16th international conference on World Wide Web",
+   "doi": "10.1145/1242572.1242591",
+   "citation_count": 484,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "hoare1962": {
+   "title": "Quicksort",
+   "authors": [
+    "C. A. R. Hoare"
+   ],
+   "year": 1962,
+   "venue": "The Computer Journal",
+   "doi": "10.1093/comjnl/5.1.10",
+   "citation_count": 765,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "hoare1961": {
+   "title": "Algorithm 65: find",
+   "authors": [
+    "C. A. R. Hoare"
+   ],
+   "year": 1961,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/366622.366647",
+   "citation_count": 100,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "blum1973": {
+   "title": "Time bounds for selection",
+   "authors": [
+    "Manuel Blum",
+    "Robert W. Floyd",
+    "Vaughan Pratt",
+    "Ronald L. Rivest",
+    "Robert E. Tarjan"
+   ],
+   "year": 1973,
+   "venue": "Journal of Computer and System Sciences",
+   "doi": "10.1016/s0022-0000(73)80033-9",
+   "citation_count": 858,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "floyd1975": {
+   "title": "Expected time bounds for selection",
+   "authors": [
+    "Robert W. Floyd",
+    "Ronald L. Rivest"
+   ],
+   "year": 1975,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/360680.360691",
+   "citation_count": 192,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "williams1964": {
+   "title": "Algorithm 232: Heapsort",
+   "authors": [
+    "J.W.J. Williams"
+   ],
+   "year": 1964,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/512274.3734138",
+   "citation_count": 70,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "fredman1987": {
+   "title": "Fibonacci heaps and their uses in improved network optimization algorithms",
+   "authors": [
+    "Michael L. Fredman",
+    "Robert Endre Tarjan"
+   ],
+   "year": 1987,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/28869.28874",
+   "citation_count": 1869,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "vuillemin1978": {
+   "title": "A data structure for manipulating priority queues",
+   "authors": [
+    "Jean Vuillemin"
+   ],
+   "year": 1978,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/359460.359478",
+   "citation_count": 195,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "andersson1998": {
+   "title": "Sorting in Linear Time?",
+   "authors": [
+    "Arne Andersson",
+    "Torben Hagerup",
+    "Stefan Nilsson",
+    "Rajeev Raman"
+   ],
+   "year": 1998,
+   "venue": "Journal of Computer and System Sciences",
+   "doi": "10.1006/jcss.1998.1580",
+   "citation_count": 62,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "satish2010": {
+   "title": "Fast sort on CPUs and GPUs: a case for bandwidth oblivious SIMD sort",
+   "authors": [
+    "Nadathur Satish",
+    "Changkyu Kim",
+    "Jatin Chhugani",
+    "Anthony D. Nguyen",
+    "Victor W. Lee",
+    "Daehyun Kim",
+    "Pradeep Dubey"
+   ],
+   "year": 2010,
+   "venue": "Proceedings of the 2010 ACM SIGMOD International Conference on Management of data",
+   "doi": "10.1145/1807167.1807207",
+   "citation_count": 175,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "nyberg1995": {
+   "title": "Alphasort: A cache-sensitive parallel external sort",
+   "authors": [
+    "Chris Nyberg",
+    "Tom Barclay",
+    "Zarka Cvetanovic",
+    "Jim Gray",
+    "Dave Lomet"
+   ],
+   "year": 1995,
+   "venue": "The VLDB Journal",
+   "doi": "10.1007/bf01354877",
+   "citation_count": 37,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "graefe2006": {
+   "title": "Implementing sorting in database systems",
+   "authors": [
+    "Goetz Graefe"
+   ],
+   "year": 2006,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/1132960.1132964",
+   "citation_count": 108,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "blelloch1991": {
+   "title": "A comparison of sorting algorithms for the connection machine CM-2",
+   "authors": [
+    "Guy E. Blelloch",
+    "Charles E. Leiserson",
+    "Bruce M. Maggs",
+    "C. Greg Plaxton",
+    "Stephen J. Smith",
+    "Marco Zagha"
+   ],
+   "year": 1991,
+   "venue": "Proceedings of the third annual ACM symposium on Parallel algorithms and architectures - SPAA '91",
+   "doi": "10.1145/113379.113380",
+   "citation_count": 191,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "frazer1970": {
+   "title": "Samplesort: A Sampling Approach to Minimal Storage Tree Sorting",
+   "authors": [
+    "W. D. Frazer",
+    "A. C. McKellar"
+   ],
+   "year": 1970,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/321592.321600",
+   "citation_count": 119,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "dewitt1991": {
+   "title": "Parallel sorting on a shared-nothing architecture using probabilistic splitting",
+   "authors": [
+    "D.J. DeWitt",
+    "J.F. Naughton",
+    "D.A. Schneider"
+   ],
+   "year": 1991,
+   "venue": "[1991] Proceedings of the First International Conference on Parallel and Distributed Information Systems",
+   "doi": "10.1109/pdis.1991.183115",
+   "citation_count": 38,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "bayer1972b": {
+   "title": "Symmetric binary B-Trees: Data structure and maintenance algorithms",
+   "authors": [
+    "Rudolf Bayer"
+   ],
+   "year": 1972,
+   "venue": "Acta Informatica",
+   "doi": "10.1007/bf00289509",
+   "citation_count": 315,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "guibas1978": {
+   "title": "A dichromatic framework for balanced trees",
+   "authors": [
+    "Leo J. Guibas",
+    "Robert Sedgewick"
+   ],
+   "year": 1978,
+   "venue": "19th Annual Symposium on Foundations of Computer Science (sfcs 1978)",
+   "doi": "10.1109/sfcs.1978.3",
+   "citation_count": 332,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "pugh1990": {
+   "title": "Skip lists: a probabilistic alternative to balanced trees",
+   "authors": [
+    "William Pugh"
+   ],
+   "year": 1990,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/78973.78977",
+   "citation_count": 788,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "sleator1985b": {
+   "title": "Self-adjusting binary search trees",
+   "authors": [
+    "Daniel Dominic Sleator",
+    "Robert Endre Tarjan"
+   ],
+   "year": 1985,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/3828.3835",
+   "citation_count": 795,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "fagin2003": {
+   "title": "Optimal aggregation algorithms for middleware",
+   "authors": [
+    "Ronald Fagin",
+    "Amnon Lotem",
+    "Moni Naor"
+   ],
+   "year": 2003,
+   "venue": "Journal of Computer and System Sciences",
+   "doi": "10.1016/s0022-0000(03)00026-6",
+   "citation_count": 612,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ilyas2008": {
+   "title": "A survey of top-k query processing techniques in relational database systems",
+   "authors": [
+    "Ihab F. Ilyas",
+    "George Beskales",
+    "Mohamed A. Soliman"
+   ],
+   "year": 2008,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/1391729.1391730",
+   "citation_count": 654,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "title typography from the curated registry; the Crossref title carries markup"
+   ]
+  },
+  "munro1980": {
+   "title": "Selection and sorting with limited storage",
+   "authors": [
+    "J.I. Munro",
+    "M.S. Paterson"
+   ],
+   "year": 1980,
+   "venue": "Theoretical Computer Science",
+   "doi": "10.1016/0304-3975(80)90061-4",
+   "citation_count": 261,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "chandramouli2014": {
+   "title": "Patience is a virtue: revisiting merge and sort on modern processors",
+   "authors": [
+    "Badrish Chandramouli",
+    "Jonathan Goldstein"
+   ],
+   "year": 2014,
+   "venue": "Proceedings of the 2014 ACM SIGMOD International Conference on Management of Data",
+   "doi": "10.1145/2588555.2593662",
+   "citation_count": 20,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "sanders2000": {
+   "title": "Fast priority queues for cached memory",
+   "authors": [
+    "Peter Sanders"
+   ],
+   "year": 2000,
+   "venue": "ACM Journal of Experimental Algorithmics",
+   "doi": "10.1145/351827.384249",
+   "citation_count": 44,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "dementiev2008": {
+   "title": "STXXL: standard template library for XXL data sets",
+   "authors": [
+    "R. Dementiev",
+    "L. Kettner",
+    "P. Sanders"
+   ],
+   "year": 2007,
+   "venue": "Software: Practice and Experience",
+   "doi": "10.1002/spe.844",
+   "citation_count": 53,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "cole1988": {
+   "title": "Parallel Merge Sort",
+   "authors": [
+    "Richard Cole"
+   ],
+   "year": 1988,
+   "venue": "SIAM Journal on Computing",
+   "doi": "10.1137/0217049",
+   "citation_count": 554,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "gray1997": {
+   "title": "Data Cube: A Relational Aggregation Operator Generalizing Group-By, Cross-Tab, and Sub-Totals",
+   "authors": [
+    "Jim Gray",
+    "Surajit Chaudhuri",
+    "Adam Bosworth",
+    "Andrew Layman",
+    "Don Reichart",
+    "Murali Venkatrao",
+    "Frank Pellow",
+    "Hamid Pirahesh"
+   ],
+   "year": 1997,
+   "venue": "Data Mining and Knowledge Discovery",
+   "doi": "10.1023/a:1009726021843",
+   "citation_count": 973,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "harinarayan1996": {
+   "title": "Implementing data cubes efficiently",
+   "authors": [
+    "Venky Harinarayan",
+    "Anand Rajaraman",
+    "Jeffrey D. Ullman"
+   ],
+   "year": 1996,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/235968.233333",
+   "citation_count": 390,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ho1997": {
+   "title": "Range queries in OLAP data cubes",
+   "authors": [
+    "Ching-Tien Ho",
+    "Rakesh Agrawal",
+    "Nimrod Megiddo",
+    "Ramakrishnan Srikant"
+   ],
+   "year": 1997,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/253262.253274",
+   "citation_count": 58,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "flajolet1985": {
+   "title": "Probabilistic counting algorithms for data base applications",
+   "authors": [
+    "Philippe Flajolet",
+    "G. Nigel Martin"
+   ],
+   "year": 1985,
+   "venue": "Journal of Computer and System Sciences",
+   "doi": "10.1016/0022-0000(85)90041-8",
+   "citation_count": 875,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "flajolet2007": {
+   "title": "HyperLogLog: the analysis of a near-optimal cardinality estimation algorithm",
+   "authors": [
+    "Philippe Flajolet",
+    "Éric Fusy",
+    "Olivier Gandouet",
+    "Frédéric Meunier"
+   ],
+   "year": 2007,
+   "venue": "Discrete Mathematics & Theoretical Computer Science",
+   "doi": "10.46298/dmtcs.3545",
+   "citation_count": 370,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "heule2013": {
+   "title": "HyperLogLog in practice: algorithmic engineering of a state of the art cardinality estimation algorithm",
+   "authors": [
+    "Stefan Heule",
+    "Marc Nunkesser",
+    "Alexander Hall"
+   ],
+   "year": 2013,
+   "venue": "Proceedings of the 16th International Conference on Extending Database Technology",
+   "doi": "10.1145/2452376.2452456",
+   "citation_count": 262,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "alon1999": {
+   "title": "The Space Complexity of Approximating the Frequency Moments",
+   "authors": [
+    "Noga Alon",
+    "Yossi Matias",
+    "Mario Szegedy"
+   ],
+   "year": 1999,
+   "venue": "Journal of Computer and System Sciences",
+   "doi": "10.1006/jcss.1997.1545",
+   "citation_count": 672,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "misra1982": {
+   "title": "Finding repeated elements",
+   "authors": [
+    "J. Misra",
+    "David Gries"
+   ],
+   "year": 1982,
+   "venue": "Science of Computer Programming",
+   "doi": "10.1016/0167-6423(82)90012-0",
+   "citation_count": 345,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "metwally2005": {
+   "title": "Efficient Computation of Frequent and Top-k Elements in Data Streams",
+   "authors": [
+    "Ahmed Metwally",
+    "Divyakant Agrawal",
+    "Amr El Abbadi"
+   ],
+   "year": 2004,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/978-3-540-30570-5_27",
+   "citation_count": 337,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "cormode2005": {
+   "title": "An improved data stream summary: the count-min sketch and its applications",
+   "authors": [
+    "Graham Cormode",
+    "S. Muthukrishnan"
+   ],
+   "year": 2005,
+   "venue": "Journal of Algorithms",
+   "doi": "10.1016/j.jalgor.2003.12.001",
+   "citation_count": 1763,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "charikar2004": {
+   "title": "Finding frequent items in data streams",
+   "authors": [
+    "Moses Charikar",
+    "Kevin Chen",
+    "Martin Farach-Colton"
+   ],
+   "year": 2004,
+   "venue": "Theoretical Computer Science",
+   "doi": "10.1016/s0304-3975(03)00400-6",
+   "citation_count": 341,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "cormode2008": {
+   "title": "Finding frequent items in data streams",
+   "authors": [
+    "Graham Cormode",
+    "Marios Hadjieleftheriou"
+   ],
+   "year": 2008,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/1454159.1454225",
+   "citation_count": 208,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "greenwald2001": {
+   "title": "Space-efficient online computation of quantile summaries",
+   "authors": [
+    "Michael Greenwald",
+    "Sanjeev Khanna"
+   ],
+   "year": 2001,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/376284.375670",
+   "citation_count": 159,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "karnin2016": {
+   "title": "Optimal Quantile Approximation in Streams",
+   "authors": [
+    "Zohar Karnin",
+    "Kevin Lang",
+    "Edo Liberty"
+   ],
+   "year": 2016,
+   "venue": "2016 IEEE 57th Annual Symposium on Foundations of Computer Science (FOCS)",
+   "doi": "10.1109/focs.2016.17",
+   "citation_count": 74,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "dunning2021": {
+   "title": "The t-digest: Efficient estimates of distributions",
+   "authors": [
+    "Ted Dunning"
+   ],
+   "year": 2021,
+   "venue": "Software Impacts",
+   "doi": "10.1016/j.simpa.2020.100049",
+   "citation_count": 52,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "title typography from the curated registry; the Crossref title carries markup"
+   ]
+  },
+  "masson2019": {
+   "title": "DDSketch: a fast and fully-mergeable quantile sketch with relative-error guarantees",
+   "authors": [
+    "Charles Masson",
+    "Jee E. Rim",
+    "Homin K. Lee"
+   ],
+   "year": 2019,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/3352063.3352135",
+   "citation_count": 73,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "agarwal2013": {
+   "title": "Mergeable summaries",
+   "authors": [
+    "Pankaj K. Agarwal",
+    "Graham Cormode",
+    "Zengfeng Huang",
+    "Jeff M. Phillips",
+    "Zhewei Wei",
+    "Ke Yi"
+   ],
+   "year": 2013,
+   "venue": "ACM Transactions on Database Systems",
+   "doi": "10.1145/2500128",
+   "citation_count": 105,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "graefe1993": {
+   "title": "Query evaluation techniques for large databases",
+   "authors": [
+    "Goetz Graefe"
+   ],
+   "year": 1993,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/152610.152611",
+   "citation_count": 819,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "muthukrishnan2005": {
+   "title": "Data Streams: Algorithms and Applications",
+   "authors": [
+    "S. Muthukrishnan"
+   ],
+   "year": 2005,
+   "venue": "",
+   "doi": "10.1561/9781933019604",
+   "citation_count": 171,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "babcock2002": {
+   "title": "Models and issues in data stream systems",
+   "authors": [
+    "Brian Babcock",
+    "Shivnath Babu",
+    "Mayur Datar",
+    "Rajeev Motwani",
+    "Jennifer Widom"
+   ],
+   "year": 2002,
+   "venue": "Proceedings of the twenty-first ACM SIGMOD-SIGACT-SIGART symposium on Principles of database systems",
+   "doi": "10.1145/543613.543615",
+   "citation_count": 2231,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "hellerstein1997": {
+   "title": "Online aggregation",
+   "authors": [
+    "Joseph M. Hellerstein",
+    "Peter J. Haas",
+    "Helen J. Wang"
+   ],
+   "year": 1997,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/253262.253291",
+   "citation_count": 205,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "blinkdb2013": {
+   "title": "BlinkDB: queries with bounded errors and bounded response times on very large data",
+   "authors": [
+    "Sameer Agarwal",
+    "Barzan Mozafari",
+    "Aurojit Panda",
+    "Henry Milner",
+    "Samuel Madden",
+    "Ion Stoica"
+   ],
+   "year": 2013,
+   "venue": "Proceedings of the 8th ACM European Conference on Computer Systems",
+   "doi": "10.1145/2465351.2465355",
+   "citation_count": 517,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "welford1962": {
+   "title": "Note on a Method for Calculating Corrected Sums of Squares and Products",
+   "authors": [
+    "B. P. Welford"
+   ],
+   "year": 1962,
+   "venue": "Technometrics",
+   "doi": "10.1080/00401706.1962.10490022",
+   "citation_count": 676,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "kahan1965": {
+   "title": "Pracniques: further remarks on reducing truncation errors",
+   "authors": [
+    "W. Kahan"
+   ],
+   "year": 1965,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/363707.363723",
+   "citation_count": 388,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ladner1980": {
+   "title": "Parallel Prefix Computation",
+   "authors": [
+    "Richard E. Ladner",
+    "Michael J. Fischer"
+   ],
+   "year": 1980,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/322217.322232",
+   "citation_count": 994,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "fenwick1994": {
+   "title": "A new data structure for cumulative frequency tables",
+   "authors": [
+    "Peter M. Fenwick"
+   ],
+   "year": 1994,
+   "venue": "Software: Practice and Experience",
+   "doi": "10.1002/spe.4380240306",
+   "citation_count": 134,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bentley1980": {
+   "title": "Multidimensional divide-and-conquer",
+   "authors": [
+    "Jon Louis Bentley"
+   ],
+   "year": 1980,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/358841.358850",
+   "citation_count": 448,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "chazelle1988": {
+   "title": "A Functional Approach to Data Structures and Its Use in Multidimensional Searching",
+   "authors": [
+    "Bernard Chazelle"
+   ],
+   "year": 1988,
+   "venue": "SIAM Journal on Computing",
+   "doi": "10.1137/0217026",
+   "citation_count": 237,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bender2000": {
+   "title": "The LCA Problem Revisited",
+   "authors": [
+    "Michael A. Bender",
+    "Martín Farach-Colton"
+   ],
+   "year": 2000,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/10719839_9",
+   "citation_count": 360,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "larson2002": {
+   "title": "Data reduction by partial preaggregation",
+   "authors": [
+    "P.-A. Larson"
+   ],
+   "year": 2002,
+   "venue": "Proceedings 18th International Conference on Data Engineering",
+   "doi": "10.1109/icde.2002.994787",
+   "citation_count": 18,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "muller2015": {
+   "title": "Cache-Efficient Aggregation: Hashing Is Sorting",
+   "authors": [
+    "Ingo Müller",
+    "Peter Sanders",
+    "Arnaud Lacurie",
+    "Wolfgang Lehner",
+    "Franz Färber"
+   ],
+   "year": 2015,
+   "venue": "Proceedings of the 2015 ACM SIGMOD International Conference on Management of Data",
+   "doi": "10.1145/2723372.2747644",
+   "citation_count": 41,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "cormode2012": {
+   "title": "Synopses for Massive Data: Samples, Histograms, Wavelets, Sketches",
+   "authors": [
+    "Graham Cormode"
+   ],
+   "year": 2011,
+   "venue": "",
+   "doi": "10.1561/9781601985170",
+   "citation_count": 29,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "broder1993": {
+   "title": "Some applications of Rabin’s fingerprinting method",
+   "authors": [
+    "Andrei Z. Broder"
+   ],
+   "year": 1993,
+   "venue": "Sequences II",
+   "doi": "10.1007/978-1-4613-9323-8_11",
+   "citation_count": 113,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "karp1987": {
+   "title": "Efficient randomized pattern-matching algorithms",
+   "authors": [
+    "Richard M. Karp",
+    "Michael O. Rabin"
+   ],
+   "year": 1987,
+   "venue": "IBM Journal of Research and Development",
+   "doi": "10.1147/rd.312.0249",
+   "citation_count": 804,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "broder1997": {
+   "title": "On the resemblance and containment of documents",
+   "authors": [
+    "A.Z. Broder"
+   ],
+   "year": 1997,
+   "venue": "Proceedings. Compression and Complexity of SEQUENCES 1997 (Cat. No.97TB100171)",
+   "doi": "10.1109/sequen.1997.666900",
+   "citation_count": 416,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "broder1997b": {
+   "title": "Syntactic clustering of the Web",
+   "authors": [
+    "Andrei Z. Broder",
+    "Steven C. Glassman",
+    "Mark S. Manasse",
+    "Geoffrey Zweig"
+   ],
+   "year": 1997,
+   "venue": "Computer Networks and ISDN Systems",
+   "doi": "10.1016/s0169-7552(97)00031-7",
+   "citation_count": 658,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "broder2000": {
+   "title": "Min-wise Independent Permutations: Theory and Practice",
+   "authors": [
+    "Andrei Z. Broder"
+   ],
+   "year": 2000,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/3-540-45022-x_67",
+   "citation_count": 7,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "charikar2002": {
+   "title": "Similarity estimation techniques from rounding algorithms",
+   "authors": [
+    "Moses S. Charikar"
+   ],
+   "year": 2002,
+   "venue": "Proceedings of the thiry-fourth annual ACM symposium on Theory of computing",
+   "doi": "10.1145/509907.509965",
+   "citation_count": 1582,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "manku2007": {
+   "title": "Detecting near-duplicates for web crawling",
+   "authors": [
+    "Gurmeet Singh Manku",
+    "Arvind Jain",
+    "Anish Das Sarma"
+   ],
+   "year": 2007,
+   "venue": "Proceedings of the 16th international conference on World Wide Web",
+   "doi": "10.1145/1242572.1242592",
+   "citation_count": 409,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "henzinger2006": {
+   "title": "Finding near-duplicate web pages: a large-scale evaluation of algorithms",
+   "authors": [
+    "Monika Henzinger"
+   ],
+   "year": 2006,
+   "venue": "Proceedings of the 29th annual international ACM SIGIR conference on Research and development in information retrieval",
+   "doi": "10.1145/1148170.1148222",
+   "citation_count": 279,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "fellegi1969": {
+   "title": "A Theory for Record Linkage",
+   "authors": [
+    "Ivan P. Fellegi",
+    "Alan B. Sunter"
+   ],
+   "year": 1969,
+   "venue": "Journal of the American Statistical Association",
+   "doi": "10.1080/01621459.1969.10501049",
+   "citation_count": 1818,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "elmagarmid2007": {
+   "title": "Duplicate Record Detection: A Survey",
+   "authors": [
+    "Ahmed K. Elmagarmid",
+    "Panagiotis G. Ipeirotis",
+    "Vassilios S. Verykios"
+   ],
+   "year": 2007,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "doi": "10.1109/tkde.2007.250581",
+   "citation_count": 1126,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "hernandez1995": {
+   "title": "The merge/purge problem for large databases",
+   "authors": [
+    "Mauricio A. Hernández",
+    "Salvatore J. Stolfo"
+   ],
+   "year": 1995,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/568271.223807",
+   "citation_count": 213,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "wagner1974": {
+   "title": "The String-to-String Correction Problem",
+   "authors": [
+    "Robert A. Wagner",
+    "Michael J. Fischer"
+   ],
+   "year": 1974,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/321796.321811",
+   "citation_count": 2141,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "navarro2001": {
+   "title": "A guided tour to approximate string matching",
+   "authors": [
+    "Gonzalo Navarro"
+   ],
+   "year": 2001,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/375360.375365",
+   "citation_count": 1810,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ukkonen1992": {
+   "title": "Approximate string-matching with q-grams and maximal matches",
+   "authors": [
+    "Esko Ukkonen"
+   ],
+   "year": 1992,
+   "venue": "Theoretical Computer Science",
+   "doi": "10.1016/0304-3975(92)90143-4",
+   "citation_count": 400,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "venkatesan2000": {
+   "title": "Robust image hashing",
+   "authors": [
+    "R. Venkatesan",
+    "S.-M. Koon",
+    "M.H. Jakubowski",
+    "P. Moulin"
+   ],
+   "year": 2000,
+   "venue": "Proceedings 2000 International Conference on Image Processing (Cat. No.00CH37101)",
+   "doi": "10.1109/icip.2000.899541",
+   "citation_count": 327,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "monga2006": {
+   "title": "Perceptual Image Hashing Via Feature Points: Performance Evaluation and Tradeoffs",
+   "authors": [
+    "V. Monga",
+    "B.L. Evans"
+   ],
+   "year": 2006,
+   "venue": "IEEE Transactions on Image Processing",
+   "doi": "10.1109/tip.2006.881948",
+   "citation_count": 298,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "swaminathan2006": {
+   "title": "Robust and secure image hashing",
+   "authors": [
+    "A. Swaminathan",
+    "Yinian Mao",
+    "Min Wu"
+   ],
+   "year": 2006,
+   "venue": "IEEE Transactions on Information Forensics and Security",
+   "doi": "10.1109/tifs.2006.873601",
+   "citation_count": 455,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "helland2012": {
+   "title": "Idempotence is not a medical condition",
+   "authors": [
+    "Pat Helland"
+   ],
+   "year": 2012,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/2160718.2160734",
+   "citation_count": 15,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "metwally2005b": {
+   "title": "Duplicate detection in click streams",
+   "authors": [
+    "Ahmed Metwally",
+    "Divyakant Agrawal",
+    "Amr El Abbadi"
+   ],
+   "year": 2005,
+   "venue": "Proceedings of the 14th international conference on World Wide Web - WWW '05",
+   "doi": "10.1145/1060745.1060753",
+   "citation_count": 83,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "deng2006": {
+   "title": "Approximately detecting duplicates for streaming data using stable bloom filters",
+   "authors": [
+    "Fan Deng",
+    "Davood Rafiei"
+   ],
+   "year": 2006,
+   "venue": "Proceedings of the 2006 ACM SIGMOD international conference on Management of data",
+   "doi": "10.1145/1142473.1142477",
+   "citation_count": 132,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "datar2002": {
+   "title": "Maintaining Stream Statistics over Sliding Windows",
+   "authors": [
+    "Mayur Datar",
+    "Aristides Gionis",
+    "Piotr Indyk",
+    "Rajeev Motwani"
+   ],
+   "year": 2002,
+   "venue": "SIAM Journal on Computing",
+   "doi": "10.1137/s0097539701398363",
+   "citation_count": 515,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "arasu2004": {
+   "title": "Approximate counts and quantiles over sliding windows",
+   "authors": [
+    "Arvind Arasu",
+    "Gurmeet Singh Manku"
+   ],
+   "year": 2004,
+   "venue": "Proceedings of the twenty-third ACM SIGMOD-SIGACT-SIGART symposium on Principles of database systems",
+   "doi": "10.1145/1055558.1055598",
+   "citation_count": 245,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "arasu2006": {
+   "title": "The CQL continuous query language: semantic foundations and query execution",
+   "authors": [
+    "Arvind Arasu",
+    "Shivnath Babu",
+    "Jennifer Widom"
+   ],
+   "year": 2005,
+   "venue": "The VLDB Journal",
+   "doi": "10.1007/s00778-004-0147-z",
+   "citation_count": 789,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "li2005": {
+   "title": "No pane, no gain: efficient evaluation of sliding-window aggregates over data streams",
+   "authors": [
+    "Jin Li",
+    "David Maier",
+    "Kristin Tufte",
+    "Vassilis Papadimos",
+    "Peter A. Tucker"
+   ],
+   "year": 2005,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/1058150.1058158",
+   "citation_count": 200,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "tangwongsan2015": {
+   "title": "General incremental sliding-window aggregation",
+   "authors": [
+    "Kanat Tangwongsan",
+    "Martin Hirzel",
+    "Scott Schneider",
+    "Kun-Lung Wu"
+   ],
+   "year": 2015,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2752939.2752940",
+   "citation_count": 98,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "vitter1985": {
+   "title": "Random sampling with a reservoir",
+   "authors": [
+    "Jeffrey S. Vitter"
+   ],
+   "year": 1985,
+   "venue": "ACM Transactions on Mathematical Software",
+   "doi": "10.1145/3147.3165",
+   "citation_count": 1358,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "efraimidis2006": {
+   "title": "Weighted random sampling with a reservoir",
+   "authors": [
+    "Pavlos S. Efraimidis",
+    "Paul G. Spirakis"
+   ],
+   "year": 2006,
+   "venue": "Information Processing Letters",
+   "doi": "10.1016/j.ipl.2005.11.003",
+   "citation_count": 296,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "page1954": {
+   "title": "Continuous Inspection Schemes",
+   "authors": [
+    "E. S. Page"
+   ],
+   "year": 1954,
+   "venue": "Biometrika",
+   "doi": "10.2307/2333009",
+   "citation_count": 1620,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "killick2012": {
+   "title": "Optimal Detection of Changepoints With a Linear Computational Cost",
+   "authors": [
+    "R. Killick",
+    "P. Fearnhead",
+    "I. A. Eckley"
+   ],
+   "year": 2012,
+   "venue": "Journal of the American Statistical Association",
+   "doi": "10.1080/01621459.2012.737745",
+   "citation_count": 2427,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "aminikhanghahi2017": {
+   "title": "A survey of methods for time series change point detection",
+   "authors": [
+    "Samaneh Aminikhanghahi",
+    "Diane J. Cook"
+   ],
+   "year": 2016,
+   "venue": "Knowledge and Information Systems",
+   "doi": "10.1007/s10115-016-0987-z",
+   "citation_count": 1153,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bifet2007": {
+   "title": "Learning from Time-Changing Data with Adaptive Windowing",
+   "authors": [
+    "Albert Bifet",
+    "Ricard Gavaldà"
+   ],
+   "year": 2007,
+   "venue": "Proceedings of the 2007 SIAM International Conference on Data Mining",
+   "doi": "10.1137/1.9781611972771.42",
+   "citation_count": 1487,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "akidau2015": {
+   "title": "The dataflow model: a practical approach to balancing correctness, latency, and cost in massive-scale, unbounded, out-of-order data processing",
+   "authors": [
+    "Tyler Akidau",
+    "Robert Bradshaw",
+    "Craig Chambers",
+    "Slava Chernyak",
+    "Rafael J. Fernández-Moctezuma",
+    "Reuven Lax",
+    "Sam McVeety",
+    "Daniel Mills",
+    "Frances Perry",
+    "Eric Schmidt",
+    "Sam Whittle"
+   ],
+   "year": 2015,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2824032.2824076",
+   "citation_count": 570,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "akidau2013": {
+   "title": "MillWheel: fault-tolerant stream processing at internet scale",
+   "authors": [
+    "Tyler Akidau",
+    "Alex Balikov",
+    "Kaya Bekiroğlu",
+    "Slava Chernyak",
+    "Josh Haberman",
+    "Reuven Lax",
+    "Sam McVeety",
+    "Daniel Mills",
+    "Paul Nordstrom",
+    "Sam Whittle"
+   ],
+   "year": 2013,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2536222.2536229",
+   "citation_count": 451,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "li2008": {
+   "title": "Out-of-order processing: a new architecture for high-performance stream systems",
+   "authors": [
+    "Jin Li",
+    "Kristin Tufte",
+    "Vladislav Shkapenyuk",
+    "Vassilis Papadimos",
+    "Theodore Johnson",
+    "David Maier"
+   ],
+   "year": 2008,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/1453856.1453890",
+   "citation_count": 141,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "carbone2017": {
+   "title": "State management in Apache Flink: consistent stateful distributed stream processing",
+   "authors": [
+    "Paris Carbone",
+    "Stephan Ewen",
+    "Gyula Fóra",
+    "Seif Haridi",
+    "Stefan Richter",
+    "Kostas Tzoumas"
+   ],
+   "year": 2017,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/3137765.3137777",
+   "citation_count": 229,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "zaharia2013": {
+   "title": "Discretized streams: fault-tolerant streaming computation at scale",
+   "authors": [
+    "Matei Zaharia",
+    "Tathagata Das",
+    "Haoyuan Li",
+    "Timothy Hunter",
+    "Scott Shenker",
+    "Ion Stoica"
+   ],
+   "year": 2013,
+   "venue": "Proceedings of the Twenty-Fourth ACM Symposium on Operating Systems Principles",
+   "doi": "10.1145/2517349.2522737",
+   "citation_count": 776,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "lamport1978": {
+   "title": "Time, clocks, and the ordering of events in a distributed system",
+   "authors": [
+    "Leslie Lamport"
+   ],
+   "year": 1978,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/359545.359563",
+   "citation_count": 6312,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "brown1988": {
+   "title": "Calendar queues: a fast 0(1) priority queue implementation for the simulation event set problem",
+   "authors": [
+    "R. Brown"
+   ],
+   "year": 1988,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/63039.63045",
+   "citation_count": 275,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "michael1996": {
+   "title": "Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms.",
+   "authors": [
+    "Maged M. Michael",
+    "Michael L. Scott"
+   ],
+   "year": 1995,
+   "venue": "",
+   "doi": "10.21236/ada309412",
+   "citation_count": 24,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "mouratidis2006": {
+   "title": "Continuous monitoring of top-k queries over sliding windows",
+   "authors": [
+    "Kyriakos Mouratidis",
+    "Spiridon Bakiras",
+    "Dimitris Papadias"
+   ],
+   "year": 2006,
+   "venue": "Proceedings of the 2006 ACM SIGMOD international conference on Management of data",
+   "doi": "10.1145/1142473.1142544",
+   "citation_count": 180,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "karger1997": {
+   "title": "Consistent hashing and random trees: distributed caching protocols for relieving hot spots on the World Wide Web",
+   "authors": [
+    "David Karger",
+    "Eric Lehman",
+    "Tom Leighton",
+    "Rina Panigrahy",
+    "Matthew Levine",
+    "Daniel Lewin"
+   ],
+   "year": 1997,
+   "venue": "Proceedings of the twenty-ninth annual ACM symposium on Theory of computing - STOC '97",
+   "doi": "10.1145/258533.258660",
+   "citation_count": 1329,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "decandia2007": {
+   "title": "Dynamo: amazon's highly available key-value store",
+   "authors": [
+    "Giuseppe DeCandia",
+    "Deniz Hastorun",
+    "Madan Jampani",
+    "Gunavardhan Kakulapati",
+    "Avinash Lakshman",
+    "Alex Pilchin",
+    "Swaminathan Sivasubramanian",
+    "Peter Vosshall",
+    "Werner Vogels"
+   ],
+   "year": 2007,
+   "venue": "Proceedings of twenty-first ACM SIGOPS symposium on Operating systems principles",
+   "doi": "10.1145/1294261.1294281",
+   "citation_count": 1763,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "lakshman2010": {
+   "title": "Cassandra: a decentralized structured storage system",
+   "authors": [
+    "Avinash Lakshman",
+    "Prashant Malik"
+   ],
+   "year": 2010,
+   "venue": "ACM SIGOPS Operating Systems Review",
+   "doi": "10.1145/1773912.1773922",
+   "citation_count": 2015,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "mirrokni2018": {
+   "title": "Consistent Hashing with Bounded Loads",
+   "authors": [
+    "Vahab Mirrokni",
+    "Mikkel Thorup",
+    "Morteza Zadimoghaddam"
+   ],
+   "year": 2018,
+   "venue": "Proceedings of the Twenty-Ninth Annual ACM-SIAM Symposium on Discrete Algorithms",
+   "doi": "10.1137/1.9781611975031.39",
+   "citation_count": 32,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "dean2008": {
+   "title": "MapReduce: simplified data processing on large clusters",
+   "authors": [
+    "Jeffrey Dean",
+    "Sanjay Ghemawat"
+   ],
+   "year": 2008,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/1327452.1327492",
+   "citation_count": 11760,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "zaharia2016": {
+   "title": "Apache Spark: a unified engine for big data processing",
+   "authors": [
+    "Matei Zaharia",
+    "Reynold S. Xin",
+    "Patrick Wendell",
+    "Tathagata Das",
+    "Michael Armbrust",
+    "Ankur Dave",
+    "Xiangrui Meng",
+    "Josh Rosen",
+    "Shivaram Venkataraman",
+    "Michael J. Franklin",
+    "Ali Ghodsi",
+    "Joseph Gonzalez",
+    "Scott Shenker",
+    "Ion Stoica"
+   ],
+   "year": 2016,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/2934664",
+   "citation_count": 2328,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "isard2007": {
+   "title": "Dryad: distributed data-parallel programs from sequential building blocks",
+   "authors": [
+    "Michael Isard",
+    "Mihai Budiu",
+    "Yuan Yu",
+    "Andrew Birrell",
+    "Dennis Fetterly"
+   ],
+   "year": 2007,
+   "venue": "Proceedings of the 2nd ACM SIGOPS/EuroSys European Conference on Computer Systems 2007",
+   "doi": "10.1145/1272996.1273005",
+   "citation_count": 1208,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "ghemawat2003": {
+   "title": "The Google file system",
+   "authors": [
+    "Sanjay Ghemawat",
+    "Howard Gobioff",
+    "Shun-Tak Leung"
+   ],
+   "year": 2003,
+   "venue": "Proceedings of the nineteenth ACM symposium on Operating systems principles",
+   "doi": "10.1145/945445.945450",
+   "citation_count": 2785,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "corbett2013": {
+   "title": "Spanner: Google's Globally Distributed Database",
+   "authors": [
+    "James C. Corbett",
+    "Jeffrey Dean",
+    "Michael Epstein",
+    "Andrew Fikes",
+    "Christopher Frost",
+    "J. J. Furman",
+    "Sanjay Ghemawat",
+    "Andrey Gubarev",
+    "Christopher Heiser",
+    "Peter Hochschild",
+    "Wilson Hsieh",
+    "Sebastian Kanthak",
+    "Eugene Kogan",
+    "Hongyi Li",
+    "Alexander Lloyd",
+    "Sergey Melnik",
+    "David Mwaura",
+    "David Nagle",
+    "Sean Quinlan",
+    "Rajesh Rao",
+    "Lindsay Rolig",
+    "Yasushi Saito",
+    "Michal Szymaniak",
+    "Christopher Taylor",
+    "Ruth Wang",
+    "Dale Woodford"
+   ],
+   "year": 2013,
+   "venue": "ACM Transactions on Computer Systems",
+   "doi": "10.1145/2491245",
+   "citation_count": 1166,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "mitzenmacher2001": {
+   "title": "The power of two choices in randomized load balancing",
+   "authors": [
+    "M. Mitzenmacher"
+   ],
+   "year": 2001,
+   "venue": "IEEE Transactions on Parallel and Distributed Systems",
+   "doi": "10.1109/71.963420",
+   "citation_count": 854,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "azar1999": {
+   "title": "Balanced Allocations",
+   "authors": [
+    "Yossi Azar",
+    "Andrei Z. Broder",
+    "Anna R. Karlin",
+    "Eli Upfal"
+   ],
+   "year": 1999,
+   "venue": "SIAM Journal on Computing",
+   "doi": "10.1137/s0097539795288490",
+   "citation_count": 421,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "shreedhar1996": {
+   "title": "Efficient fair queuing using deficit round-robin",
+   "authors": [
+    "M. Shreedhar",
+    "G. Varghese"
+   ],
+   "year": 1996,
+   "venue": "IEEE/ACM Transactions on Networking",
+   "doi": "10.1109/90.502236",
+   "citation_count": 995,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "dewitt1992": {
+   "title": "Parallel database systems: the future of high performance database systems",
+   "authors": [
+    "David DeWitt",
+    "Jim Gray"
+   ],
+   "year": 1992,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/129888.129894",
+   "citation_count": 867,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "curino2010": {
+   "title": "Schism: a workload-driven approach to database replication and partitioning",
+   "authors": [
+    "Carlo Curino",
+    "Evan Jones",
+    "Yang Zhang",
+    "Sam Madden"
+   ],
+   "year": 2010,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/1920841.1920853",
+   "citation_count": 354,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "taft2014": {
+   "title": "E-store: fine-grained elastic partitioning for distributed transaction processing systems",
+   "authors": [
+    "Rebecca Taft",
+    "Essam Mansour",
+    "Marco Serafini",
+    "Jennie Duggan",
+    "Aaron J. Elmore",
+    "Ashraf Aboulnaga",
+    "Andrew Pavlo",
+    "Michael Stonebraker"
+   ],
+   "year": 2014,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2735508.2735514",
+   "citation_count": 121,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "kitsuregawa1983": {
+   "title": "Application of hash to data base machine and its architecture",
+   "authors": [
+    "Masaru Kitsuregawa",
+    "Hidehiko Tanaka",
+    "Tohru Moto-Oka"
+   ],
+   "year": 1983,
+   "venue": "New Generation Computing",
+   "doi": "10.1007/bf03037022",
+   "citation_count": 207,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "schneider1989": {
+   "title": "A performance evaluation of four parallel join algorithms in a shared-nothing multiprocessor environment",
+   "authors": [
+    "Donovan A. Schneider",
+    "David J. DeWitt"
+   ],
+   "year": 1989,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/66926.66937",
+   "citation_count": 87,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "blanas2010": {
+   "title": "A comparison of join algorithms for log processing in MaPreduce",
+   "authors": [
+    "Spyros Blanas",
+    "Jignesh M. Patel",
+    "Vuk Ercegovac",
+    "Jun Rao",
+    "Eugene J. Shekita",
+    "Yuanyuan Tian"
+   ],
+   "year": 2010,
+   "venue": "Proceedings of the 2010 ACM SIGMOD International Conference on Management of data",
+   "doi": "10.1145/1807167.1807273",
+   "citation_count": 304,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "mishra1992": {
+   "title": "Join processing in relational databases",
+   "authors": [
+    "Priti Mishra",
+    "Margaret H. Eich"
+   ],
+   "year": 1992,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/128762.128764",
+   "citation_count": 291,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "balkesen2013": {
+   "title": "Main-memory hash joins on multi-core CPUs: Tuning to the underlying hardware",
+   "authors": [
+    "C. Balkesen",
+    "J. Teubner",
+    "G. Alonso",
+    "M. T. Ozsu"
+   ],
+   "year": 2013,
+   "venue": "2013 IEEE 29th International Conference on Data Engineering (ICDE)",
+   "doi": "10.1109/icde.2013.6544839",
+   "citation_count": 189,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "kim2009": {
+   "title": "Sort vs. Hash revisited: fast join implementation on modern multi-core CPUs",
+   "authors": [
+    "Changkyu Kim",
+    "Tim Kaldewey",
+    "Victor W. Lee",
+    "Eric Sedlar",
+    "Anthony D. Nguyen",
+    "Nadathur Satish",
+    "Jatin Chhugani",
+    "Andrea Di Blas",
+    "Pradeep Dubey"
+   ],
+   "year": 2009,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/1687553.1687564",
+   "citation_count": 222,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "gray1996": {
+   "title": "The dangers of replication and a solution",
+   "authors": [
+    "Jim Gray",
+    "Pat Helland",
+    "Patrick O'Neil",
+    "Dennis Shasha"
+   ],
+   "year": 1996,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/235968.233330",
+   "citation_count": 329,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "schneider1990": {
+   "title": "Implementing fault-tolerant services using the state machine approach: a tutorial",
+   "authors": [
+    "Fred B. Schneider"
+   ],
+   "year": 1990,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/98163.98167",
+   "citation_count": 1635,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "demers1987": {
+   "title": "Epidemic algorithms for replicated database maintenance",
+   "authors": [
+    "Alan Demers",
+    "Dan Greene",
+    "Carl Hauser",
+    "Wes Irish",
+    "John Larson"
+   ],
+   "year": 1987,
+   "venue": "Proceedings of the sixth annual ACM Symposium on Principles of distributed computing - PODC '87",
+   "doi": "10.1145/41840.41841",
+   "citation_count": 1068,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "lamport1998": {
+   "title": "The part-time parliament",
+   "authors": [
+    "Leslie Lamport"
+   ],
+   "year": 1998,
+   "venue": "ACM Transactions on Computer Systems",
+   "doi": "10.1145/279227.279229",
+   "citation_count": 1996,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "howard2020": {
+   "title": "Paxos vs Raft: have we reached consensus on distributed consensus?",
+   "authors": [
+    "Heidi Howard",
+    "Richard Mortier"
+   ],
+   "year": 2020,
+   "venue": "Proceedings of the 7th Workshop on Principles and Practice of Consistency for Distributed Data",
+   "doi": "10.1145/3380787.3393681",
+   "citation_count": 58,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "fischer1985": {
+   "title": "Impossibility of distributed consensus with one faulty process",
+   "authors": [
+    "Michael J. Fischer",
+    "Nancy A. Lynch",
+    "Michael S. Paterson"
+   ],
+   "year": 1985,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/3149.214121",
+   "citation_count": 3158,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "lamport1982": {
+   "title": "The Byzantine Generals Problem",
+   "authors": [
+    "Leslie Lamport",
+    "Robert Shostak",
+    "Marshall Pease"
+   ],
+   "year": 1982,
+   "venue": "ACM Transactions on Programming Languages and Systems",
+   "doi": "10.1145/357172.357176",
+   "citation_count": 4608,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "castro2002": {
+   "title": "Practical byzantine fault tolerance and proactive recovery",
+   "authors": [
+    "Miguel Castro",
+    "Barbara Liskov"
+   ],
+   "year": 2002,
+   "venue": "ACM Transactions on Computer Systems",
+   "doi": "10.1145/571637.571640",
+   "citation_count": 1932,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "yin2019": {
+   "title": "HotStuff: BFT Consensus with Linearity and Responsiveness",
+   "authors": [
+    "Maofan Yin",
+    "Dahlia Malkhi",
+    "Michael K. Reiter",
+    "Guy Golan Gueta",
+    "Ittai Abraham"
+   ],
+   "year": 2019,
+   "venue": "Proceedings of the 2019 ACM Symposium on Principles of Distributed Computing",
+   "doi": "10.1145/3293611.3331591",
+   "citation_count": 1012,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "chandra1996": {
+   "title": "Unreliable failure detectors for reliable distributed systems",
+   "authors": [
+    "Tushar Deepak Chandra",
+    "Sam Toueg"
+   ],
+   "year": 1996,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/226643.226647",
+   "citation_count": 1703,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "hayashibara2004": {
+   "title": "Performance Evaluation of the . Accrual Failure Detector",
+   "authors": [
+    "N. Hayashibara",
+    "M. Takizawa"
+   ],
+   "year": 2006,
+   "venue": "26th IEEE International Conference on Distributed Computing Systems Workshops (ICDCSW'06)",
+   "doi": "10.1109/icdcsw.2006.83",
+   "citation_count": 0,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "das2002": {
+   "title": "SWIM: scalable weakly-consistent infection-style process group membership protocol",
+   "authors": [
+    "A. Das",
+    "I. Gupta",
+    "A. Motivala"
+   ],
+   "year": 2002,
+   "venue": "Proceedings International Conference on Dependable Systems and Networks",
+   "doi": "10.1109/dsn.2002.1028914",
+   "citation_count": 103,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "yao1979": {
+   "title": "Some complexity questions related to distributive computing(Preliminary Report)",
+   "authors": [
+    "Andrew Chi-Chih Yao"
+   ],
+   "year": 1979,
+   "venue": "Proceedings of the eleventh annual ACM symposium on Theory of computing - STOC '79",
+   "doi": "10.1145/800135.804414",
+   "citation_count": 679,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "karloff2010": {
+   "title": "A Model of Computation for MapReduce",
+   "authors": [
+    "Howard Karloff",
+    "Siddharth Suri",
+    "Sergei Vassilvitskii"
+   ],
+   "year": 2010,
+   "venue": "Proceedings of the Twenty-First Annual ACM-SIAM Symposium on Discrete Algorithms",
+   "doi": "10.1137/1.9781611973075.76",
+   "citation_count": 254,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "beame2017": {
+   "title": "Communication Steps for Parallel Query Processing",
+   "authors": [
+    "Paul Beame",
+    "Paraschos Koutris",
+    "Dan Suciu"
+   ],
+   "year": 2017,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/3125644",
+   "citation_count": 83,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "isard2009": {
+   "title": "Quincy: fair scheduling for distributed computing clusters",
+   "authors": [
+    "Michael Isard",
+    "Vijayan Prabhakaran",
+    "Jon Currey",
+    "Udi Wieder",
+    "Kunal Talwar",
+    "Andrew Goldberg"
+   ],
+   "year": 2009,
+   "venue": "Proceedings of the ACM SIGOPS 22nd symposium on Operating systems principles",
+   "doi": "10.1145/1629575.1629601",
+   "citation_count": 595,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "zaharia2010": {
+   "title": "Delay scheduling: a simple technique for achieving locality and fairness in cluster scheduling",
+   "authors": [
+    "Matei Zaharia",
+    "Dhruba Borthakur",
+    "Joydeep Sen Sarma",
+    "Khaled Elmeleegy",
+    "Scott Shenker",
+    "Ion Stoica"
+   ],
+   "year": 2010,
+   "venue": "Proceedings of the 5th European conference on Computer systems",
+   "doi": "10.1145/1755913.1755940",
+   "citation_count": 991,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "vavilapalli2013": {
+   "title": "Apache Hadoop YARN: yet another resource negotiator",
+   "authors": [
+    "Vinod Kumar Vavilapalli",
+    "Arun C. Murthy",
+    "Chris Douglas",
+    "Sharad Agarwal",
+    "Mahadev Konar",
+    "Robert Evans",
+    "Thomas Graves",
+    "Jason Lowe",
+    "Hitesh Shah",
+    "Siddharth Seth",
+    "Bikas Saha",
+    "Carlo Curino",
+    "Owen O'Malley",
+    "Sanjay Radia",
+    "Benjamin Reed",
+    "Eric Baldeschwieler"
+   ],
+   "year": 2013,
+   "venue": "Proceedings of the 4th annual Symposium on Cloud Computing",
+   "doi": "10.1145/2523616.2523633",
+   "citation_count": 1445,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "verma2015": {
+   "title": "Large-scale cluster management at Google with Borg",
+   "authors": [
+    "Abhishek Verma",
+    "Luis Pedrosa",
+    "Madhukar Korupolu",
+    "David Oppenheimer",
+    "Eric Tune",
+    "John Wilkes"
+   ],
+   "year": 2015,
+   "venue": "Proceedings of the Tenth European Conference on Computer Systems",
+   "doi": "10.1145/2741948.2741964",
+   "citation_count": 1128,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ousterhout2013": {
+   "title": "Sparrow: distributed, low latency scheduling",
+   "authors": [
+    "Kay Ousterhout",
+    "Patrick Wendell",
+    "Matei Zaharia",
+    "Ion Stoica"
+   ],
+   "year": 2013,
+   "venue": "Proceedings of the Twenty-Fourth ACM Symposium on Operating Systems Principles",
+   "doi": "10.1145/2517349.2522716",
+   "citation_count": 445,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "ghodsi2013": {
+   "title": "Choosy: max-min fair sharing for datacenter jobs with constraints",
+   "authors": [
+    "Ali Ghodsi",
+    "Matei Zaharia",
+    "Scott Shenker",
+    "Ion Stoica"
+   ],
+   "year": 2013,
+   "venue": "Proceedings of the 8th ACM European Conference on Computer Systems",
+   "doi": "10.1145/2465351.2465387",
+   "citation_count": 126,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "aguilera2008": {
+   "title": "A practical scalable distributed B-tree",
+   "authors": [
+    "Marcos K. Aguilera",
+    "Wojciech Golab",
+    "Mehul A. Shah"
+   ],
+   "year": 2008,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/1453856.1453922",
+   "citation_count": 87,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "barroso2003": {
+   "title": "Web search for a planet: the google cluster architecture",
+   "authors": [
+    "L.A. Barroso",
+    "J. Dean",
+    "U. Holzle"
+   ],
+   "year": 2003,
+   "venue": "IEEE Micro",
+   "doi": "10.1109/mm.2003.1196112",
+   "citation_count": 670,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "selinger1979": {
+   "title": "Access path selection in a relational database management system",
+   "authors": [
+    "P. Griffiths Selinger",
+    "M. M. Astrahan",
+    "D. D. Chamberlin",
+    "R. A. Lorie",
+    "T. G. Price"
+   ],
+   "year": 1979,
+   "venue": "Proceedings of the 1979 ACM SIGMOD international conference on Management of data - SIGMOD '79",
+   "doi": "10.1145/582095.582099",
+   "citation_count": 1290,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "graefe1993b": {
+   "title": "The Volcano optimizer generator: extensibility and efficient search",
+   "authors": [
+    "G. Graefe",
+    "W.J. McKenna"
+   ],
+   "year": 1993,
+   "venue": "Proceedings of IEEE 9th International Conference on Data Engineering",
+   "doi": "10.1109/icde.1993.344061",
+   "citation_count": 171,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "graefe1994": {
+   "title": "Volcano-an extensible and parallel query evaluation system",
+   "authors": [
+    "G. Graefe"
+   ],
+   "year": 1994,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "doi": "10.1109/69.273032",
+   "citation_count": 271,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "chaudhuri1998": {
+   "title": "An overview of query optimization in relational systems",
+   "authors": [
+    "Surajit Chaudhuri"
+   ],
+   "year": 1998,
+   "venue": "Proceedings of the seventeenth ACM SIGACT-SIGMOD-SIGART symposium on Principles of database systems",
+   "doi": "10.1145/275487.275492",
+   "citation_count": 398,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ioannidis1996": {
+   "title": "Query optimization",
+   "authors": [
+    "Yannis E. Ioannidis"
+   ],
+   "year": 1996,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/234313.234367",
+   "citation_count": 173,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "leis2015": {
+   "title": "How good are query optimizers, really?",
+   "authors": [
+    "Viktor Leis",
+    "Andrey Gubichev",
+    "Atanas Mirchev",
+    "Peter Boncz",
+    "Alfons Kemper",
+    "Thomas Neumann"
+   ],
+   "year": 2015,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2850583.2850594",
+   "citation_count": 680,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "moerkotte2008": {
+   "title": "Dynamic programming strikes back",
+   "authors": [
+    "Guido Moerkotte",
+    "Thomas Neumann"
+   ],
+   "year": 2008,
+   "venue": "Proceedings of the 2008 ACM SIGMOD international conference on Management of data",
+   "doi": "10.1145/1376616.1376672",
+   "citation_count": 85,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "neumann2011": {
+   "title": "Efficiently compiling efficient query plans for modern hardware",
+   "authors": [
+    "Thomas Neumann"
+   ],
+   "year": 2011,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2002938.2002940",
+   "citation_count": 391,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "abadi2008": {
+   "title": "Column-stores vs. row-stores: how different are they really?",
+   "authors": [
+    "Daniel J. Abadi",
+    "Samuel R. Madden",
+    "Nabil Hachem"
+   ],
+   "year": 2008,
+   "venue": "Proceedings of the 2008 ACM SIGMOD international conference on Management of data",
+   "doi": "10.1145/1376616.1376712",
+   "citation_count": 342,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "abadi2006": {
+   "title": "Integrating compression and execution in column-oriented database systems",
+   "authors": [
+    "Daniel Abadi",
+    "Samuel Madden",
+    "Miguel Ferreira"
+   ],
+   "year": 2006,
+   "venue": "Proceedings of the 2006 ACM SIGMOD international conference on Management of data",
+   "doi": "10.1145/1142473.1142548",
+   "citation_count": 410,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "kossmann2020": {
+   "title": "Magic mirror in my hand, which is the best in the land?",
+   "authors": [
+    "Jan Kossmann",
+    "Stefan Halfpap",
+    "Marcel Jankrift",
+    "Rainer Schlosser"
+   ],
+   "year": 2020,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/3407790.3407832",
+   "citation_count": 91,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "finkelstein1988": {
+   "title": "Physical database design for relational databases",
+   "authors": [
+    "S. Finkelstein",
+    "M. Schkolnick",
+    "P. Tiberio"
+   ],
+   "year": 1988,
+   "venue": "ACM Transactions on Database Systems",
+   "doi": "10.1145/42201.42205",
+   "citation_count": 154,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "gupta1993": {
+   "title": "Maintaining views incrementally",
+   "authors": [
+    "Ashish Gupta",
+    "Inderpal Singh Mumick",
+    "V. S. Subrahmanian"
+   ],
+   "year": 1993,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/170036.170066",
+   "citation_count": 132,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "blakeley1986": {
+   "title": "Efficiently updating materialized views",
+   "authors": [
+    "Jose A. Blakeley",
+    "Per-Ake Larson",
+    "Frank Wm Tompa"
+   ],
+   "year": 1986,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/16856.16861",
+   "citation_count": 145,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "mullin1990": {
+   "title": "Optimal semijoins for distributed database systems",
+   "authors": [
+    "J.K. Mullin"
+   ],
+   "year": 1990,
+   "venue": "IEEE Transactions on Software Engineering",
+   "doi": "10.1109/32.52778",
+   "citation_count": 114,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "agrawal2004": {
+   "title": "Integrating vertical and horizontal partitioning into automated physical database design",
+   "authors": [
+    "Sanjay Agrawal",
+    "Vivek Narasayya",
+    "Beverly Yang"
+   ],
+   "year": 2004,
+   "venue": "Proceedings of the 2004 ACM SIGMOD international conference on Management of data",
+   "doi": "10.1145/1007568.1007609",
+   "citation_count": 246,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "navathe1984": {
+   "title": "Vertical partitioning algorithms for database design",
+   "authors": [
+    "Shamkant Navathe",
+    "Stefano Ceri",
+    "Gio Wiederhold",
+    "Jinglie Dou"
+   ],
+   "year": 1984,
+   "venue": "ACM Transactions on Database Systems",
+   "doi": "10.1145/1994.2209",
+   "citation_count": 293,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bayer1977": {
+   "title": "Prefix B-trees",
+   "authors": [
+    "Rudolf Bayer",
+    "Karl Unterauer"
+   ],
+   "year": 1977,
+   "venue": "ACM Transactions on Database Systems",
+   "doi": "10.1145/320521.320530",
+   "citation_count": 198,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "title typography from the curated registry; the Crossref title carries markup"
+   ]
+  },
+  "rao2000": {
+   "title": "Making B+- trees cache conscious in main memory",
+   "authors": [
+    "Jun Rao",
+    "Kenneth A. Ross"
+   ],
+   "year": 2000,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/335191.335449",
+   "citation_count": 104,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "manegold2000": {
+   "title": "Optimizing database architecture for the new bottleneck: memory access",
+   "authors": [
+    "Stefan Manegold",
+    "Peter A. Boncz",
+    "Martin L. Kersten"
+   ],
+   "year": 2000,
+   "venue": "The VLDB Journal",
+   "doi": "10.1007/s007780000031",
+   "citation_count": 101,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "dijkstra1959": {
+   "title": "A note on two problems in connexion with graphs",
+   "authors": [
+    "E. W. Dijkstra"
+   ],
+   "year": 1959,
+   "venue": "Numerische Mathematik",
+   "doi": "10.1007/bf01386390",
+   "citation_count": 19524,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bellman1958": {
+   "title": "On a routing problem",
+   "authors": [
+    "Richard Bellman"
+   ],
+   "year": 1958,
+   "venue": "Quarterly of Applied Mathematics",
+   "doi": "10.1090/qam/102435",
+   "citation_count": 2053,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "geisberger2008": {
+   "title": "Contraction Hierarchies: Faster and Simpler Hierarchical Routing in Road Networks",
+   "authors": [
+    "Robert Geisberger",
+    "Peter Sanders",
+    "Dominik Schultes",
+    "Daniel Delling"
+   ],
+   "year": 2008,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/978-3-540-68552-4_24",
+   "citation_count": 400,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "meyer2003": {
+   "title": "Δ-stepping: a parallelizable shortest path algorithm",
+   "authors": [
+    "U. Meyer",
+    "P. Sanders"
+   ],
+   "year": 2003,
+   "venue": "Journal of Algorithms",
+   "doi": "10.1016/s0196-6774(03)00076-2",
+   "citation_count": 262,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "tarjan1975": {
+   "title": "Efficiency of a Good But Not Linear Set Union Algorithm",
+   "authors": [
+    "Robert Endre Tarjan"
+   ],
+   "year": 1975,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/321879.321884",
+   "citation_count": 1039,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "galler1964": {
+   "title": "An improved equivalence algorithm",
+   "authors": [
+    "Bernard A. Galler",
+    "Michael J. Fisher"
+   ],
+   "year": 1964,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/364099.364331",
+   "citation_count": 237,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "blondel2008": {
+   "title": "Fast unfolding of communities in large networks",
+   "authors": [
+    "Vincent D Blondel",
+    "Jean-Loup Guillaume",
+    "Renaud Lambiotte",
+    "Etienne Lefebvre"
+   ],
+   "year": 2008,
+   "venue": "Journal of Statistical Mechanics: Theory and Experiment",
+   "doi": "10.1088/1742-5468/2008/10/p10008",
+   "citation_count": 18313,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "traag2019": {
+   "title": "From Louvain to Leiden: guaranteeing well-connected communities",
+   "authors": [
+    "V. A. Traag",
+    "L. Waltman",
+    "N. J. van Eck"
+   ],
+   "year": 2019,
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-019-41695-z",
+   "citation_count": 6207,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "girvan2002": {
+   "title": "Community structure in social and biological networks",
+   "authors": [
+    "M. Girvan",
+    "M. E. J. Newman"
+   ],
+   "year": 2002,
+   "venue": "Proceedings of the National Academy of Sciences",
+   "doi": "10.1073/pnas.122653799",
+   "citation_count": 12614,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "fortunato2010": {
+   "title": "Community detection in graphs",
+   "authors": [
+    "Santo Fortunato"
+   ],
+   "year": 2010,
+   "venue": "Physics Reports",
+   "doi": "10.1016/j.physrep.2009.11.002",
+   "citation_count": 8863,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "kleinberg1999": {
+   "title": "Authoritative sources in a hyperlinked environment",
+   "authors": [
+    "Jon M. Kleinberg"
+   ],
+   "year": 1999,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/324133.324140",
+   "citation_count": 5860,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "haveliwala2002": {
+   "title": "Topic-sensitive PageRank",
+   "authors": [
+    "Taher H. Haveliwala"
+   ],
+   "year": 2002,
+   "venue": "Proceedings of the 11th international conference on World Wide Web",
+   "doi": "10.1145/511446.511513",
+   "citation_count": 914,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "tarjan1972": {
+   "title": "Depth-First Search and Linear Graph Algorithms",
+   "authors": [
+    "Robert Tarjan"
+   ],
+   "year": 1972,
+   "venue": "SIAM Journal on Computing",
+   "doi": "10.1137/0201010",
+   "citation_count": 4795,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "sharir1981": {
+   "title": "A strong-connectivity algorithm and its applications in data flow analysis",
+   "authors": [
+    "M. Sharir"
+   ],
+   "year": 1981,
+   "venue": "Computers & Mathematics with Applications",
+   "doi": "10.1016/0898-1221(81)90008-0",
+   "citation_count": 220,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "johnson1975": {
+   "title": "Finding All the Elementary Circuits of a Directed Graph",
+   "authors": [
+    "Donald B. Johnson"
+   ],
+   "year": 1975,
+   "venue": "SIAM Journal on Computing",
+   "doi": "10.1137/0204007",
+   "citation_count": 672,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "kruskal1956": {
+   "title": "On the shortest spanning subtree of a graph and the traveling salesman problem",
+   "authors": [
+    "Joseph B. Kruskal"
+   ],
+   "year": 1956,
+   "venue": "Proceedings of the American Mathematical Society",
+   "doi": "10.1090/s0002-9939-1956-0078686-7",
+   "citation_count": 4100,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "prim1957": {
+   "title": "Shortest Connection Networks And Some Generalizations",
+   "authors": [
+    "R. C. Prim"
+   ],
+   "year": 1957,
+   "venue": "Bell System Technical Journal",
+   "doi": "10.1002/j.1538-7305.1957.tb01515.x",
+   "citation_count": 3484,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "karger1995": {
+   "title": "A randomized linear-time algorithm to find minimum spanning trees",
+   "authors": [
+    "David R. Karger",
+    "Philip N. Klein",
+    "Robert E. Tarjan"
+   ],
+   "year": 1995,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/201019.201022",
+   "citation_count": 284,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "beamer2012": {
+   "title": "Direction-optimizing Breadth-First Search",
+   "authors": [
+    "Scott Beamer",
+    "Krste Asanovic",
+    "David Patterson"
+   ],
+   "year": 2012,
+   "venue": "2012 International Conference for High Performance Computing, Networking, Storage and Analysis",
+   "doi": "10.1109/sc.2012.50",
+   "citation_count": 253,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "hopcroft1973": {
+   "title": "Algorithm 447: efficient algorithms for graph manipulation",
+   "authors": [
+    "John Hopcroft",
+    "Robert Tarjan"
+   ],
+   "year": 1973,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/362248.362272",
+   "citation_count": 812,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ullmann1976": {
+   "title": "An Algorithm for Subgraph Isomorphism",
+   "authors": [
+    "J. R. Ullmann"
+   ],
+   "year": 1976,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/321921.321925",
+   "citation_count": 1750,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "cordella2004": {
+   "title": "A (sub)graph isomorphism algorithm for matching large graphs",
+   "authors": [
+    "L.P. Cordella",
+    "P. Foggia",
+    "C. Sansone",
+    "M. Vento"
+   ],
+   "year": 2004,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "doi": "10.1109/tpami.2004.75",
+   "citation_count": 1232,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "akoglu2015": {
+   "title": "Graph based anomaly detection and description: a survey",
+   "authors": [
+    "Leman Akoglu",
+    "Hanghang Tong",
+    "Danai Koutra"
+   ],
+   "year": 2014,
+   "venue": "Data Mining and Knowledge Discovery",
+   "doi": "10.1007/s10618-014-0365-y",
+   "citation_count": 1316,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "noble2003": {
+   "title": "Graph-based anomaly detection",
+   "authors": [
+    "Caleb C. Noble",
+    "Diane J. Cook"
+   ],
+   "year": 2003,
+   "venue": "Proceedings of the ninth ACM SIGKDD international conference on Knowledge discovery and data mining",
+   "doi": "10.1145/956750.956831",
+   "citation_count": 330,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "boldi2004": {
+   "title": "The webgraph framework I: compression techniques",
+   "authors": [
+    "P. Boldi",
+    "S. Vigna"
+   ],
+   "year": 2004,
+   "venue": "Proceedings of the 13th international conference on World Wide Web",
+   "doi": "10.1145/988672.988752",
+   "citation_count": 866,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "shun2013": {
+   "title": "Ligra: a lightweight graph processing framework for shared memory",
+   "authors": [
+    "Julian Shun",
+    "Guy E. Blelloch"
+   ],
+   "year": 2013,
+   "venue": "ACM SIGPLAN Notices",
+   "doi": "10.1145/2517327.2442530",
+   "citation_count": 197,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "malewicz2010": {
+   "title": "Pregel: a system for large-scale graph processing",
+   "authors": [
+    "Grzegorz Malewicz",
+    "Matthew H. Austern",
+    "Aart J.C Bik",
+    "James C. Dehnert",
+    "Ilan Horn",
+    "Naty Leiser",
+    "Grzegorz Czajkowski"
+   ],
+   "year": 2010,
+   "venue": "Proceedings of the 2010 ACM SIGMOD International Conference on Management of data",
+   "doi": "10.1145/1807167.1807184",
+   "citation_count": 2564,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "low2012": {
+   "title": "Distributed GraphLab: a framework for machine learning and data mining in the cloud",
+   "authors": [
+    "Yucheng Low",
+    "Danny Bickson",
+    "Joseph Gonzalez",
+    "Carlos Guestrin",
+    "Aapo Kyrola",
+    "Joseph M. Hellerstein"
+   ],
+   "year": 2012,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2212351.2212354",
+   "citation_count": 1312,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "valiant1990": {
+   "title": "A bridging model for parallel computation",
+   "authors": [
+    "Leslie G. Valiant"
+   ],
+   "year": 1990,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/79173.79181",
+   "citation_count": 2638,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "elias1975": {
+   "title": "Universal codeword sets and representations of the integers",
+   "authors": [
+    "P. Elias"
+   ],
+   "year": 1975,
+   "venue": "IEEE Transactions on Information Theory",
+   "doi": "10.1109/tit.1975.1055349",
+   "citation_count": 868,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "lemire2015": {
+   "title": "Decoding billions of integers per second through vectorization",
+   "authors": [
+    "D. Lemire",
+    "L. Boytsov"
+   ],
+   "year": 2013,
+   "venue": "Software: Practice and Experience",
+   "doi": "10.1002/spe.2203",
+   "citation_count": 228,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "zukowski2006": {
+   "title": "Super-Scalar RAM-CPU Cache Compression",
+   "authors": [
+    "M. Zukowski",
+    "S. Heman",
+    "N. Nes",
+    "P. Boncz"
+   ],
+   "year": 2006,
+   "venue": "22nd International Conference on Data Engineering (ICDE'06)",
+   "doi": "10.1109/icde.2006.150",
+   "citation_count": 325,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "williams1999": {
+   "title": "Compressing Integers for Fast File Access",
+   "authors": [
+    "H. E. Williams"
+   ],
+   "year": 1999,
+   "venue": "The Computer Journal",
+   "doi": "10.1093/comjnl/42.3.193",
+   "citation_count": 147,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "pelkonen2015": {
+   "title": "Gorilla: a fast, scalable, in-memory time series database",
+   "authors": [
+    "Tuomas Pelkonen",
+    "Scott Franklin",
+    "Justin Teller",
+    "Paul Cavallaro",
+    "Qi Huang",
+    "Justin Meza",
+    "Kaushik Veeraraghavan"
+   ],
+   "year": 2015,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2824032.2824078",
+   "citation_count": 264,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "liakos2022": {
+   "title": "Chimp: efficient lossless floating point compression for time series databases",
+   "authors": [
+    "Panagiotis Liakos",
+    "Katia Papakonstantinopoulou",
+    "Yannis Kotidis"
+   ],
+   "year": 2022,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/3551793.3551852",
+   "citation_count": 82,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "blalock2018": {
+   "title": "Sprintz: Time Series Compression for the Internet of Things",
+   "authors": [
+    "Davis Blalock",
+    "Samuel Madden",
+    "John Guttag"
+   ],
+   "year": 2018,
+   "venue": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+   "doi": "10.1145/3264903",
+   "citation_count": 121,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "lazaridis2003": {
+   "title": "Capturing sensor-generated time series with quality guarantees",
+   "authors": [
+    "I. Lazaridis",
+    "S. Mehrotra"
+   ],
+   "year": 2003,
+   "venue": "Proceedings 19th International Conference on Data Engineering (Cat. No.03CH37405)",
+   "doi": "10.1109/icde.2003.1260811",
+   "citation_count": 103,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "buluc2009": {
+   "title": "Parallel sparse matrix-vector and matrix-transpose-vector multiplication using compressed sparse blocks",
+   "authors": [
+    "Aydin Buluç",
+    "Jeremy T. Fineman",
+    "Matteo Frigo",
+    "John R. Gilbert",
+    "Charles E. Leiserson"
+   ],
+   "year": 2009,
+   "venue": "Proceedings of the twenty-first annual symposium on Parallelism in algorithms and architectures",
+   "doi": "10.1145/1583991.1584053",
+   "citation_count": 280,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "robinson1967": {
+   "title": "Results of a prototype television bandwidth compression scheme",
+   "authors": [
+    "A.H. Robinson",
+    "C. Cherry"
+   ],
+   "year": 1967,
+   "venue": "Proceedings of the IEEE",
+   "doi": "10.1109/proc.1967.5493",
+   "citation_count": 129,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "spring2000": {
+   "title": "A protocol-independent technique for eliminating redundant network traffic",
+   "authors": [
+    "Neil T. Spring",
+    "David Wetherall"
+   ],
+   "year": 2000,
+   "venue": "Proceedings of the conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+   "doi": "10.1145/347059.347408",
+   "citation_count": 127,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "nagle1984": {
+   "title": "Congestion Control in IP/TCP Internetworks",
+   "authors": [
+    "J. Nagle"
+   ],
+   "year": 1984,
+   "venue": "",
+   "doi": "10.17487/rfc896",
+   "citation_count": 201,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "reed1960": {
+   "title": "Polynomial Codes Over Certain Finite Fields",
+   "authors": [
+    "I. S. Reed",
+    "G. Solomon"
+   ],
+   "year": 1960,
+   "venue": "Journal of the Society for Industrial and Applied Mathematics",
+   "doi": "10.1137/0108018",
+   "citation_count": 2936,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "dimakis2010": {
+   "title": "Network Coding for Distributed Storage Systems",
+   "authors": [
+    "Alexandros G. Dimakis",
+    "P. Brighten Godfrey",
+    "Yunnan Wu",
+    "Martin J. Wainwright",
+    "Kannan Ramchandran"
+   ],
+   "year": 2010,
+   "venue": "IEEE Transactions on Information Theory",
+   "doi": "10.1109/tit.2010.2054295",
+   "citation_count": 1527,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "rabin1989": {
+   "title": "Efficient dispersal of information for security, load balancing, and fault tolerance",
+   "authors": [
+    "Michael O. Rabin"
+   ],
+   "year": 1989,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/62044.62050",
+   "citation_count": 956,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "luby2002": {
+   "title": "LT codes",
+   "authors": [
+    "M. Luby"
+   ],
+   "year": 2002,
+   "venue": "The 43rd Annual IEEE Symposium on Foundations of Computer Science, 2002. Proceedings.",
+   "doi": "10.1109/sfcs.2002.1181950",
+   "citation_count": 2025,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "sathiamoorthy2013": {
+   "title": "XORing elephants: novel erasure codes for big data",
+   "authors": [
+    "Maheswaran Sathiamoorthy",
+    "Megasthenis Asteris",
+    "Dimitris Papailiopoulos",
+    "Alexandros G. Dimakis",
+    "Ramkumar Vadali",
+    "Scott Chen",
+    "Dhruba Borthakur"
+   ],
+   "year": 2013,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2535573.2488339",
+   "citation_count": 590,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "patterson1988": {
+   "title": "A case for redundant arrays of inexpensive disks (RAID)",
+   "authors": [
+    "David A. Patterson",
+    "Garth Gibson",
+    "Randy H. Katz"
+   ],
+   "year": 1988,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/971701.50214",
+   "citation_count": 336,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "peterson1961": {
+   "title": "Cyclic Codes for Error Detection",
+   "authors": [
+    "W. Peterson",
+    "D. Brown"
+   ],
+   "year": 1961,
+   "venue": "Proceedings of the IRE",
+   "doi": "10.1109/jrproc.1961.287814",
+   "citation_count": 452,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "koopman2004": {
+   "title": "Cyclic redundancy code (CRC) polynomial selection for embedded networks",
+   "authors": [
+    "P. Koopman",
+    "T. Chakravarty"
+   ],
+   "year": 2004,
+   "venue": "International Conference on Dependable Systems and Networks, 2004",
+   "doi": "10.1109/dsn.2004.1311885",
+   "citation_count": 248,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "fletcher1982": {
+   "title": "An Arithmetic Checksum for Serial Transmissions",
+   "authors": [
+    "J. Fletcher"
+   ],
+   "year": 1982,
+   "venue": "IEEE Transactions on Communications",
+   "doi": "10.1109/tcom.1982.1095369",
+   "citation_count": 78,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "stone2000": {
+   "title": "When the CRC and TCP checksum disagree",
+   "authors": [
+    "Jonathan Stone",
+    "Craig Partridge"
+   ],
+   "year": 2000,
+   "venue": "Proceedings of the conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+   "doi": "10.1145/347059.347561",
+   "citation_count": 45,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "hamming1950": {
+   "title": "Error Detecting and Error Correcting Codes",
+   "authors": [
+    "R. W. Hamming"
+   ],
+   "year": 1950,
+   "venue": "Bell System Technical Journal",
+   "doi": "10.1002/j.1538-7305.1950.tb00463.x",
+   "citation_count": 4498,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "gallager1962": {
+   "title": "Low-Density Parity-Check Codes",
+   "authors": [
+    "Robert G. Gallager"
+   ],
+   "year": 1963,
+   "venue": "",
+   "doi": "10.7551/mitpress/4347.001.0001",
+   "citation_count": 3719,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "merkle1988": {
+   "title": "A Digital Signature Based on a Conventional Encryption Function",
+   "authors": [
+    "Ralph C. Merkle"
+   ],
+   "year": 1988,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/3-540-48184-2_32",
+   "citation_count": 1044,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "merkle1980": {
+   "title": "Protocols for Public Key Cryptosystems",
+   "authors": [
+    "Ralph C. Merkle"
+   ],
+   "year": 1980,
+   "venue": "1980 IEEE Symposium on Security and Privacy",
+   "doi": "10.1109/sp.1980.10006",
+   "citation_count": 872,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "rivest1978": {
+   "title": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems",
+   "authors": [
+    "R. L. Rivest",
+    "A. Shamir",
+    "L. Adleman"
+   ],
+   "year": 1978,
+   "venue": "",
+   "doi": "10.21236/ada606588",
+   "citation_count": 372,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "diffie1976": {
+   "title": "New directions in cryptography",
+   "authors": [
+    "W. Diffie",
+    "M. Hellman"
+   ],
+   "year": 1976,
+   "venue": "IEEE Transactions on Information Theory",
+   "doi": "10.1109/tit.1976.1055638",
+   "citation_count": 10204,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "johnson2001": {
+   "title": "The Elliptic Curve Digital Signature Algorithm (ECDSA)",
+   "authors": [
+    "Don Johnson",
+    "Alfred Menezes",
+    "Scott Vanstone"
+   ],
+   "year": 2001,
+   "venue": "International Journal of Information Security",
+   "doi": "10.1007/s102070100002",
+   "citation_count": 1757,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "haber1991": {
+   "title": "How to time-stamp a digital document",
+   "authors": [
+    "Stuart Haber",
+    "W. Scott Stornetta"
+   ],
+   "year": 1991,
+   "venue": "Journal of Cryptology",
+   "doi": "10.1007/bf00196791",
+   "citation_count": 847,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "damgard1990": {
+   "title": "A Design Principle for Hash Functions",
+   "authors": [
+    "Ivan Bjerre Damgård"
+   ],
+   "year": 1990,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/0-387-34805-0_39",
+   "citation_count": 628,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "bertoni2013": {
+   "title": "Keccak",
+   "authors": [
+    "Guido Bertoni",
+    "Joan Daemen",
+    "Michaël Peeters",
+    "Gilles Van Assche"
+   ],
+   "year": 2013,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/978-3-642-38348-9_19",
+   "citation_count": 255,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "wang2005": {
+   "title": "How to Break MD5 and Other Hash Functions",
+   "authors": [
+    "Xiaoyun Wang",
+    "Hongbo Yu"
+   ],
+   "year": 2005,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/11426639_2",
+   "citation_count": 672,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "rogaway2004": {
+   "title": "Cryptographic Hash-Function Basics: Definitions, Implications, and Separations for Preimage Resistance, Second-Preimage Resistance, and Collision Resistance",
+   "authors": [
+    "Phillip Rogaway",
+    "Thomas Shrimpton"
+   ],
+   "year": 2004,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/978-3-540-25937-4_24",
+   "citation_count": 373,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ateniese2007": {
+   "title": "Provable data possession at untrusted stores",
+   "authors": [
+    "Giuseppe Ateniese",
+    "Randal Burns",
+    "Reza Curtmola",
+    "Joseph Herring",
+    "Lea Kissner",
+    "Zachary Peterson",
+    "Dawn Song"
+   ],
+   "year": 2007,
+   "venue": "Proceedings of the 14th ACM conference on Computer and communications security",
+   "doi": "10.1145/1315245.1315318",
+   "citation_count": 1511,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "juels2007": {
+   "title": "Pors: proofs of retrievability for large files",
+   "authors": [
+    "Ari Juels",
+    "Burton S. Kaliski"
+   ],
+   "year": 2007,
+   "venue": "Proceedings of the 14th ACM conference on Computer and communications security",
+   "doi": "10.1145/1315245.1315317",
+   "citation_count": 1270,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "laurie2014": {
+   "title": "Certificate Transparency",
+   "authors": [
+    "B. Laurie",
+    "A. Langley",
+    "E. Kasper"
+   ],
+   "year": 2013,
+   "venue": "",
+   "doi": "10.17487/rfc6962",
+   "citation_count": 321,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bairavasundaram2008": {
+   "title": "An analysis of data corruption in the storage stack",
+   "authors": [
+    "Lakshmi N. Bairavasundaram",
+    "Andrea C. Arpaci-Dusseau",
+    "Remzi H. Arpaci-Dusseau",
+    "Garth R. Goodson",
+    "Bianca Schroeder"
+   ],
+   "year": 2008,
+   "venue": "ACM Transactions on Storage",
+   "doi": "10.1145/1416944.1416947",
+   "citation_count": 133,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "schroeder2009": {
+   "title": "DRAM errors in the wild: a large-scale field study",
+   "authors": [
+    "Bianca Schroeder",
+    "Eduardo Pinheiro",
+    "Wolf-Dietrich Weber"
+   ],
+   "year": 2009,
+   "venue": "ACM SIGMETRICS Performance Evaluation Review",
+   "doi": "10.1145/2492101.1555372",
+   "citation_count": 129,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "parker1983": {
+   "title": "Detection of Mutual Inconsistency in Distributed Systems",
+   "authors": [
+    "D.S. Parker",
+    "G.J. Popek",
+    "G. Rudisin",
+    "A. Stoughton",
+    "B.J. Walker",
+    "E. Walton",
+    "J.M. Chow",
+    "D. Edwards",
+    "S. Kiser",
+    "C. Kline"
+   ],
+   "year": 1983,
+   "venue": "IEEE Transactions on Software Engineering",
+   "doi": "10.1109/tse.1983.236733",
+   "citation_count": 203,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "shapiro2011": {
+   "title": "Conflict-Free Replicated Data Types",
+   "authors": [
+    "Marc Shapiro",
+    "Nuno Preguiça",
+    "Carlos Baquero",
+    "Marek Zawirski"
+   ],
+   "year": 2011,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/978-3-642-24550-3_29",
+   "citation_count": 509,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "mykletun2006": {
+   "title": "Authentication and integrity in outsourced databases",
+   "authors": [
+    "Einar Mykletun",
+    "Maithili Narasimha",
+    "Gene Tsudik"
+   ],
+   "year": 2006,
+   "venue": "ACM Transactions on Storage",
+   "doi": "10.1145/1149976.1149977",
+   "citation_count": 188,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "li2006": {
+   "title": "Dynamic authenticated index structures for outsourced databases",
+   "authors": [
+    "Feifei Li",
+    "Marios Hadjieleftheriou",
+    "George Kollios",
+    "Leonid Reyzin"
+   ],
+   "year": 2006,
+   "venue": "Proceedings of the 2006 ACM SIGMOD international conference on Management of data",
+   "doi": "10.1145/1142473.1142488",
+   "citation_count": 306,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "peng2005": {
+   "title": "Feature selection based on mutual information criteria of max-dependency, max-relevance, and min-redundancy",
+   "authors": [
+    "Hanchuan Peng",
+    "Fuhui Long",
+    "C. Ding"
+   ],
+   "year": 2005,
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "doi": "10.1109/tpami.2005.159",
+   "citation_count": 9240,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "nemhauser1978": {
+   "title": "An analysis of approximations for maximizing submodular set functions—I",
+   "authors": [
+    "G. L. Nemhauser",
+    "L. A. Wolsey",
+    "M. L. Fisher"
+   ],
+   "year": 1978,
+   "venue": "Mathematical Programming",
+   "doi": "10.1007/bf01588971",
+   "citation_count": 3210,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "kohavi1997": {
+   "title": "Wrappers for feature subset selection",
+   "authors": [
+    "Ron Kohavi",
+    "George H. John"
+   ],
+   "year": 1997,
+   "venue": "Artificial Intelligence",
+   "doi": "10.1016/s0004-3702(97)00043-x",
+   "citation_count": 6809,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "sculley2010": {
+   "title": "Web-scale k-means clustering",
+   "authors": [
+    "D. Sculley"
+   ],
+   "year": 2010,
+   "venue": "Proceedings of the 19th international conference on World wide web",
+   "doi": "10.1145/1772690.1772862",
+   "citation_count": 937,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bahmani2012": {
+   "title": "Scalable k-means++",
+   "authors": [
+    "Bahman Bahmani",
+    "Benjamin Moseley",
+    "Andrea Vattani",
+    "Ravi Kumar",
+    "Sergei Vassilvitskii"
+   ],
+   "year": 2012,
+   "venue": "Proceedings of the VLDB Endowment",
+   "doi": "10.14778/2180912.2180915",
+   "citation_count": 515,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "lloyd1982": {
+   "title": "Least squares quantization in PCM",
+   "authors": [
+    "S. Lloyd"
+   ],
+   "year": 1982,
+   "venue": "IEEE Transactions on Information Theory",
+   "doi": "10.1109/tit.1982.1056489",
+   "citation_count": 13334,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "zhang1996": {
+   "title": "BIRCH: an efficient data clustering method for very large databases",
+   "authors": [
+    "Tian Zhang",
+    "Raghu Ramakrishnan",
+    "Miron Livny"
+   ],
+   "year": 1996,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/235968.233324",
+   "citation_count": 2088,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "chen2016": {
+   "title": "XGBoost: A Scalable Tree Boosting System",
+   "authors": [
+    "Tianqi Chen",
+    "Carlos Guestrin"
+   ],
+   "year": 2016,
+   "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+   "doi": "10.1145/2939672.2939785",
+   "citation_count": 53706,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "boyd2011": {
+   "title": "Distributed Optimization and Statistical Learning via the Alternating Direction Method of Multipliers",
+   "authors": [
+    "Stephen Boyd"
+   ],
+   "year": 2010,
+   "venue": "",
+   "doi": "10.1561/9781601984616",
+   "citation_count": 1260,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bottou2018": {
+   "title": "Optimization Methods for Large-Scale Machine Learning",
+   "authors": [
+    "Léon Bottou",
+    "Frank E. Curtis",
+    "Jorge Nocedal"
+   ],
+   "year": 2018,
+   "venue": "SIAM Review",
+   "doi": "10.1137/16m1080173",
+   "citation_count": 2411,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bottou2010": {
+   "title": "Large-Scale Machine Learning with Stochastic Gradient Descent",
+   "authors": [
+    "Léon Bottou"
+   ],
+   "year": 2010,
+   "venue": "Proceedings of COMPSTAT'2010",
+   "doi": "10.1007/978-3-7908-2604-3_16",
+   "citation_count": 3731,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "robbins1951": {
+   "title": "A Stochastic Approximation Method",
+   "authors": [
+    "Herbert Robbins",
+    "Sutton Monro"
+   ],
+   "year": 1951,
+   "venue": "The Annals of Mathematical Statistics",
+   "doi": "10.1214/aoms/1177729586",
+   "citation_count": 7423,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "mcmahan2013": {
+   "title": "Ad click prediction: a view from the trenches",
+   "authors": [
+    "H. Brendan McMahan",
+    "Gary Holt",
+    "D. Sculley",
+    "Michael Young",
+    "Dietmar Ebner",
+    "Julian Grady",
+    "Lan Nie",
+    "Todd Phillips",
+    "Eugene Davydov",
+    "Daniel Golovin",
+    "Sharat Chikkerur",
+    "Dan Liu",
+    "Martin Wattenberg",
+    "Arnar Mar Hrafnkelsson",
+    "Tom Boulos",
+    "Jeremy Kubica"
+   ],
+   "year": 2013,
+   "venue": "Proceedings of the 19th ACM SIGKDD international conference on Knowledge discovery and data mining",
+   "doi": "10.1145/2487575.2488200",
+   "citation_count": 642,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "domingos2000": {
+   "title": "Mining high-speed data streams",
+   "authors": [
+    "Pedro Domingos",
+    "Geoff Hulten"
+   ],
+   "year": 2000,
+   "venue": "Proceedings of the sixth ACM SIGKDD international conference on Knowledge discovery and data mining",
+   "doi": "10.1145/347090.347107",
+   "citation_count": 1505,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "halko2011": {
+   "title": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions",
+   "authors": [
+    "N. Halko",
+    "P. G. Martinsson",
+    "J. A. Tropp"
+   ],
+   "year": 2011,
+   "venue": "SIAM Review",
+   "doi": "10.1137/090771806",
+   "citation_count": 3095,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "pearson1901": {
+   "title": "LIII. On lines and planes of closest fit to systems of points in space",
+   "authors": [
+    "Karl Pearson"
+   ],
+   "year": 1901,
+   "venue": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+   "doi": "10.1080/14786440109462720",
+   "citation_count": 10439,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "achlioptas2003": {
+   "title": "Database-friendly random projections: Johnson-Lindenstrauss with binary coins",
+   "authors": [
+    "Dimitris Achlioptas"
+   ],
+   "year": 2003,
+   "venue": "Journal of Computer and System Sciences",
+   "doi": "10.1016/s0022-0000(03)00025-4",
+   "citation_count": 931,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "agrawal1993": {
+   "title": "Mining association rules between sets of items in large databases",
+   "authors": [
+    "Rakesh Agrawal",
+    "Tomasz Imieliński",
+    "Arun Swami"
+   ],
+   "year": 1993,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/170036.170072",
+   "citation_count": 3869,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "han2000": {
+   "title": "Mining frequent patterns without candidate generation",
+   "authors": [
+    "Jiawei Han",
+    "Jian Pei",
+    "Yiwen Yin"
+   ],
+   "year": 2000,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/335191.335372",
+   "citation_count": 1886,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "zaki2000": {
+   "title": "Scalable algorithms for association mining",
+   "authors": [
+    "M.J. Zaki"
+   ],
+   "year": 2000,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "doi": "10.1109/69.846291",
+   "citation_count": 1320,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "sarwar2001": {
+   "title": "Item-based collaborative filtering recommendation algorithms",
+   "authors": [
+    "Badrul Sarwar",
+    "George Karypis",
+    "Joseph Konstan",
+    "John Riedl"
+   ],
+   "year": 2001,
+   "venue": "Proceedings of the 10th international conference on World Wide Web",
+   "doi": "10.1145/371920.372071",
+   "citation_count": 6421,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "koren2009": {
+   "title": "Matrix Factorization Techniques for Recommender Systems",
+   "authors": [
+    "Yehuda Koren",
+    "Robert Bell",
+    "Chris Volinsky"
+   ],
+   "year": 2009,
+   "venue": "Computer",
+   "doi": "10.1109/mc.2009.263",
+   "citation_count": 9540,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "linden2003": {
+   "title": "Amazon.com recommendations: item-to-item collaborative filtering",
+   "authors": [
+    "G. Linden",
+    "B. Smith",
+    "J. York"
+   ],
+   "year": 2003,
+   "venue": "IEEE Internet Computing",
+   "doi": "10.1109/mic.2003.1167344",
+   "citation_count": 4225,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "holt2004": {
+   "title": "Forecasting seasonals and trends by exponentially weighted moving averages",
+   "authors": [
+    "Charles C. Holt"
+   ],
+   "year": 2004,
+   "venue": "International Journal of Forecasting",
+   "doi": "10.1016/j.ijforecast.2003.09.015",
+   "citation_count": 1321,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "winters1960": {
+   "title": "Forecasting Sales by Exponentially Weighted Moving Averages",
+   "authors": [
+    "Peter R. Winters"
+   ],
+   "year": 1960,
+   "venue": "Management Science",
+   "doi": "10.1287/mnsc.6.3.324",
+   "citation_count": 1600,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "roberts1959": {
+   "title": "Control Chart Tests Based on Geometric Moving Averages",
+   "authors": [
+    "S. W. Roberts"
+   ],
+   "year": 1959,
+   "venue": "Technometrics",
+   "doi": "10.1080/00401706.1959.10489860",
+   "citation_count": 2330,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "cleveland1979": {
+   "title": "Robust Locally Weighted Regression and Smoothing Scatterplots",
+   "authors": [
+    "William S. Cleveland"
+   ],
+   "year": 1979,
+   "venue": "Journal of the American Statistical Association",
+   "doi": "10.1080/01621459.1979.10481038",
+   "citation_count": 15063,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "chandola2009": {
+   "title": "Anomaly detection: A survey",
+   "authors": [
+    "Varun Chandola",
+    "Arindam Banerjee",
+    "Vipin Kumar"
+   ],
+   "year": 2009,
+   "venue": "ACM Computing Surveys",
+   "doi": "10.1145/1541880.1541882",
+   "citation_count": 10283,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "liu2008": {
+   "title": "Isolation Forest",
+   "authors": [
+    "Fei Tony Liu",
+    "Kai Ming Ting",
+    "Zhi-Hua Zhou"
+   ],
+   "year": 2008,
+   "venue": "2008 Eighth IEEE International Conference on Data Mining",
+   "doi": "10.1109/icdm.2008.17",
+   "citation_count": 6285,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "liu2012": {
+   "title": "Isolation-Based Anomaly Detection",
+   "authors": [
+    "Fei Tony Liu",
+    "Kai Ming Ting",
+    "Zhi-Hua Zhou"
+   ],
+   "year": 2012,
+   "venue": "ACM Transactions on Knowledge Discovery from Data",
+   "doi": "10.1145/2133360.2133363",
+   "citation_count": 1842,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "breunig2000": {
+   "title": "LOF: identifying density-based local outliers",
+   "authors": [
+    "Markus M. Breunig",
+    "Hans-Peter Kriegel",
+    "Raymond T. Ng",
+    "Jörg Sander"
+   ],
+   "year": 2000,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/335191.335388",
+   "citation_count": 2697,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "ren2019": {
+   "title": "Time-Series Anomaly Detection Service at Microsoft",
+   "authors": [
+    "Hansheng Ren",
+    "Bixiong Xu",
+    "Yujing Wang",
+    "Chao Yi",
+    "Congrui Huang",
+    "Xiaoyu Kou",
+    "Tony Xing",
+    "Mao Yang",
+    "Jie Tong",
+    "Qi Zhang"
+   ],
+   "year": 2019,
+   "venue": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+   "doi": "10.1145/3292500.3330680",
+   "citation_count": 573,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "laptev2015": {
+   "title": "Generic and Scalable Framework for Automated Time-series Anomaly Detection",
+   "authors": [
+    "Nikolay Laptev",
+    "Saeed Amizadeh",
+    "Ian Flint"
+   ],
+   "year": 2015,
+   "venue": "Proceedings of the 21th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+   "doi": "10.1145/2783258.2788611",
+   "citation_count": 355,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "vuillemin1980": {
+   "title": "A unifying look at data structures",
+   "authors": [
+    "Jean Vuillemin"
+   ],
+   "year": 1980,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/358841.358852",
+   "citation_count": 210,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "du2006": {
+   "title": "Improved peak detection in mass spectrum by incorporating continuous wavelet transform-based pattern matching",
+   "authors": [
+    "Pan Du",
+    "Warren A. Kibbe",
+    "Simon M. Lin"
+   ],
+   "year": 2006,
+   "venue": "Bioinformatics",
+   "doi": "10.1093/bioinformatics/btl355",
+   "citation_count": 688,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "becker1996": {
+   "title": "An asymptotically optimal multiversion B-tree",
+   "authors": [
+    "Bruno Becker",
+    "Stephan Gschwind",
+    "Thomas Ohler",
+    "Bernhard Seeger",
+    "Peter Widmayer"
+   ],
+   "year": 1996,
+   "venue": "The VLDB Journal The International Journal on Very Large Data Bases",
+   "doi": "10.1007/s007780050028",
+   "citation_count": 265,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "lomet1989": {
+   "title": "Access methods for multiversion data",
+   "authors": [
+    "David Lomet",
+    "Betty Salzberg"
+   ],
+   "year": 1989,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/66926.66956",
+   "citation_count": 54,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "jensen2017": {
+   "title": "Time Series Management Systems: A Survey",
+   "authors": [
+    "Soren Kejser Jensen",
+    "Torben Bach Pedersen",
+    "Christian Thomsen"
+   ],
+   "year": 2017,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "doi": "10.1109/tkde.2017.2740932",
+   "citation_count": 188,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "cooley1965": {
+   "title": "An algorithm for the machine calculation of complex Fourier series",
+   "authors": [
+    "James W. Cooley",
+    "John W. Tukey"
+   ],
+   "year": 1965,
+   "venue": "Mathematics of Computation",
+   "doi": "10.1090/s0025-5718-1965-0178586-1",
+   "citation_count": 11686,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "frigo2005": {
+   "title": "The Design and Implementation of FFTW3",
+   "authors": [
+    "M. Frigo",
+    "S.G. Johnson"
+   ],
+   "year": 2005,
+   "venue": "Proceedings of the IEEE",
+   "doi": "10.1109/jproc.2004.840301",
+   "citation_count": 3882,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "hassanieh2012": {
+   "title": "Nearly optimal sparse fourier transform",
+   "authors": [
+    "Haitham Hassanieh",
+    "Piotr Indyk",
+    "Dina Katabi",
+    "Eric Price"
+   ],
+   "year": 2012,
+   "venue": "Proceedings of the forty-fourth annual ACM symposium on Theory of computing",
+   "doi": "10.1145/2213977.2214029",
+   "citation_count": 201,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "agrawal1993b": {
+   "title": "Efficient similarity search in sequence databases",
+   "authors": [
+    "Rakesh Agrawal",
+    "Christos Faloutsos",
+    "Arun Swami"
+   ],
+   "year": 1993,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/3-540-57301-1_5",
+   "citation_count": 1049,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "blumofe1999": {
+   "title": "Scheduling multithreaded computations by work stealing",
+   "authors": [
+    "Robert D. Blumofe",
+    "Charles E. Leiserson"
+   ],
+   "year": 1999,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/324133.324234",
+   "citation_count": 937,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "frigo1998": {
+   "title": "The implementation of the Cilk-5 multithreaded language",
+   "authors": [
+    "Matteo Frigo",
+    "Charles E. Leiserson",
+    "Keith H. Randall"
+   ],
+   "year": 1998,
+   "venue": "Proceedings of the ACM SIGPLAN 1998 conference on Programming language design and implementation",
+   "doi": "10.1145/277650.277725",
+   "citation_count": 708,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "chase2005": {
+   "title": "Dynamic circular work-stealing deque",
+   "authors": [
+    "David Chase",
+    "Yossi Lev"
+   ],
+   "year": 2005,
+   "venue": "Proceedings of the seventeenth annual ACM symposium on Parallelism in algorithms and architectures",
+   "doi": "10.1145/1073970.1073974",
+   "citation_count": 164,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "arora2001": {
+   "title": "Thread Scheduling for Multiprogrammed Multiprocessors",
+   "authors": [
+    "N. S. Arora",
+    "R. D. Blumofe",
+    "C. G. Plaxton"
+   ],
+   "year": 2001,
+   "venue": "Theory of Computing Systems",
+   "doi": "10.1007/s00224-001-0004-z",
+   "citation_count": 70,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "harchol1997": {
+   "title": "Exploiting process lifetime distributions for dynamic load balancing",
+   "authors": [
+    "Mor Harchol-Balter",
+    "Allen B. Downey"
+   ],
+   "year": 1997,
+   "venue": "ACM Transactions on Computer Systems",
+   "doi": "10.1145/263326.263344",
+   "citation_count": 265,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "eager1986": {
+   "title": "Adaptive load sharing in homogeneous distributed systems",
+   "authors": [
+    "Derek L. Eager",
+    "Edward D. Lazowska",
+    "John Zahorjan"
+   ],
+   "year": 1986,
+   "venue": "IEEE Transactions on Software Engineering",
+   "doi": "10.1109/tse.1986.6312961",
+   "citation_count": 597,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "liu1973": {
+   "title": "Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment",
+   "authors": [
+    "C. L. Liu",
+    "James W. Layland"
+   ],
+   "year": 1973,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/321738.321743",
+   "citation_count": 6978,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "blelloch1996": {
+   "title": "Programming parallel algorithms",
+   "authors": [
+    "Guy E. Blelloch"
+   ],
+   "year": 1996,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/227234.227246",
+   "citation_count": 307,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "kahn1962": {
+   "title": "Topological sorting of large networks",
+   "authors": [
+    "A. B. Kahn"
+   ],
+   "year": 1962,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/368996.369025",
+   "citation_count": 676,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "feldman1979": {
+   "title": "Make — a program for maintaining computer programs",
+   "authors": [
+    "Stuart I. Feldman"
+   ],
+   "year": 1979,
+   "venue": "Software: Practice and Experience",
+   "doi": "10.1002/spe.4380090402",
+   "citation_count": 435,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bellman1954": {
+   "title": "Some Problems in the Theory of Dynamic Programming",
+   "authors": [
+    "Richard Bellman"
+   ],
+   "year": 1954,
+   "venue": "Econometrica",
+   "doi": "10.2307/1909830",
+   "citation_count": 167,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "galil1992": {
+   "title": "Dynamic programming with convexity, concavity and sparsity",
+   "authors": [
+    "Zvi Galil",
+    "Kunsoo Park"
+   ],
+   "year": 1992,
+   "venue": "Theoretical Computer Science",
+   "doi": "10.1016/0304-3975(92)90135-3",
+   "citation_count": 46,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "michie1968": {
+   "title": "“Memo” Functions and Machine Learning",
+   "authors": [
+    "DONALD MICHIE"
+   ],
+   "year": 1968,
+   "venue": "Nature",
+   "doi": "10.1038/218306c0",
+   "citation_count": 16,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "acar2006": {
+   "title": "Adaptive functional programming",
+   "authors": [
+    "Umut A. Acar",
+    "Guy E. Blelloch",
+    "Robert Harper"
+   ],
+   "year": 2006,
+   "venue": "ACM Transactions on Programming Languages and Systems",
+   "doi": "10.1145/1186632.1186634",
+   "citation_count": 74,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "bhatotia2011": {
+   "title": "Incoop: MapReduce for incremental computations",
+   "authors": [
+    "Pramod Bhatotia",
+    "Alexander Wieder",
+    "Rodrigo Rodrigues",
+    "Umut A. Acar",
+    "Rafael Pasquin"
+   ],
+   "year": 2011,
+   "venue": "Proceedings of the 2nd ACM Symposium on Cloud Computing",
+   "doi": "10.1145/2038916.2038923",
+   "citation_count": 207,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "edmonds1971": {
+   "title": "Matroids and the greedy algorithm",
+   "authors": [
+    "Jack Edmonds"
+   ],
+   "year": 1971,
+   "venue": "Mathematical Programming",
+   "doi": "10.1007/bf01584082",
+   "citation_count": 635,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "lam1991": {
+   "title": "The cache performance and optimizations of blocked algorithms",
+   "authors": [
+    "Monica D. Lam",
+    "Edward E. Rothberg",
+    "Michael E. Wolf"
+   ],
+   "year": 1991,
+   "venue": "ACM SIGPLAN Notices",
+   "doi": "10.1145/106973.106981",
+   "citation_count": 43,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "johnson1974": {
+   "title": "Approximation algorithms for combinatorial problems",
+   "authors": [
+    "David S. Johnson"
+   ],
+   "year": 1974,
+   "venue": "Journal of Computer and System Sciences",
+   "doi": "10.1016/s0022-0000(74)80044-9",
+   "citation_count": 1511,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "badoiu2002": {
+   "title": "Approximate clustering via core-sets",
+   "authors": [
+    "Mihai Bādoiu",
+    "Sariel Har-Peled",
+    "Piotr Indyk"
+   ],
+   "year": 2002,
+   "venue": "Proceedings of the thiry-fourth annual ACM symposium on Theory of computing",
+   "doi": "10.1145/509907.509947",
+   "citation_count": 257,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "graham1969": {
+   "title": "Bounds on Multiprocessing Timing Anomalies",
+   "authors": [
+    "R. L. Graham"
+   ],
+   "year": 1969,
+   "venue": "SIAM Journal on Applied Mathematics",
+   "doi": "10.1137/0117039",
+   "citation_count": 1766,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "pei2004": {
+   "title": "Mining sequential patterns by pattern-growth: the PrefixSpan approach",
+   "authors": [
+    "Jian Pei",
+    "Jiawei Han",
+    "B. Mortazavi-Asl",
+    "Jianyong Wang",
+    "H. Pinto",
+    "Qiming Chen",
+    "U. Dayal",
+    "Mei-Chun Hsu"
+   ],
+   "year": 2004,
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "doi": "10.1109/tkde.2004.77",
+   "citation_count": 905,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "zaki2001": {
+   "title": "SPADE: An Efficient Algorithm for Mining Frequent Sequences",
+   "authors": [
+    "Mohammed J. Zaki"
+   ],
+   "year": 2001,
+   "venue": "Machine Learning",
+   "doi": "10.1023/a:1007652502315",
+   "citation_count": 1420,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "srikant1996": {
+   "title": "Mining sequential patterns: Generalizations and performance improvements",
+   "authors": [
+    "Ramakrishnan Srikant",
+    "Rakesh Agrawal"
+   ],
+   "year": 1996,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/bfb0014140",
+   "citation_count": 1034,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "brin1997": {
+   "title": "Dynamic itemset counting and implication rules for market basket data",
+   "authors": [
+    "Sergey Brin",
+    "Rajeev Motwani",
+    "Jeffrey D. Ullman",
+    "Shalom Tsur"
+   ],
+   "year": 1997,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/253262.253325",
+   "citation_count": 450,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "brin1997b": {
+   "title": "Beyond market baskets: generalizing association rules to correlations",
+   "authors": [
+    "Sergey Brin",
+    "Rajeev Motwani",
+    "Craig Silverstein"
+   ],
+   "year": 1997,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/253262.253327",
+   "citation_count": 295,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "manber1993": {
+   "title": "Suffix Arrays: A New Method for On-Line String Searches",
+   "authors": [
+    "Udi Manber",
+    "Gene Myers"
+   ],
+   "year": 1993,
+   "venue": "SIAM Journal on Computing",
+   "doi": "10.1137/0222058",
+   "citation_count": 1301,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "karkkainen2006": {
+   "title": "Linear work suffix array construction",
+   "authors": [
+    "Juha Kärkkäinen",
+    "Peter Sanders",
+    "Stefan Burkhardt"
+   ],
+   "year": 2006,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/1217856.1217858",
+   "citation_count": 321,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "kasai2001": {
+   "title": "Linear-Time Longest-Common-Prefix Computation in Suffix Arrays and Its Applications",
+   "authors": [
+    "Toru Kasai",
+    "Gunho Lee",
+    "Hiroki Arimura",
+    "Setsuo Arikawa",
+    "Kunsoo Park"
+   ],
+   "year": 2001,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/3-540-48194-x_17",
+   "citation_count": 266,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ferragina2000": {
+   "title": "Opportunistic data structures with applications",
+   "authors": [
+    "P. Ferragina",
+    "G. Manzini"
+   ],
+   "year": 2000,
+   "venue": "Proceedings 41st Annual Symposium on Foundations of Computer Science",
+   "doi": "10.1109/sfcs.2000.892127",
+   "citation_count": 543,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "knuth1977": {
+   "title": "Fast Pattern Matching in Strings",
+   "authors": [
+    "Donald E. Knuth",
+    "James H. Morris, Jr.",
+    "Vaughan R. Pratt"
+   ],
+   "year": 1977,
+   "venue": "SIAM Journal on Computing",
+   "doi": "10.1137/0206024",
+   "citation_count": 2030,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "boyer1977": {
+   "title": "A fast string searching algorithm",
+   "authors": [
+    "Robert S. Boyer",
+    "J. Strother Moore"
+   ],
+   "year": 1977,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/359842.359859",
+   "citation_count": 1585,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "aho1975": {
+   "title": "Efficient string matching: an aid to bibliographic search",
+   "authors": [
+    "Alfred V. Aho",
+    "Margaret J. Corasick"
+   ],
+   "year": 1975,
+   "venue": "Communications of the ACM",
+   "doi": "10.1145/360825.360855",
+   "citation_count": 2143,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "weiner1973": {
+   "title": "Linear pattern matching algorithms",
+   "authors": [
+    "Peter Weiner"
+   ],
+   "year": 1973,
+   "venue": "14th Annual Symposium on Switching and Automata Theory (swat 1973)",
+   "doi": "10.1109/swat.1973.13",
+   "citation_count": 990,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "mccreight1976": {
+   "title": "A Space-Economical Suffix Tree Construction Algorithm",
+   "authors": [
+    "Edward M. McCreight"
+   ],
+   "year": 1976,
+   "venue": "Journal of the ACM",
+   "doi": "10.1145/321941.321946",
+   "citation_count": 1058,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ukkonen1995": {
+   "title": "On-line construction of suffix trees",
+   "authors": [
+    "E. Ukkonen"
+   ],
+   "year": 1995,
+   "venue": "Algorithmica",
+   "doi": "10.1007/bf01206331",
+   "citation_count": 1044,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "reshef2011": {
+   "title": "Detecting Novel Associations in Large Data Sets",
+   "authors": [
+    "David N. Reshef",
+    "Yakir A. Reshef",
+    "Hilary K. Finucane",
+    "Sharon R. Grossman",
+    "Gilean McVean",
+    "Peter J. Turnbaugh",
+    "Eric S. Lander",
+    "Michael Mitzenmacher",
+    "Pardis C. Sabeti"
+   ],
+   "year": 2011,
+   "venue": "Science",
+   "doi": "10.1126/science.1205438",
+   "citation_count": 3034,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "szekely2007": {
+   "title": "Measuring and testing dependence by correlation of distances",
+   "authors": [
+    "Gábor J. Székely",
+    "Maria L. Rizzo",
+    "Nail K. Bakirov"
+   ],
+   "year": 2007,
+   "venue": "The Annals of Statistics",
+   "doi": "10.1214/009053607000000505",
+   "citation_count": 2240,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "schubert2017": {
+   "title": "DBSCAN Revisited, Revisited: Why and How You Should (Still) Use DBSCAN",
+   "authors": [
+    "Erich Schubert",
+    "Jörg Sander",
+    "Martin Ester",
+    "Hans Peter Kriegel",
+    "Xiaowei Xu"
+   ],
+   "year": 2017,
+   "venue": "ACM Transactions on Database Systems",
+   "doi": "10.1145/3068335",
+   "citation_count": 2756,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "sander1998": {
+   "title": "Density-Based Clustering in Spatial Databases: The Algorithm GDBSCAN and Its Applications",
+   "authors": [
+    "Jörg Sander",
+    "Martin Ester",
+    "Hans-Peter Kriegel",
+    "Xiaowei Xu"
+   ],
+   "year": 1998,
+   "venue": "Data Mining and Knowledge Discovery",
+   "doi": "10.1023/a:1009745219419",
+   "citation_count": 1246,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "ankerst1999": {
+   "title": "OPTICS: ordering points to identify the clustering structure",
+   "authors": [
+    "Mihael Ankerst",
+    "Markus M. Breunig",
+    "Hans-Peter Kriegel",
+    "Jörg Sander"
+   ],
+   "year": 1999,
+   "venue": "ACM SIGMOD Record",
+   "doi": "10.1145/304181.304187",
+   "citation_count": 2152,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "campello2013": {
+   "title": "Density-Based Clustering Based on Hierarchical Density Estimates",
+   "authors": [
+    "Ricardo J. G. B. Campello",
+    "Davoud Moulavi",
+    "Joerg Sander"
+   ],
+   "year": 2013,
+   "venue": "Lecture Notes in Computer Science",
+   "doi": "10.1007/978-3-642-37456-2_14",
+   "citation_count": 2241,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  },
+  "yan2002": {
+   "title": "gSpan: graph-based substructure pattern mining",
+   "authors": [
+    "Xifeng Yan",
+    "Jiawei Han"
+   ],
+   "year": 2002,
+   "venue": "2002 IEEE International Conference on Data Mining, 2002. Proceedings.",
+   "doi": "10.1109/icdm.2002.1184038",
+   "citation_count": 181,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "kuramochi2001": {
+   "title": "Frequent subgraph discovery",
+   "authors": [
+    "M. Kuramochi",
+    "G. Karypis"
+   ],
+   "year": 2001,
+   "venue": "Proceedings 2001 IEEE International Conference on Data Mining",
+   "doi": "10.1109/icdm.2001.989534",
+   "citation_count": 518,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "year from the curated registry; the Crossref record carries none"
+   ]
+  },
+  "leskovec2005": {
+   "title": "Graphs over time: densification laws, shrinking diameters and possible explanations",
+   "authors": [
+    "Jure Leskovec",
+    "Jon Kleinberg",
+    "Christos Faloutsos"
+   ],
+   "year": 2005,
+   "venue": "Proceedings of the eleventh ACM SIGKDD international conference on Knowledge discovery in data mining",
+   "doi": "10.1145/1081870.1081893",
+   "citation_count": 1615,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00",
+   "notes": [
+    "subtitle from the curated registry; Crossref's title field holds the main title only"
+   ]
+  },
+  "milo2002": {
+   "title": "Network Motifs: Simple Building Blocks of Complex Networks",
+   "authors": [
+    "R. Milo",
+    "S. Shen-Orr",
+    "S. Itzkovitz",
+    "N. Kashtan",
+    "D. Chklovskii",
+    "U. Alon"
+   ],
+   "year": 2002,
+   "venue": "Science",
+   "doi": "10.1126/science.298.5594.824",
+   "citation_count": 6101,
+   "source": "crossref",
+   "verified_at": "2026-12-08T18:31:50.912673+00:00"
+  }
+ }
+}

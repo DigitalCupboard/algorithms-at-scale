@@ -1,0 +1,197 @@
+# Findings for the Evidence view - written ONLY from papers that were opened
+# and read beyond the abstract. Each entry names what was read.
+#
+#   key     registry key (content/papers.yaml)
+#   cat     category id the findings are filed under
+#   read    what was opened
+#   extent  full - methods and results were read
+#           part - the readable text stopped at the abstract and introduction;
+#                  shown as "read in part" and given no full-text excerpt
+#   method  one sentence on the approach
+#   points  the findings, one or two sentences each, in our own words
+#   limit   a limitation or trade-off the authors state
+#
+# scripts/build_findings.py turns this into excerpts.json (full reads only),
+# syntheses.json and docs/syntheses.js. Findings produced later by
+# excerpt_agent.py + synthesize_findings.py use the same files.
+
+method: >-
+  Every finding on this page was written from a paper opened for this build and read
+  beyond its abstract. The papers were read as arXiv preprints, through an automatic
+  summary of their full text and not the text itself, so check an exact number against
+  the paper before you reuse it. Papers marked "read in part" yielded only their abstract
+  and introduction. The other papers in each category were not read; they are listed in
+  the Explorer.
+
+papers:
+  - key: chambi2016
+    cat: storage_memory
+    read: "arXiv preprint 1402.6407"
+    url: "https://arxiv.org/abs/1402.6407"
+    extent: full
+    method: "Roaring splits 32-bit integers into chunks of 2^16 values and stores sparse chunks as sorted 16-bit arrays and dense chunks as bitmaps."
+    points:
+      - "On synthetic data, Roaring bitmaps used about half the space of Concise and a quarter of WAH on sparse bitmaps, and intersected roughly four to five times faster than both."
+      - "On a very sparse real dataset (Census2000), Roaring needed about four times the memory of Concise while still intersecting about four times faster."
+    limit: "The authors note that the structure's overhead makes it ill-suited to very sparse data."
+
+  - key: kraska2018
+    cat: search_retrieval
+    read: "arXiv preprint 1712.01208"
+    url: "https://arxiv.org/abs/1712.01208"
+    extent: full
+    method: "An index is treated as a model that predicts a key's position; a hierarchy of small models replaces the B-tree and a local search corrects the prediction."
+    points:
+      - "On read-only integer datasets, learned indexes were 1.5 to 3 times faster than a read-optimised B-tree and up to two orders of magnitude smaller."
+      - "The gains are reported for read-only analytical workloads; the authors leave write-heavy workloads as an open challenge."
+    limit: "Handling inserts and updates is stated as an open problem."
+
+  - key: karnin2016
+    cat: aggregation_analytics
+    read: "arXiv preprint 1603.05346"
+    url: "https://arxiv.org/abs/1603.05346"
+    extent: full
+    method: "A chain of compactors with geometrically shrinking capacities, each keeping the odd or the even items of its sorted buffer at random."
+    points:
+      - "The KLL sketch answers all quantile queries within additive rank error εn using O((1/ε)·log log(1/δ)) space for failure probability δ, and the paper proves a matching lower bound."
+      - "That optimal-space version is not mergeable, because part of it is a Greenwald-Khanna summary; the fully mergeable variant needs O((1/ε)·log² log(1/δ)) space."
+    limit: "The space-optimal sketch gives up mergeability."
+
+  - key: masson2019
+    cat: streaming
+    read: "arXiv preprint 1908.10693"
+    url: "https://arxiv.org/abs/1908.10693"
+    extent: full
+    method: "Each positive value is mapped to a logarithmically sized bucket and quantiles are read off bucket boundaries."
+    points:
+      - "DDSketch gives a relative-error guarantee on quantile values instead of a rank-error one: with accuracy parameter α = 0.01 its estimates stayed within 1% of the true value on all three test datasets."
+      - "Two sketches merge by adding bucket counts, so the sketch is fully mergeable. If the number of buckets is capped, collapsing the smallest buckets can void the guarantee for low quantiles; the authors report the cap was never reached in their experiments."
+    limit: "A cap on the number of buckets can break the guarantee at low quantiles."
+
+  - key: mirrokni2018
+    cat: distributed
+    read: "arXiv preprint 1608.01350"
+    url: "https://arxiv.org/abs/1608.01350"
+    extent: full
+    method: "Items and servers hash to a circle as in consistent hashing, but an item that lands on a full server is forwarded to the next server with spare capacity."
+    points:
+      - "Consistent hashing with bounded loads caps every server at ⌈c·m/n⌉ items for m items, n servers and a chosen c = 1+ε; for 1 < c ≤ 2 the expected number of items moved per insertion or deletion is O(1/ε²)."
+    limit: "The bounds assume an adversary that does not know the hash function, and are less clean for weighted items."
+
+  - key: howard2020
+    cat: distributed
+    read: "arXiv preprint 2004.05074"
+    url: "https://arxiv.org/abs/2004.05074"
+    extent: full
+    method: "MultiPaxos is restated in Raft's terminology so the two can be compared side by side."
+    points:
+      - "Paxos and Raft differ mainly in leader election: Raft only elects a server whose log is already up to date, while Paxos lets any server win and then brings its log up to date."
+      - "The authors find Raft only slightly more understandable than Paxos, and credit the difference mostly to its presentation, not to the algorithm."
+    limit: "Log compaction, reads and reconfiguration are not compared."
+
+  - key: blondel2008
+    cat: graph
+    read: "arXiv preprint 0803.0476"
+    url: "https://arxiv.org/abs/0803.0476"
+    extent: full
+    method: "Nodes move greedily to the neighbouring community that most increases modularity; communities are then collapsed into nodes and the two phases repeat."
+    points:
+      - "The Louvain method partitioned a web graph of 118 million nodes and about one billion links in roughly 152 minutes."
+      - "On a 325,000-node web network it reached slightly higher modularity than the Clauset-Newman-Moore method in about 3 seconds, against about 5,000 seconds."
+    limit: "Only the final partition was validated; the accuracy of the intermediate hierarchy levels was left to be shown."
+
+  - key: traag2019
+    cat: graph
+    read: "arXiv preprint 1810.08473"
+    url: "https://arxiv.org/abs/1810.08473"
+    extent: full
+    method: "A refinement step is added between Louvain's node moves and its aggregation, so nodes merge only within their community."
+    points:
+      - "Louvain can return badly connected or even disconnected communities: in the paper's tests up to a quarter of communities were badly connected, and running the algorithm repeatedly made this worse."
+      - "The Leiden algorithm guarantees connected communities, and its first iteration ran about 2 to 20 times faster than Louvain's on the empirical networks tested."
+    limit: "Some networks needed hundreds of iterations before the partition stabilised."
+
+  - key: lemire2015
+    cat: compression_transmission
+    read: "arXiv preprint 1209.2137"
+    url: "https://arxiv.org/abs/1209.2137"
+    extent: part
+    method: "Bit-packing and patched coding of delta-encoded integer arrays are vectorised with SIMD instructions."
+    points:
+      - "The vectorised scheme SIMD-BP128 is reported to decode about twice as fast as varint-G8IU and PFOR while saving up to 2 bits per integer, reaching about 2.3 billion integers per second on a 3.4 GHz Core i7."
+    limit: "Vectorised differencing makes the deltas larger, costing up to 2 bits per integer."
+
+  - key: yin2019
+    cat: security_integrity
+    read: "arXiv preprint 1803.05069 (an earlier version, titled 'HotStuff: BFT Consensus in the Lens of Blockchain')"
+    url: "https://arxiv.org/abs/1803.05069"
+    extent: full
+    method: "A leader-based Byzantine state-machine replication protocol for partial synchrony with a three-phase core and a separate liveness module."
+    points:
+      - "With n = 3f+1 replicas, HotStuff needs a number of authenticators linear in n for a correct leader to drive a decision, including when the leader is replaced; PBFT's view change is cubic."
+      - "The protocol is optimistically responsive: once the network is synchronous a correct leader proceeds on the first n−f responses. The authors accept one extra phase of latency for these properties."
+    limit: "The additional phase adds latency compared with two-phase protocols."
+
+  - key: malkov2018
+    cat: ml_data
+    read: "arXiv preprint 1603.09320"
+    url: "https://arxiv.org/abs/1603.09320"
+    extent: full
+    method: "A multi-layer proximity graph in which each element's top layer is drawn from an exponentially decaying distribution; search descends greedily from the sparsest layer."
+    points:
+      - "The authors argue that HNSW search cost scales logarithmically with dataset size under an idealised graph assumption, and confirm it empirically only on low-dimensional data."
+      - "On the SIFT, GloVe, DEEP and CoPhIR benchmarks HNSW outperformed NSW, FLANN, Annoy, VP-tree and FALCONN."
+    limit: "Search always starts from the top layer, so the index cannot be distributed the way a flat NSW graph can."
+
+  - key: johnson2019
+    cat: ml_data
+    read: "arXiv preprint 1702.08734"
+    url: "https://arxiv.org/abs/1702.08734"
+    extent: part
+    method: "A GPU k-selection routine that keeps its state in registers and makes one pass over the data, used for exact and compressed-domain search."
+    points:
+      - "The paper reports a nearest-neighbour implementation 8.5 times faster than the previous GPU state of the art, and a k-nearest-neighbour graph over one billion vectors built in under 12 hours on four Titan X GPUs."
+    limit: "The selection routine supports k up to 1024."
+
+  - key: chen2016
+    cat: ml_data
+    read: "arXiv preprint 1603.02754"
+    url: "https://arxiv.org/abs/1603.02754"
+    extent: full
+    method: "Gradient tree boosting with second-order statistics, sparsity-aware split finding, a weighted quantile sketch and block-based storage."
+    points:
+      - "XGBoost's sparsity-aware split finding ran about 50 times faster than a naive implementation on a sparse, one-hot-encoded dataset, and cache-aware prefetching roughly doubled the speed of exact greedy search at 10 million instances."
+      - "Exact greedy split search is not efficient once data exceeds memory, which is why the system adds an approximate algorithm built on a weighted quantile sketch."
+    limit: "The readable text ended before the full end-to-end experiments."
+
+  - key: halko2011
+    cat: ml_data
+    read: "arXiv preprint 0909.4061"
+    url: "https://arxiv.org/abs/0909.4061"
+    extent: full
+    method: "The matrix is multiplied by a random test matrix, the result is orthonormalised into a basis, and the matrix compressed onto that basis is factored deterministically."
+    points:
+      - "Randomised SVD reduces a dense m×n matrix to rank k in O(mn log k) operations with structured random test matrices, against O(mnk) for classical methods, and needs only a constant number of passes over data that does not fit in fast memory."
+      - "The basic scheme loses accuracy when singular values decay slowly; the paper's remedy is a few power iterations, and an oversampling of about five extra columns is usually enough."
+    limit: "Slowly decaying singular values require power iterations."
+
+  - key: killick2012
+    cat: time_series
+    read: "arXiv preprint 1101.1438"
+    url: "https://arxiv.org/abs/1101.1438"
+    extent: full
+    method: "A pruning step is added to the optimal-partitioning dynamic programme, discarding candidate changepoints that can never be optimal."
+    points:
+      - "PELT finds the exact minimum of the penalised cost, and under the paper's assumptions on segment lengths and the penalty its expected cost is linear in the length of the series, against quadratic without pruning."
+      - "In the paper's simulations PELT segmented more accurately than binary segmentation, though the authors note binary segmentation was still quicker on the examples they considered."
+    limit: "Binary segmentation remained faster in the authors' examples."
+
+  - key: hassanieh2012
+    cat: time_series
+    read: "arXiv preprint 1201.2501"
+    url: "https://arxiv.org/abs/1201.2501"
+    extent: full
+    method: "Fourier coefficients are hashed into a few bins with concentrated filters; isolated coefficients are located from sample phases and subtracted."
+    points:
+      - "For a signal with exactly k non-zero Fourier coefficients the sparse Fourier transform runs in O(k log n) time, and for general signals in O(k log n log(n/k)); both beat the FFT when k is small relative to n."
+    limit: "The algorithms are non-adaptive and assume n is a power of two."

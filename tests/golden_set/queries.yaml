@@ -1,0 +1,164 @@
+# Golden-set queries for matcher behavioral evaluation.
+#
+# Each entry is a real-world-style question paired with the canonical
+# subcategory name(s) that should be in the matcher's top-K result. Entries are
+# grouped by difficulty so the harness can report recall per difficulty class.
+#
+# Schema:
+#   query:           the user-facing question or research request
+#   expected:        list of canonical subcategory names (exact match to
+#                    config/taxonomy.yaml). The matcher passes if ANY of these
+#                    appears in its top-K. List > 1 entry for queries that
+#                    legitimately span multiple subcategories.
+#   difficulty:      one of [easy, medium, hard]
+#                      - easy: query uses words from the subcategory name
+#                      - medium: query is phrased differently but unambiguous
+#                      - hard: query lands between two similar siblings; the
+#                              disambiguation must work
+#   notes:           optional rationale for why this is the expected answer
+#
+# This file is intentionally small at first. To be useful as a benchmark, it
+# should grow to ~200 entries covering: every category (>=10 each), every hard
+# similar-cluster (>=2 per cluster), and a mix of phrasing styles.
+
+version: "0.1"
+
+queries:
+  # ═══════════════════════════════════════════════════════════════════════════
+  # EASY — query uses words from the subcategory name
+  # ═══════════════════════════════════════════════════════════════════════════
+  - query: "distinct element counting with HyperLogLog cardinality estimation"
+    expected: ["Distinct element counting"]
+    difficulty: easy
+
+  - query: "full-text search with an inverted index and posting lists"
+    expected: ["Full-text search"]
+    difficulty: easy
+
+  - query: "finding shortest paths with Dijkstra for route planning"
+    expected: ["Finding shortest paths"]
+    difficulty: easy
+
+  - query: "memory fragmentation and the buddy system allocator"
+    expected: ["Memory fragmentation"]
+    difficulty: easy
+
+  - query: "materialized view maintenance with incremental delta propagation"
+    expected: ["Materialized view maintenance"]
+    difficulty: easy
+
+  - query: "detecting communities with the Louvain modularity method"
+    expected: ["Detecting communities"]
+    difficulty: easy
+
+  - query: "prefix searching with a trie or radix tree"
+    expected: ["Prefix searching"]
+    difficulty: easy
+
+  - query: "entity resolution and record linkage of duplicate records"
+    expected: ["Entity resolution"]
+    difficulty: easy
+
+  - query: "frequent itemset mining with FP-growth and a support threshold"
+    expected: ["Frequent itemset mining"]
+    difficulty: easy
+
+  # ═══════════════════════════════════════════════════════════════════════════
+  # MEDIUM — phrased differently but unambiguous
+  # ═══════════════════════════════════════════════════════════════════════════
+  - query: "how many unique visitors hit the site today without storing every id"
+    expected: ["Tracking unique elements", "Distinct element counting"]
+    difficulty: medium
+
+  - query: "adding or removing a cache server should only remap a small share of keys"
+    expected: ["Distributing data"]
+    difficulty: medium
+
+  - query: "replicas need to agree on a leader and on committed writes despite crashes"
+    expected: ["Maintaining consistency"]
+    difficulty: medium
+
+  - query: "sort a 2 TB file on a machine with 64 GB of memory"
+    expected: ["Sorting data larger than RAM", "Large datasets exceeding RAM"]
+    difficulty: medium
+
+  - query: "p99 latency percentiles from billions of measurements in a small summary"
+    expected: ["Approximate quantiles", "Approximate median"]
+    difficulty: medium
+
+  - query: "semantic search over a billion embeddings with tunable recall"
+    expected: ["Approximate nearest neighbors", "Nearest-neighbor search"]
+    difficulty: medium
+
+  - query: "the same payment request was retried and must not be applied twice"
+    expected: ["Duplicate transaction detection"]
+    difficulty: medium
+
+  - query: "which pages on the web matter most given who links to them"
+    expected: ["Finding influential nodes"]
+    difficulty: medium
+
+  - query: "events arrive late and out of sequence but windows must close correctly"
+    expected: ["Processing out-of-order events"]
+    difficulty: medium
+
+  - query: "prove a file was not tampered with by checking one root hash"
+    expected: ["Data integrity verification", "Verifying large datasets"]
+    difficulty: medium
+
+  - query: "idle worker threads should take tasks from busy threads' queues"
+    expected: ["Parallel workload distribution"]
+    difficulty: medium
+
+  # ═══════════════════════════════════════════════════════════════════════════
+  # HARD — lands between two similar siblings
+  # ═══════════════════════════════════════════════════════════════════════════
+  - query: "drop events we have already seen in an unbounded stream with limited memory"
+    expected: ["Event deduplication"]
+    difficulty: hard
+    notes: "Approximate duplicate detection is the static sibling; the unbounded stream decides."
+
+  - query: "skip SSTables that cannot contain the key before reading them from disk"
+    expected: ["Fast filtering"]
+    difficulty: hard
+    notes: "Same Bloom filter as duplicate detection; here a negative answer skips work."
+
+  - query: "catch the moment a live metric shifts to a new level, while it happens"
+    expected: ["Detecting sudden changes"]
+    difficulty: hard
+    notes: "Change detection is the offline sibling."
+
+  - query: "segment last year's recorded series at the points where its regime changed"
+    expected: ["Change detection"]
+    difficulty: hard
+    notes: "Detecting sudden changes is the online sibling."
+
+  - query: "some replicas may be compromised and send conflicting messages"
+    expected: ["Secure distributed consensus"]
+    difficulty: hard
+    notes: "Maintaining consistency covers crash faults only."
+
+  - query: "a few celebrity keys overload single shards even though hashing is uniform"
+    expected: ["Avoiding data hotspots"]
+    difficulty: hard
+    notes: "Distributing data and Load balancing are the siblings."
+
+  - query: "range sums over an array whose values are updated between queries"
+    expected: ["Range aggregation"]
+    difficulty: hard
+    notes: "Calculating sums assumes static data."
+
+  - query: "find near-identical web pages that differ only by boilerplate"
+    expected: ["Near-duplicate documents"]
+    difficulty: hard
+    notes: "Similarity detection and Exact duplicate detection are the siblings."
+
+  - query: "keep the trending top ten list current as every event arrives"
+    expected: ["Real-time top-K"]
+    difficulty: hard
+    notes: "Top-K records is the at-rest sibling."
+
+  - query: "CPU cache misses dominate an in-memory join because of how rows are laid out"
+    expected: ["Improving cache locality"]
+    difficulty: hard
+    notes: "Cache memory optimization is about software caches and eviction."

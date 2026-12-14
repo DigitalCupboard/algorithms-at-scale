@@ -1,0 +1,113 @@
+id: time_series
+name: "Time-series and temporal data processing"
+blurb: "Processing enormous volumes of timestamped data."
+leaves:
+  - name: "Finding trends"
+    algos: ["Moving averages"]
+    dim: time
+    line: "Smoothing short-term noise out of a series to expose its underlying direction."
+    when: "You want the level and slope of a noisy metric, updated cheaply as points arrive."
+    kw: ["moving average", "exponential smoothing", "trend estimation"]
+    papers:
+      - [holt2004, 10, "Holt's exponentially weighted moving averages for level, trend and seasonality (reprint of the 1957 report)."]
+      - [winters1960, 9, "Extends exponential smoothing to seasonal series (Holt-Winters)."]
+      - [cleveland1979, 8, "LOWESS: robust locally weighted regression for smoothing."]
+  - name: "Range-based queries"
+    algos: ["Segment trees"]
+    dim: time
+    line: "Answering minimum, maximum or sum over an arbitrary time interval faster than scanning it."
+    when: "Dashboards ask for aggregates over arbitrary time ranges of a long series."
+    kw: ["range minimum query", "interval aggregate", "segment tree"]
+    papers:
+      - [bender2000, 8, "A simple linear-preprocessing, constant-query solution to range-minimum queries."]
+      - [fenwick1994, 8, "Binary indexed tree for prefix and range sums under updates."]
+      - [chazelle1988, 7, "Space-efficient structures for multidimensional range queries."]
+  - name: "Time-window aggregation"
+    algos: ["Sliding windows"]
+    dim: throughput
+    line: "Computing an aggregate over each window of time as the window slides, without reprocessing overlapping data."
+    when: "Reports are per minute, hour or session over a continuous feed."
+    kw: ["sliding-window aggregation", "tumbling and hopping windows", "pane-based aggregation"]
+    papers:
+      - [li2005, 10, "Panes: evaluates sliding-window aggregates by sharing non-overlapping sub-windows."]
+      - [tangwongsan2015, 9, "Incremental sliding-window aggregation for general aggregate functions."]
+      - [datar2002, 9, "Approximate statistics over sliding windows in polylogarithmic space."]
+  - name: "Detecting anomalies"
+    algos: ["Statistical detection algorithms"]
+    dim: accuracy
+    line: "Flagging timestamps whose values depart from what the series' own history predicts."
+    when: "You monitor metrics for spikes, dips or drifts and have no labelled incidents."
+    kw: ["time series anomaly detection", "statistical outlier detection", "metric monitoring"]
+    papers:
+      - [chandola2009, 9, "Survey of anomaly detection techniques and the settings each suits."]
+      - [ren2019, 9, "A time-series anomaly detection service combining spectral residual with a CNN."]
+      - [laptev2015, 9, "EGADS: a generic, scalable framework for automated time-series anomaly detection."]
+  - name: "Finding peaks and valleys"
+    algos: ["Monotonic stacks"]
+    dim: time
+    line: "Locating local maxima and minima, or each point's nearest larger or smaller neighbour, in one linear pass."
+    when: "You need turning points or 'next greater' relations across a long series."
+    kw: ["peak detection", "monotonic stack", "Cartesian tree"]
+    papers:
+      - [du2006, 8, "Peak detection by continuous wavelet transform pattern matching, robust to noise and baseline."]
+      - [vuillemin1980, 7, "Introduces Cartesian trees, which encode every point's nearest smaller neighbours."]
+  - name: "Time-based indexing"
+    algos: ["B+ trees"]
+    dim: io
+    line: "Indexing records by timestamp, and by version, so any past interval or state can be fetched directly."
+    when: "Queries ask what held during a period, or what the data looked like at a past time."
+    kw: ["temporal index", "multiversion B-tree", "time series database index"]
+    papers:
+      - [becker1996, 9, "An asymptotically optimal multiversion B-tree."]
+      - [lomet1989, 9, "Access methods for multiversion data, including the time-split B-tree."]
+      - [jensen2017, 8, "Survey of time-series management systems and their storage and indexing."]
+  - name: "Efficient event ordering"
+    algos: ["Min-heaps"]
+    dim: throughput
+    line: "Releasing timestamped events in time order by always extracting the earliest pending one."
+    when: "Timers, simulations or merged feeds must emit events strictly by timestamp."
+    kw: ["event queue", "timer priority queue", "timestamp ordering"]
+    papers:
+      - [brown1988, 9, "Calendar queues for the pending-event set of discrete-event simulation."]
+      - [williams1964, 8, "The binary heap, the default structure for extracting the earliest event."]
+      - [sanders2000, 7, "Cache-efficient priority queues for large event sets."]
+  - name: "Compressing timestamped data"
+    algos: ["Delta encoding"]
+    dim: space
+    line: "Reducing the footprint of stored time series by encoding regular timestamps and slowly changing values as deltas."
+    when: "A time-series store must retain long histories within a fixed memory or disk budget."
+    kw: ["time series storage compression", "delta encoding", "lossy sensor compression"]
+    papers:
+      - [pelkonen2015, 10, "Gorilla's delta-of-delta and XOR encodings, the standard starting point for metric stores."]
+      - [blalock2018, 9, "Sprintz: lossless compression of multivariate integer time series for constrained devices."]
+      - [lazaridis2003, 8, "Captures sensor time series with a guaranteed bound on approximation error."]
+  - name: "Finding periodic patterns"
+    algos: ["FFT"]
+    dim: time
+    line: "Decomposing a series into frequencies to reveal cycles such as daily or weekly seasonality."
+    when: "You suspect repeating structure and need its period and strength."
+    kw: ["fast Fourier transform", "spectral analysis", "seasonality detection"]
+    papers:
+      - [cooley1965, 10, "The Cooley-Tukey fast Fourier transform algorithm."]
+      - [frigo2005, 9, "FFTW3: an adaptive, high-performance FFT implementation."]
+      - [hassanieh2012, 8, "A nearly optimal sparse Fourier transform for signals with few significant frequencies."]
+  - name: "Change detection"
+    algos: ["Change-point algorithms"]
+    dim: accuracy
+    line: "Segmenting a recorded series at the points where its statistical properties change."
+    when: "You analyse history to find when a regime shift happened, and how many there were."
+    kw: ["changepoint detection", "time series segmentation", "regime shift"]
+    papers:
+      - [killick2012, 10, "PELT: optimal multiple-changepoint detection at linear cost."]
+      - [aminikhanghahi2017, 9, "Survey of change-point detection methods for time series."]
+      - [page1954, 9, "CUSUM, the original sequential change-detection scheme."]
+  - name: "Historical data retrieval"
+    algos: ["LSM trees"]
+    dim: io
+    line: "Storing an ever-growing history so that writes stay sequential and old ranges remain cheap to read."
+    when: "Ingest is continuous and append-heavy, with reads mostly over time ranges."
+    kw: ["LSM-tree storage", "log-structured merge", "write-optimized storage"]
+    papers:
+      - [oneil1996, 10, "The LSM-tree: batches writes in memory and merges them into sorted disk components."]
+      - [chang2008, 9, "Bigtable: memtables and SSTables with compaction, the LSM design at production scale."]
+      - [luo2020, 9, "Survey of LSM-based storage techniques."]

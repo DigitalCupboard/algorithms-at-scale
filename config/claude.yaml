@@ -1,0 +1,102 @@
+# Discovery judged by Claude, through Claude Code, paid by a Claude subscription.
+#
+#   Sign in once:   claude            (then /login)             on your own machine
+#                   claude setup-token                          for GitHub Actions; store the
+#                                                               token as CLAUDE_CODE_OAUTH_TOKEN
+#   Run one problem:  algoscale-retrieval run -c config/claude.yaml -s "Distinct element counting"
+#   Run everything:   algoscale-retrieval run -c config/claude.yaml --all
+#
+# What is sent to Anthropic: titles, venues, years and abstracts of candidate
+# papers (public bibliographic data) and this project's own problem definitions.
+# The model runs with every tool removed, so it can only write text.
+
+llm:
+  provider: claude_code
+  auth: subscription        # "api_key" bills ANTHROPIC_API_KEY per token instead
+  # The strongest model. On Max it counts against the plan and is capped at half
+  # of the weekly allowance; "opus" uses the allowance more slowly.
+  model: fable
+  # One call per core problem: the model reads the problem's full card
+  # (definition, when it applies, look-alike problems) and grades the whole
+  # shortlist side by side.
+  mode: listwise
+  listwise_batch_size: 40
+  definitions_path: config/taxonomy_meta.json
+  # Query expansion is a small task and is cached; a lighter model is enough.
+  expansion_model: sonnet
+  request_timeout_seconds: 600
+  max_input_chars: 2500     # per abstract
+  # Guards, in dollars at API prices. On a subscription these measure usage;
+  # nothing is charged. The run stops cleanly when the run figure is reached.
+  # A full run of 163 problems is about 3M tokens in and up to 0.6M out: at
+  # most about $48 on fable or $24 on opus, before any thinking tokens.
+  max_cost_usd_per_call: 3
+  max_cost_usd_per_run: 100
+
+# The yes/no screen exists to spare a small local model. The ranker sees every
+# shortlisted paper anyway, so it is off (and ignored in listwise mode).
+llm_screen:
+  enabled: false
+
+sources:
+  # Wider nets than the local-model config: candidates cost nothing until they
+  # are shortlisted, and a paper that is never fetched can never be ranked.
+  arxiv:
+    enabled: true
+    max_candidates_per_subcategory: 25
+    arxiv_categories: ["cs.DS", "cs.DB", "cs.DC", "cs.IR", "cs.LG", "cs.DM", "cs.CR", "cs.PF"]
+  semantic_scholar:
+    enabled: true
+    max_candidates_per_subcategory: 40
+    api_key_env: "SEMANTIC_SCHOLAR_API_KEY"
+  papers_with_code:
+    enabled: false
+    max_candidates_per_subcategory: 10
+  ssrn:
+    enabled: false
+    max_candidates_per_subcategory: 10
+  google_scholar:
+    enabled: true           # only queried when SERPAPI_API_KEY is set
+    max_candidates_per_subcategory: 20
+    api_key_env: "SERPAPI_API_KEY"
+  openalex:
+    enabled: true
+    max_candidates_per_subcategory: 40
+
+retrieval:
+  # Weekly discovery tracks recent work; landmarks come from the curated seed set.
+  max_age_years: 7
+  min_abstract_chars: 200
+  title_dedup_threshold: 92
+  # Papers per problem that reach the model, chosen on two signals: impact and
+  # how well title and abstract match the problem's own words.
+  llm_shortlist_size: 40
+  screen_shortlist_size: 40
+
+scoring:
+  weights:
+    llm_relevance: 0.65
+    citations: 0.15
+    recency: 0.15
+    source_diversity_bonus: 0.05
+  min_acceptable_score: 5.0
+  diversity_lambda: 0.6
+  arxiv_penalty: 0.5
+  citation_mode: velocity
+
+output:
+  directory: "data/output"
+  format: "json"
+  include_full_abstracts: true
+  include_llm_rationale: true
+  atomic_writes: true
+
+runtime:
+  # Two `claude` processes at a time: gentle on the plan's rate limits.
+  concurrency: 2
+  per_request_timeout_seconds: 30
+  retry_attempts: 3
+  cache_directory: "data/cache"
+  cache_ttl_hours: 168
+  log_level: "INFO"
+  audit_log_path: "data/cache/audit.jsonl"

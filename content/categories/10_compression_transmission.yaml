@@ -1,0 +1,103 @@
+id: compression_transmission
+name: "Data compression and transmission"
+blurb: "Reducing the storage and communication cost of massive datasets."
+leaves:
+  - name: "Lossless compression"
+    algos: ["Huffman", "LZW"]
+    dim: space
+    line: "Encoding data in fewer bits so that the original can be reconstructed exactly."
+    when: "Every bit must survive the round trip, as with records, logs, text or code."
+    kw: ["lossless coding", "entropy coding", "arithmetic coding"]
+    papers:
+      - [huffman1952, 10, "Optimal prefix codes built from symbol probabilities."]
+      - [shannon1948, 9, "Establishes entropy as the limit of lossless compression."]
+      - [witten1987, 8, "A practical arithmetic coder, which approaches entropy more closely than prefix codes."]
+  - name: "Dictionary compression"
+    algos: ["LZ77", "LZ78"]
+    dim: space
+    line: "Replacing repeated substrings with references to an earlier occurrence or a dictionary entry."
+    when: "Data contains repeated phrases and no statistical model is known in advance."
+    kw: ["Lempel-Ziv compression", "sliding window dictionary", "dictionary coder"]
+    papers:
+      - [ziv1977, 10, "LZ77: universal compression by pointing back into a sliding window of recent data."]
+      - [ziv1978, 10, "LZ78: builds an explicit dictionary of phrases as the input is parsed."]
+      - [welch1984, 9, "LZW: a fast, table-driven variant of LZ78 suited to hardware and file formats."]
+  - name: "Integer compression"
+    algos: ["Variable-byte encoding"]
+    dim: space
+    line: "Storing sequences of integers in fewer bytes by spending bits in proportion to each value's size."
+    when: "Posting lists, row ids or offsets dominate storage and must decode at memory speed."
+    kw: ["variable-byte encoding", "integer coding", "SIMD integer compression"]
+    papers:
+      - [lemire2015, 10, "SIMD-BP128 and related schemes that decode billions of integers per second."]
+      - [williams1999, 9, "Shows byte-aligned integer codes give faster access to compressed files than bit-wise codes."]
+      - [elias1975, 9, "Universal codeword sets for integers (the Elias gamma and delta codes)."]
+  - name: "Time-series compression"
+    algos: ["Delta encoding"]
+    dim: space
+    line: "Encoding each sample as a small difference from its predecessor so slowly varying series shrink dramatically."
+    when: "Consecutive timestamps and values are close together, as in metrics and sensor feeds."
+    kw: ["delta-of-delta encoding", "floating-point XOR compression", "metrics compression"]
+    papers:
+      - [pelkonen2015, 10, "Gorilla: delta-of-delta timestamps and XOR-encoded floats for an in-memory time-series store."]
+      - [liakos2022, 9, "Chimp: a refinement of XOR-based floating-point compression for time series."]
+      - [blalock2018, 8, "Sprintz: forecasting plus bit-packing for low-memory compression of integer time series."]
+  - name: "Sparse data compression"
+    algos: ["Sparse matrices"]
+    dim: space
+    line: "Storing only the non-zero entries of mostly empty matrices or bitmaps together with their positions."
+    when: "The vast majority of cells are zero or absent."
+    kw: ["sparse matrix format", "compressed sparse storage", "compressed bitmap"]
+    papers:
+      - [buluc2009, 9, "Compressed sparse blocks: a storage format with efficient parallel multiplication in both orientations."]
+      - [chambi2016, 8, "Roaring bitmaps: compact storage for sparse and dense integer sets."]
+  - name: "Network data compression"
+    algos: ["Run-length encoding"]
+    dim: io
+    line: "Shrinking data in flight by collapsing runs and removing content the receiver has already seen."
+    when: "Bandwidth, not storage, is the scarce resource and payloads are repetitive."
+    kw: ["run-length coding", "redundancy elimination", "traffic compression"]
+    papers:
+      - [golomb1966, 9, "Run-length encodings and the optimal codes for geometrically distributed runs."]
+      - [spring2000, 8, "Protocol-independent elimination of redundant byte sequences in network traffic."]
+      - [robinson1967, 8, "An early run-length scheme for compressing television signals for transmission."]
+  - name: "Efficient data transmission"
+    algos: ["Erasure coding"]
+    dim: io
+    line: "Adding coded redundancy so data survives lost packets or failed disks at far less overhead than full copies."
+    when: "Loss is expected and retransmission or triple replication is too expensive."
+    kw: ["erasure codes", "fountain codes", "regenerating codes"]
+    papers:
+      - [rabin1989, 9, "Information dispersal: split data into n pieces such that any m of them reconstruct it."]
+      - [luby2002, 9, "LT codes, the first practical rateless (fountain) erasure codes."]
+      - [dimakis2010, 9, "Regenerating codes, trading storage against repair bandwidth in distributed storage."]
+  - name: "Error detection"
+    algos: ["Checksums", "CRC"]
+    dim: accuracy
+    line: "Appending a short check value so that corruption in transit or at rest is noticed."
+    when: "Bits can flip silently and the receiver must know whether to trust what arrived."
+    kw: ["cyclic redundancy check", "checksum", "error-detecting code"]
+    papers:
+      - [peterson1961, 10, "Introduces cyclic codes for error detection, the basis of CRCs."]
+      - [fletcher1982, 9, "Fletcher's arithmetic checksum for serial transmissions."]
+      - [koopman2004, 8, "Evaluates CRC polynomials by the error-detection strength they achieve at given message lengths."]
+  - name: "Error correction"
+    algos: ["Reed-Solomon codes"]
+    dim: accuracy
+    line: "Encoding data with enough structured redundancy to repair errors without asking for it again."
+    when: "Retransmission is impossible or too slow, as with storage media and one-way links."
+    kw: ["Reed-Solomon codes", "forward error correction", "error-correcting codes"]
+    papers:
+      - [reed1960, 10, "Introduces Reed-Solomon codes."]
+      - [hamming1950, 9, "Hamming's single-error-correcting codes and the notion of code distance."]
+      - [gallager1962, 8, "Low-density parity-check codes, now standard in high-rate channels and storage."]
+  - name: "Reducing communication overhead"
+    algos: ["Compression", "Batching"]
+    dim: throughput
+    line: "Cutting per-message cost by coalescing small messages and compressing what is sent."
+    when: "Many small messages waste headers, round trips and system calls."
+    kw: ["message batching", "small-packet coalescing", "compressed data shipping"]
+    papers:
+      - [spring2000, 9, "Suppresses repeated content across packets with fingerprints of previously sent data."]
+      - [nagle1984, 8, "Describes the small-packet problem and the coalescing rule now known as Nagle's algorithm."]
+      - [abadi2006, 7, "Shows operating directly on compressed columns reduces the data moved through a query engine."]

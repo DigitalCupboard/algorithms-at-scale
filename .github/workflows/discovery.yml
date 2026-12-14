@@ -1,0 +1,259 @@
+name: discovery
+# Weekly search for NEW papers, judged by Claude through Claude Code and paid by
+# your Claude subscription. No GPU, no API key, no separate bill.
+#
+# What it does: for every core problem it queries the paper indexes, shortlists
+# candidates, has Claude grade the shortlist side by side against the problem's
+# full definition (config/claude.yaml, mode: listwise), folds the result into
+# corpus.json, rebuilds the site data and commits.
+#
+# ONE-TIME SETUP
+#   1. On your own computer, signed in to Claude Code with your plan:
+#        claude setup-token
+#      It prints a long-lived token for exactly this use (CI and scripts).
+#   2. Repository > Settings > Secrets and variables > Actions > New secret:
+#        CLAUDE_CODE_OAUTH_TOKEN = <that token>
+#   3. Settings > Actions > General > Workflow permissions: tick "Allow GitHub
+#      Actions to create and approve pull requests". New papers arrive as a pull
+#      request, never straight to main (see WHAT THIS JOB WRITES below).
+#   4. Actions > discovery > Run workflow, with one core problem filled in, to
+#      see it work before the first scheduled run.
+# WHAT THIS JOB WRITES
+#   Nothing on main. Every run that selects papers pushes a branch
+#   discovery/<date> and opens a pull request, because the papers were judged
+#   from titles and abstracts, which the papers' own authors control. Merging
+#   is the human step. If the pull request cannot be opened (the setting above),
+#   the branch is still pushed and this job prints the link to open it by hand.
+# WHAT IT INSTALLS
+#   Only pinned software: the dependencies from requirements.lock, by hash, and
+#   one Claude Code release. This job holds the Claude token and can write to
+#   the repository, so nothing it installs floats to "latest". The pipeline
+#   itself runs from the checked-out source (PYTHONPATH=src): no build step,
+#   and nothing unpinned is fetched to build it.
+#
+# BILLING
+#   The token is the only Claude credential this job is given. Do NOT add an
+#   ANTHROPIC_API_KEY secret to this workflow: Claude Code prefers an API key
+#   when it sees one and would bill the API instead of the plan. (The pipeline
+#   also withholds that variable from Claude Code, as a second guard.)
+#   The run draws on the same allowance as your own chats and Claude Code
+#   sessions. If it reaches the plan's limit it stops cleanly, commits what it
+#   judged, and shows a warning here; next week it starts at different problems.
+#
+# WHAT LEAVES THE RUNNER
+#   Titles, venues, years and abstracts of candidate papers, plus this
+#   project's own problem definitions, go to Anthropic under your account.
+#   Claude runs with every tool removed: it can only return text.
+#
+# Required secret:  CLAUDE_CODE_OAUTH_TOKEN
+# Optional secrets: SEMANTIC_SCHOLAR_API_KEY, OPENALEX_MAILTO, UNPAYWALL_EMAIL,
+#                   SERPAPI_API_KEY
+# Optional variable: CLAUDE_CODE_VERSION (pin a Claude Code release; default latest)
+#
+# The self-hosted alternative (rented GPU + Ollama, nothing sent to Anthropic)
+# is kept as discovery-gpu.yml and runs only when started by hand.
+on:
+  schedule:
+    - cron: "0 4 * * 0"    # 04:00 UTC every Sunday (the citation refresh is Monday)
+  workflow_dispatch:
+    inputs:
+      subcategory:
+        description: "Run ONE core problem only (exact name, e.g. Distinct element counting). Blank = all 163."
+        default: ""
+      config:
+        description: "Pipeline config"
+        default: "config/claude.yaml"
+permissions:
+  contents: write         # push the discovery/<date> branch
+  pull-requests: write    # open the pull request for it
+concurrency:
+  group: discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - name: Checkout
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+      - name: Skip if a discovery run already landed today
+        id: guard
+        run: |
+          # merge_corpus.py archives every run under snapshots/<UTC date>, and
+          # those folders are committed, so an archived date == a landed run.
+          TODAY="$(date -u +%F)"
+          FRESH=true
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ]; then
+            echo "Manual dispatch: guard bypassed."
+          else
+            git fetch --depth=1 --quiet origin main || echo "WARN: fetch failed; proceeding."
+            if git cat-file -e "origin/main:snapshots/$TODAY" 2>/dev/null; then
+              echo "::notice title=Discovery already ran::snapshots/$TODAY is already on main - skipping."
+              FRESH=false
+            fi
+          fi
+          echo "fresh=$FRESH" >> "$GITHUB_OUTPUT"
+      - name: Check the Claude sign-in secret
+        if: steps.guard.outputs.fresh == 'true'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "::error title=Missing secret::Add the CLAUDE_CODE_OAUTH_TOKEN repository secret. Make the token with 'claude setup-token' on a computer where Claude Code is signed in to your plan."
+            exit 1
+          fi
+      - name: Set up Python
+        if: steps.guard.outputs.fresh == 'true'
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.11"
+      - name: Set up Node
+        if: steps.guard.outputs.fresh == 'true'
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - name: Install the dependencies (by hash) and Claude Code (pinned)
+        if: steps.guard.outputs.fresh == 'true'
+        env:
+          # Pinned on purpose. Set the CLAUDE_CODE_VERSION repository variable to
+          # move it; "latest" works but gives this job new code every week.
+          CLAUDE_CODE_VERSION: ${{ vars.CLAUDE_CODE_VERSION || '2.1.347' }}
+        run: |
+          python -m pip install --upgrade pip
+          # Every dependency, at the version and hash in requirements.lock. Nothing
+          # resolves at run time, and the package itself is never built: the run step
+          # puts the checked-out src/ on PYTHONPATH instead.
+          pip install --require-hashes --no-deps -r requirements.lock
+          npm install -g "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}"
+          claude --version
+      - name: Restore the query-expansion cache
+        if: steps.guard.outputs.fresh == 'true'
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: data/cache/query_expansion.json
+          key: query-expansion-${{ hashFiles('config/taxonomy.yaml') }}
+      - name: Run discovery (Claude, on your subscription)
+        id: run
+        if: steps.guard.outputs.fresh == 'true'
+        env:
+          # The ONLY Claude credential. No ANTHROPIC_API_KEY here, on purpose.
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+          OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+          UNPAYWALL_EMAIL: ${{ secrets.UNPAYWALL_EMAIL }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          # Inputs arrive as variables, never pasted into the script text.
+          CONFIG: ${{ inputs.config || 'config/claude.yaml' }}
+          ONLY: ${{ inputs.subcategory }}
+          # The pipeline runs from the checkout, so there is no install to break
+          # and nothing unpinned is fetched to build it.
+          PYTHONPATH: src
+        run: |
+          set +e
+          if [ -n "$ONLY" ]; then
+            python -m algoscale_retrieval.cli run --config "$CONFIG" --subcategory "$ONLY" 2>&1 | tee run.log
+          else
+            python -m algoscale_retrieval.cli run --config "$CONFIG" --all 2>&1 | tee run.log
+          fi
+          rc=${PIPESTATUS[0]}
+          set -e
+          case "$rc" in
+            0) echo "state=complete" >> "$GITHUB_OUTPUT" ;;
+            3) echo "state=partial" >> "$GITHUB_OUTPUT"
+               echo "::warning title=Stopped early::The run reached your plan's usage limit or the run budget. What was judged before that is kept and committed." ;;
+            4) echo "::error title=Claude Code could not sign in::The CLAUDE_CODE_OAUTH_TOKEN secret was refused or has expired. Make a new one with 'claude setup-token' and update the secret."
+               exit 1 ;;
+            *) exit "$rc" ;;
+          esac
+          # Nothing selected (for example the limit was reached on the first
+          # call): there is nothing to merge or commit.
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          run = json.load(open("data/output/latest.json", encoding="utf-8"))
+          print("selected=%d" % sum(len(r.get("selected_papers") or []) for r in run.get("results", [])))
+          PY
+      - name: Merge into corpus + rebuild site data
+        if: steps.guard.outputs.fresh == 'true' && steps.run.outputs.selected != '0'
+        run: |
+          python merge_corpus.py --run data/output/latest.json --corpus corpus.json --snapshot-dir snapshots
+          python build_data.py -i corpus.json -o docs/algo_data.js -e excerpts.json
+      - name: Summary
+        if: steps.guard.outputs.fresh == 'true'
+        env:
+          STATE: ${{ steps.run.outputs.state }}
+        run: |
+          {
+            echo "### Discovery run: ${STATE}"
+            python - <<'PY'
+          import json
+          run = json.load(open("data/output/latest.json", encoding="utf-8"))
+          results = run.get("results", [])
+          with_papers = [r for r in results if r.get("selected_papers")]
+          print(f"- judged by: `{run.get('llm_model')}`")
+          print(f"- core problems with new selections: {len(with_papers)} of {len(results)}")
+          print(f"- papers selected: {sum(len(r['selected_papers']) for r in results)}")
+          PY
+            grep -E "^Claude Code: " run.log | tail -1 | sed 's/^/- /' || true
+            grep -E "Run stopped early" run.log | tail -1 | sed 's/^/- /' || true
+          } > pr-body.md
+          cat pr-body.md >> "$GITHUB_STEP_SUMMARY"
+          # Only the pull request gets the reminder of what a reviewer is looking at.
+          cat >> pr-body.md <<'BODY'
+
+          **Before merging.** These papers were placed by a model from titles and
+          abstracts, which the papers' own authors write. Nothing inside that text is
+          read as an instruction (`SECURITY.md` lists the defences), but a paper can
+          still argue its own way onto a list. Skim the new entries under *Files
+          changed*, and close this pull request instead of merging if any of them do
+          not belong. Everything here is generated: `corpus.json` and
+          `docs/algo_data.js` can be rebuilt from `snapshots/`.
+          BODY
+      - name: Open a pull request with the new papers
+        if: steps.guard.outputs.fresh == 'true' && steps.run.outputs.selected != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # corpus.json/algo_data.js are GENERATED and can never be line-merged, so
+          # the branch has to sit on top of the newest main. If anything landed while
+          # this run was judging, re-fold THIS run into that corpus (accretive = union)
+          # instead of merging later.
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo "main moved while this run was judging - re-folding onto it."
+            git reset --hard origin/main
+            python merge_corpus.py --run data/output/latest.json --corpus corpus.json --snapshot-dir snapshots
+            python build_data.py -i corpus.json -o docs/algo_data.js -e excerpts.json
+          fi
+          git add corpus.json docs/algo_data.js snapshots
+          if git diff --cached --quiet; then echo "No new papers this run."; exit 0; fi
+          DAY="$(date -u +%Y-%m-%d)"
+          BRANCH="discovery/$DAY"
+          git checkout -B "$BRANCH"   # -B: a re-run for the same day replaces its branch
+          git commit -m "feat(data): discovery run $DAY"
+          # Force is safe: the branch holds only this job's generated data, and a
+          # re-run for the same day is meant to replace it.
+          git push --force-with-lease -u origin "$BRANCH"
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            echo "::notice title=Pull request updated::The open pull request for $BRANCH now has this run."
+            exit 0
+          fi
+          if gh pr create --base main --head "$BRANCH" --title "Discovery run $DAY" --body-file pr-body.md; then
+            echo "::notice title=Pull request opened::Review it and merge to publish the new papers."
+          else
+            # Most likely cause: "Allow GitHub Actions to create and approve pull
+            # requests" is off. The work is pushed either way.
+            echo "::warning title=Branch pushed, pull request not opened::Open it yourself: https://github.com/$REPO/compare/main...$BRANCH"
+          fi
+      - name: Upload run artifact
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: discovery-results
+          path: |
+            data/output/
+            data/cache/audit.jsonl
+          retention-days: 30
+          if-no-files-found: ignore

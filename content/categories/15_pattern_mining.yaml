@@ -1,0 +1,104 @@
+id: pattern_mining
+name: "Pattern mining and knowledge discovery"
+blurb: "Finding hidden relationships and recurring patterns in massive datasets."
+leaves:
+  - name: "Frequent itemset mining"
+    algos: ["Apriori", "FP-Growth"]
+    dim: time
+    line: "Enumerating all sets of items that appear together in at least a minimum number of transactions."
+    when: "You want every co-occurring combination above a support threshold."
+    kw: ["frequent itemsets", "FP-growth", "support threshold mining"]
+    papers:
+      - [han2000, 10, "FP-growth: frequent patterns from an FP-tree, without generating candidates."]
+      - [agrawal1993, 9, "Introduces support and confidence and the first algorithm for mining large itemsets."]
+      - [zaki2000, 9, "Eclat and related vertical-format algorithms for association mining."]
+  - name: "Sequential pattern mining"
+    algos: ["PrefixSpan"]
+    dim: time
+    line: "Finding ordered subsequences of events that recur across many sequences."
+    when: "Order matters, as in clickstreams, purchase histories or logs."
+    kw: ["sequential patterns", "PrefixSpan", "sequence database mining"]
+    papers:
+      - [pei2004, 10, "PrefixSpan: pattern growth by projecting sequences on frequent prefixes."]
+      - [srikant1996, 9, "Generalises sequential patterns with time constraints and taxonomies, and presents the GSP algorithm."]
+      - [zaki2001, 9, "SPADE: lattice-based sequence mining with vertical id-lists."]
+  - name: "Association rule discovery"
+    algos: ["Apriori"]
+    dim: time
+    line: "Deriving if-then rules between itemsets together with measures of how reliable each rule is."
+    when: "You want actionable implications, not only co-occurrence counts."
+    kw: ["association rules", "support and confidence", "market basket analysis"]
+    papers:
+      - [agrawal1993, 10, "Defines association rules with support and confidence over transaction databases."]
+      - [brin1997, 9, "Dynamic itemset counting and the conviction measure for implication rules."]
+      - [brin1997b, 8, "Generalises association rules to correlations tested with the chi-squared statistic."]
+  - name: "Frequent substring detection"
+    algos: ["Suffix arrays"]
+    dim: space
+    line: "Finding substrings that repeat within or across large texts using a sorted array of suffixes."
+    when: "You need repeats or common substrings in genomes, logs or corpora at low memory cost."
+    kw: ["suffix array", "longest common prefix array", "repeated substrings"]
+    papers:
+      - [manber1993, 10, "Introduces suffix arrays as a space-efficient alternative to suffix trees."]
+      - [karkkainen2006, 9, "Linear-work suffix array construction (the skew, or DC3, algorithm)."]
+      - [kasai2001, 9, "Linear-time computation of the longest-common-prefix array from a suffix array."]
+  - name: "Pattern matching"
+    algos: ["KMP", "Rabin-Karp"]
+    dim: time
+    line: "Locating every occurrence of a pattern string in a text in time linear in their combined length."
+    when: "You scan text for exact occurrences of one or many patterns."
+    kw: ["string matching", "Knuth-Morris-Pratt", "rolling hash search"]
+    papers:
+      - [knuth1977, 10, "The Knuth-Morris-Pratt linear-time string matching algorithm."]
+      - [karp1987, 10, "Randomised fingerprint matching (Rabin-Karp)."]
+      - [boyer1977, 9, "The Boyer-Moore algorithm, which skips ahead by matching from the pattern's end."]
+  - name: "Text pattern discovery"
+    algos: ["Suffix trees"]
+    dim: time
+    line: "Indexing all suffixes of a text in a tree so repeated, common or unusual substrings can be found quickly."
+    when: "The patterns are not known in advance and must be discovered from the text."
+    kw: ["suffix tree", "text indexing", "substring discovery"]
+    papers:
+      - [weiner1973, 10, "The first linear-time suffix tree construction."]
+      - [ukkonen1995, 10, "Ukkonen's on-line, left-to-right suffix tree construction."]
+      - [mccreight1976, 9, "A more space-economical linear-time suffix tree construction."]
+  - name: "Correlation discovery"
+    algos: ["Statistical algorithms"]
+    dim: accuracy
+    line: "Finding pairs or groups of variables that vary together, including non-linear dependence."
+    when: "You screen many variables for relationships worth investigating."
+    kw: ["dependence measure", "correlation mining", "association discovery"]
+    papers:
+      - [reshef2011, 9, "The maximal information coefficient for detecting diverse associations in large datasets."]
+      - [szekely2007, 9, "Distance correlation, which is zero only under independence."]
+      - [brin1997b, 8, "Mines correlations among items with a chi-squared test in place of support-confidence."]
+  - name: "Outlier detection"
+    algos: ["Isolation Forest"]
+    dim: accuracy
+    line: "Identifying records that differ markedly from the bulk of the data, without labels."
+    when: "Rare, unusual records are the ones of interest."
+    kw: ["isolation forest", "local outlier factor", "unsupervised anomaly detection"]
+    papers:
+      - [liu2008, 10, "Isolation Forest: isolates anomalies with random partitioning trees."]
+      - [breunig2000, 9, "LOF: scores each point by its density relative to its neighbours."]
+      - [liu2012, 9, "Extended journal treatment of isolation-based anomaly detection."]
+  - name: "Clustering patterns"
+    algos: ["DBSCAN"]
+    dim: time
+    line: "Grouping points into dense regions of arbitrary shape while marking sparse points as noise."
+    when: "Clusters are not round, their number is unknown, and noise should be set aside."
+    kw: ["density-based clustering", "DBSCAN", "OPTICS"]
+    papers:
+      - [schubert2017, 9, "Re-examines DBSCAN's complexity and practical use, with guidance on parameters and indexing."]
+      - [sander1998, 9, "GDBSCAN: the generalised density-based clustering algorithm and its applications."]
+      - [ankerst1999, 9, "OPTICS: an ordering of points that exposes density-based structure at all scales."]
+  - name: "Discovering data relationships"
+    algos: ["Graph mining"]
+    dim: time
+    line: "Mining recurring substructures and structural regularities from data represented as graphs."
+    when: "Relationships between entities, not the entities themselves, carry the pattern."
+    kw: ["frequent subgraph mining", "network motifs", "graph pattern mining"]
+    papers:
+      - [yan2002, 10, "gSpan: frequent subgraph mining by depth-first search over canonical codes."]
+      - [kuramochi2001, 9, "FSG: frequent subgraph discovery with level-wise candidate generation."]
+      - [milo2002, 8, "Network motifs: subgraph patterns that occur far more often than in randomised networks."]

@@ -1,0 +1,3637 @@
+{
+ "version": "1.0",
+ "categories": [
+  {
+   "id": "storage_memory",
+   "name": "Data storage and memory management",
+   "description": "Problems involving storing massive amounts of data efficiently.",
+   "subcategories": [
+    {
+     "name": "Efficient data storage",
+     "algorithms": [
+      "Arrays",
+      "Linked lists",
+      "B-trees"
+     ],
+     "dimension": "space",
+     "one_line": "Choosing the physical layout of records so a huge dataset is stored compactly and still reached at predictable cost.",
+     "when": "You are fixing how records sit in memory or on disk, before any index, cache or compression is layered on top.",
+     "similar": [
+      {
+       "name": "Efficient disk access",
+       "why": "Efficient data storage when the question is how records are laid out at all; Efficient disk access when the layout is fixed and the goal is fewer page reads per lookup."
+      },
+      {
+       "name": "Historical data retrieval",
+       "why": "Efficient data storage when you are choosing a general-purpose layout for mixed reads and writes; Historical data retrieval when the store is an append-heavy history read mostly by time range."
+      }
+     ],
+     "related": [
+      "Index selection"
+     ]
+    },
+    {
+     "name": "Memory fragmentation",
+     "algorithms": [
+      "Buddy allocation",
+      "Free lists"
+     ],
+     "dimension": "space",
+     "one_line": "Free memory splinters into unusable holes as blocks of mixed sizes are allocated and released over time.",
+     "when": "Allocation fails or memory use balloons even though the total free space would be enough.",
+     "similar": [
+      {
+       "name": "Memory optimization",
+       "why": "Memory fragmentation when free space exists but is scattered in unusable pieces; Memory optimization when the live data itself takes too much room."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Memory optimization",
+     "algorithms": [
+      "Memory pooling",
+      "Compact data structures"
+     ],
+     "dimension": "space",
+     "one_line": "Shrinking the memory a workload needs by pooling allocations and by encoding structures close to their information content.",
+     "when": "The data is right and the algorithm is right, but the process does not fit in RAM or spends its time in the allocator.",
+     "similar": [
+      {
+       "name": "Memory fragmentation",
+       "why": "Memory optimization when the live data itself takes too much room; Memory fragmentation when free space exists but is scattered in unusable pieces."
+      },
+      {
+       "name": "Memory-efficient representations",
+       "why": "Memory optimization when you are trimming allocator overhead or encoding whole structures compactly; Memory-efficient representations when you need a set or membership test squeezed into a few bits per key."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Duplicate data storage",
+     "algorithms": [
+      "Hashing",
+      "Deduplication algorithms"
+     ],
+     "dimension": "space",
+     "one_line": "The same bytes are stored many times across files, backups or versions, wasting capacity.",
+     "when": "Storage holds many copies or near-copies of the same content and you want each unique chunk kept once.",
+     "similar": [
+      {
+       "name": "Exact duplicate detection",
+       "why": "Duplicate data storage when the aim is to reclaim storage by keeping one copy; Exact duplicate detection when the aim is only to know which records are identical."
+      },
+      {
+       "name": "Large-scale deduplication",
+       "why": "Duplicate data storage when identical content is wasting capacity inside one storage system; Large-scale deduplication when the chunk index itself must be spread over a cluster."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Data compression",
+     "algorithms": [
+      "Huffman coding",
+      "LZW",
+      "Run-Length Encoding"
+     ],
+     "dimension": "space",
+     "one_line": "Re-encoding data in fewer bits by exploiting skewed symbol frequencies and repetition.",
+     "when": "Bytes at rest cost more than the CPU needed to encode and decode them.",
+     "similar": [
+      {
+       "name": "Lossless compression",
+       "why": "Data compression when you are deciding whether and how to shrink stored data in general; Lossless compression when exact reconstruction is the stated requirement and coders are being compared."
+      }
+     ],
+     "related": [
+      "Network data compression"
+     ]
+    },
+    {
+     "name": "Efficient memory indexing",
+     "algorithms": [
+      "Hash tables",
+      "Bitmap indexes"
+     ],
+     "dimension": "time",
+     "one_line": "Building in-memory indexes that locate rows by key or by attribute value without scanning.",
+     "when": "Lookups or filters over an in-memory table are too slow and you can afford an auxiliary index.",
+     "similar": [
+      {
+       "name": "Fast record lookup",
+       "why": "Efficient memory indexing when you are choosing which in-memory index to build, by key or by attribute value; Fast record lookup when the access path is settled as exact-key hashing and only its speed matters."
+      },
+      {
+       "name": "Index selection",
+       "why": "Efficient memory indexing when one in-memory table needs an index structure; Index selection when a whole workload needs a set of indexes chosen under a budget."
+      }
+     ],
+     "related": [
+      "Counting occurrences"
+     ]
+    },
+    {
+     "name": "Large datasets exceeding RAM",
+     "algorithms": [
+      "External memory algorithms"
+     ],
+     "dimension": "io",
+     "one_line": "The data no longer fits in main memory, so cost is dominated by block transfers to and from disk.",
+     "when": "An in-memory algorithm thrashes or dies once input size passes available RAM.",
+     "similar": [
+      {
+       "name": "Sorting data larger than RAM",
+       "why": "Large datasets exceeding RAM when any computation has outgrown memory; Sorting data larger than RAM when the out-of-core task is specifically sorting."
+      },
+      {
+       "name": "Minimizing I/O operations",
+       "why": "Large datasets exceeding RAM when the trouble is that the input no longer fits in memory; Minimizing I/O operations when the algorithm already runs out of core and its block transfers must be cut."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Efficient disk access",
+     "algorithms": [
+      "B-trees",
+      "B+ trees"
+     ],
+     "dimension": "io",
+     "one_line": "Organising on-disk data so a lookup or range scan touches as few pages as possible.",
+     "when": "Each query pays for random page reads and you need a bounded number of them per lookup.",
+     "similar": [
+      {
+       "name": "Efficient data storage",
+       "why": "Efficient disk access when the layout is fixed and the goal is fewer page reads per lookup; Efficient data storage when the question is how records are laid out at all."
+      },
+      {
+       "name": "Range queries",
+       "why": "Efficient disk access when point lookups on disk must touch few pages; Range queries when the query returns an ordered interval of keys."
+      },
+      {
+       "name": "Time-based indexing",
+       "why": "Efficient disk access when the key is arbitrary; Time-based indexing when the key is a timestamp or version and past states are queried."
+      }
+     ],
+     "related": [
+      "Index selection"
+     ]
+    },
+    {
+     "name": "Cache memory optimization",
+     "algorithms": [
+      "LRU",
+      "LFU",
+      "ARC"
+     ],
+     "dimension": "throughput",
+     "one_line": "Deciding which items a fixed-size cache keeps and which it evicts so most requests are served from memory.",
+     "when": "A buffer pool or object cache is smaller than the working set and the hit ratio drives latency.",
+     "similar": [
+      {
+       "name": "Query caching",
+       "why": "Cache memory optimization when you tune a general cache or buffer for hit ratio; Query caching when the cache holds database pages or query results under SQL access patterns."
+      },
+      {
+       "name": "Improving cache locality",
+       "why": "Cache memory optimization when a software cache decides what to keep and evict; Improving cache locality when the CPU's hardware caches are missed because of data layout."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Memory-efficient representations",
+     "algorithms": [
+      "Bitsets",
+      "Bloom filters"
+     ],
+     "dimension": "space",
+     "one_line": "Representing a set in a few bits per element, accepting bit-level encodings or a small false-positive rate.",
+     "when": "You must hold membership information for far more keys than would fit as explicit values.",
+     "similar": [
+      {
+       "name": "Memory optimization",
+       "why": "Memory-efficient representations when you need a set or membership test squeezed into a few bits per key; Memory optimization when you are trimming allocator overhead or encoding whole structures compactly."
+      },
+      {
+       "name": "Approximate duplicate detection",
+       "why": "Memory-efficient representations when you need a compact set representation for any purpose; Approximate duplicate detection when the compact set exists specifically to ask whether an item was seen before."
+      },
+      {
+       "name": "Sparse data compression",
+       "why": "Memory-efficient representations when a set is squeezed into bits, possibly with false positives; Sparse data compression when mostly-empty matrices or bitmaps are stored exactly by position."
+      }
+     ],
+     "related": [
+      "Event deduplication",
+      "Fast filtering"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "search_retrieval",
+   "name": "Data searching and retrieval",
+   "description": "Finding specific information in massive datasets quickly.",
+   "subcategories": [
+    {
+     "name": "Fast record lookup",
+     "algorithms": [
+      "Hash tables"
+     ],
+     "dimension": "time",
+     "one_line": "Fetching the record for an exact key in constant expected time, however large the table.",
+     "when": "Queries are point lookups by exact key and ordering does not matter.",
+     "similar": [
+      {
+       "name": "Efficient memory indexing",
+       "why": "Fast record lookup when the access path is settled as exact-key hashing and only its speed matters; Efficient memory indexing when you are choosing which in-memory index to build, by key or by attribute value."
+      },
+      {
+       "name": "Searching unsorted datasets",
+       "why": "Fast record lookup when a hash table already exists and its lookup cost matters; Searching unsorted datasets when unordered data has no index yet and one must be added."
+      }
+     ],
+     "related": [
+      "Counting occurrences"
+     ]
+    },
+    {
+     "name": "Searching sorted datasets",
+     "algorithms": [
+      "Binary search"
+     ],
+     "dimension": "time",
+     "one_line": "Locating a key in data kept in sorted order by repeatedly halving the search interval.",
+     "when": "Data is static or append-mostly, already ordered, and you want lookups without a separate index.",
+     "similar": [
+      {
+       "name": "Prefix searching",
+       "why": "Searching sorted datasets when keys are compared whole; Prefix searching when keys are matched by their leading characters or digits."
+      },
+      {
+       "name": "Range queries",
+       "why": "Searching sorted datasets when you probe for single keys in an ordered array; Range queries when you scan an ordered interval through a tree index."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Searching unsorted datasets",
+     "algorithms": [
+      "Hash indexing"
+     ],
+     "dimension": "time",
+     "one_line": "Adding a hash-based index to data with no useful order so lookups avoid a full scan.",
+     "when": "Records arrive in arbitrary order, cannot be sorted cheaply, and are queried by equality.",
+     "similar": [
+      {
+       "name": "Fast record lookup",
+       "why": "Searching unsorted datasets when unordered data has no index yet and one must be added; Fast record lookup when a hash table already exists and its lookup cost matters."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Prefix searching",
+     "algorithms": [
+      "Trie",
+      "Radix tree"
+     ],
+     "dimension": "time",
+     "one_line": "Finding all keys that begin with a given prefix by walking a tree keyed on successive characters or digits.",
+     "when": "Queries are autocomplete, longest-prefix match or ordered scans over string or integer keys.",
+     "similar": [
+      {
+       "name": "Searching sorted datasets",
+       "why": "Prefix searching when keys are matched by their leading characters or digits; Searching sorted datasets when keys are compared whole."
+      },
+      {
+       "name": "Full-text search",
+       "why": "Prefix searching when matches are keys that start with the query; Full-text search when matches are documents that contain the query terms."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Full-text search",
+     "algorithms": [
+      "Inverted index"
+     ],
+     "dimension": "time",
+     "one_line": "Finding the documents that contain given words by mapping each term to the list of documents it occurs in.",
+     "when": "Users query large text collections by keywords and expect ranked results in milliseconds.",
+     "similar": [
+      {
+       "name": "Prefix searching",
+       "why": "Full-text search when matches are documents that contain the query terms; Prefix searching when matches are keys that start with the query."
+      },
+      {
+       "name": "Distributed searching",
+       "why": "Full-text search when the index structure itself is being designed; Distributed searching when an existing index must be partitioned over servers."
+      },
+      {
+       "name": "Pattern matching",
+       "why": "Full-text search when a prebuilt index over a collection answers keyword queries; Pattern matching when a pattern is scanned for directly in raw text."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Approximate searching",
+     "algorithms": [
+      "Locality-Sensitive Hashing"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Returning items close to a query without examining the whole dataset, trading exactness for sublinear time.",
+     "when": "Exact search is too slow in high dimensions and a near match is as useful as the nearest.",
+     "similar": [
+      {
+       "name": "High-dimensional similarity search",
+       "why": "Approximate searching when a near match will do and speed is the goal in any metric space; High-dimensional similarity search when dimensionality itself is what breaks exact indexes."
+      },
+      {
+       "name": "Approximate nearest neighbors",
+       "why": "Approximate searching when hashing with provable guarantees is the tool; Approximate nearest neighbors when graph or inverted-file indexes tuned for recall are the tool."
+      }
+     ],
+     "related": [
+      "Similarity detection"
+     ]
+    },
+    {
+     "name": "Searching spatial data",
+     "algorithms": [
+      "KD-tree",
+      "R-tree",
+      "Quadtree"
+     ],
+     "dimension": "time",
+     "one_line": "Answering point, range and neighbour queries over multidimensional coordinates with a space-partitioning index.",
+     "when": "Records are points or rectangles in two or more dimensions and queries are by region or proximity.",
+     "similar": [
+      {
+       "name": "Multi-column filtering",
+       "why": "Searching spatial data when the dimensions are spatial coordinates; Multi-column filtering when the dimensions are arbitrary table columns in a conjunctive predicate."
+      },
+      {
+       "name": "Nearest-neighbor search",
+       "why": "Searching spatial data when coordinates are low-dimensional and queries are by region; Nearest-neighbor search when vectors are embeddings and the query is the closest stored vector."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Searching time-series data",
+     "algorithms": [
+      "Segment tree",
+      "Time-series indexes"
+     ],
+     "dimension": "time",
+     "one_line": "Finding the stretches of long time series that match a query pattern or fall in a queried interval.",
+     "when": "You search many sequences for similar shapes or subsequences, not for single timestamps.",
+     "similar": [
+      {
+       "name": "Range-based queries",
+       "why": "Searching time-series data when you look for similar shapes or subsequences; Range-based queries when you aggregate over a given time interval."
+      },
+      {
+       "name": "Finding periodic patterns",
+       "why": "Searching time-series data when a query pattern is supplied; Finding periodic patterns when recurring cycles must be discovered from the series itself."
+      }
+     ],
+     "related": [
+      "Range aggregation",
+      "Range queries"
+     ]
+    },
+    {
+     "name": "Searching distributed datasets",
+     "algorithms": [
+      "Distributed hash tables"
+     ],
+     "dimension": "scale",
+     "one_line": "Locating the machine that holds a key in a large, changing set of nodes without a central directory.",
+     "when": "Data is spread over many peers that join and leave, and any node must be able to route a lookup.",
+     "similar": [
+      {
+       "name": "Distributing data",
+       "why": "Searching distributed datasets when the problem is finding which node holds a key; Distributing data when the problem is deciding which node should hold it."
+      },
+      {
+       "name": "Distributed searching",
+       "why": "Searching distributed datasets when peers route a key lookup with no central directory; Distributed searching when a managed cluster serves a sharded index."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding similar records",
+     "algorithms": [
+      "KNN",
+      "ANN algorithms"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Retrieving the k records closest to a query under a distance or similarity measure.",
+     "when": "The question is which items are most like this one, over vectors or feature tuples.",
+     "similar": [
+      {
+       "name": "Similarity detection",
+       "why": "Finding similar records when one query record is compared against the collection; Similarity detection when all similar pairs in the collection are wanted."
+      },
+      {
+       "name": "Nearest-neighbor search",
+       "why": "Finding similar records when you want the k most similar records under some measure; Nearest-neighbor search when you need an index that returns the closest vector quickly."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "sorting_ordering",
+   "name": "Data sorting and ordering",
+   "description": "Ordering massive datasets efficiently.",
+   "subcategories": [
+    {
+     "name": "Sorting millions of records",
+     "algorithms": [
+      "Merge sort",
+      "Quick sort"
+     ],
+     "dimension": "time",
+     "one_line": "Putting a large in-memory collection into key order in O(n log n) comparisons.",
+     "when": "The data fits in memory and a general comparison sort is the bottleneck.",
+     "similar": [
+      {
+       "name": "Sorting data larger than RAM",
+       "why": "Sorting millions of records when everything fits in memory; Sorting data larger than RAM when disk passes dominate the cost."
+      },
+      {
+       "name": "Sorting integer datasets",
+       "why": "Sorting millions of records when keys are only comparable; Sorting integer datasets when keys are fixed-width integers that can be bucketed by digit."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Sorting data larger than RAM",
+     "algorithms": [
+      "External merge sort"
+     ],
+     "dimension": "io",
+     "one_line": "Sorting a file too big for memory by producing sorted runs and merging them with few passes over disk.",
+     "when": "The input is bigger than memory and disk passes, not comparisons, decide the running time.",
+     "similar": [
+      {
+       "name": "Large datasets exceeding RAM",
+       "why": "Sorting data larger than RAM when the out-of-core task is specifically sorting; Large datasets exceeding RAM when any computation has outgrown memory."
+      },
+      {
+       "name": "Sorting millions of records",
+       "why": "Sorting data larger than RAM when disk passes dominate the cost; Sorting millions of records when everything fits in memory."
+      },
+      {
+       "name": "Merging multiple sorted datasets",
+       "why": "Sorting data larger than RAM when sorted runs still have to be produced; Merging multiple sorted datasets when sorted runs already exist and only need combining."
+      },
+      {
+       "name": "Sorting query results",
+       "why": "Sorting data larger than RAM when you sort a large file as a job in its own right; Sorting query results when the sort is one operator inside a query plan."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Sorting integer datasets",
+     "algorithms": [
+      "Radix sort",
+      "Counting sort"
+     ],
+     "dimension": "time",
+     "one_line": "Sorting fixed-width keys by their digits or by counting, avoiding comparisons altogether.",
+     "when": "Keys are integers or short fixed-length strings and a comparison sort is leaving speed on the table.",
+     "similar": [
+      {
+       "name": "Sorting millions of records",
+       "why": "Sorting integer datasets when keys are fixed-width integers that can be bucketed by digit; Sorting millions of records when keys are only comparable."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Sorting distributed data",
+     "algorithms": [
+      "Distributed sample sort"
+     ],
+     "dimension": "scale",
+     "one_line": "Sorting data held on many machines by sampling splitters, routing records to ranges and sorting each range locally.",
+     "when": "The dataset is partitioned across a cluster and the output must be globally ordered.",
+     "similar": [
+      {
+       "name": "Distributed sorting",
+       "why": "Sorting distributed data when you are choosing a parallel sorting algorithm and its splitters; Distributed sorting when you are engineering the shuffle and partition balance on a real cluster."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Maintaining continuously sorted data",
+     "algorithms": [
+      "Balanced BST"
+     ],
+     "dimension": "time",
+     "one_line": "Keeping a changing set in key order so inserts, deletes and ordered lookups all take logarithmic time.",
+     "when": "Elements arrive and leave continually and you need ordered access between updates.",
+     "similar": [
+      {
+       "name": "Ranking massive datasets",
+       "why": "Maintaining continuously sorted data when ordered access and neighbours are needed; Ranking massive datasets when ranks and percentiles are needed."
+      },
+      {
+       "name": "Sorting streaming data",
+       "why": "Maintaining continuously sorted data when a mutable set must stay ordered for lookups; Sorting streaming data when an arriving stream must be emitted in order."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Top-K records",
+     "algorithms": [
+      "Heap",
+      "Quickselect"
+     ],
+     "dimension": "time",
+     "one_line": "Extracting only the k largest or best-scoring records without sorting everything.",
+     "when": "Only the head of the ranking is needed and k is small next to n.",
+     "similar": [
+      {
+       "name": "Finding minimum and maximum",
+       "why": "Top-K records when k items are wanted; Finding minimum and maximum when only the single extreme is wanted, repeatedly."
+      },
+      {
+       "name": "Real-time top-K",
+       "why": "Top-K records when the data is at rest and queried once; Real-time top-K when the ranking must stay current as events arrive."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding minimum and maximum",
+     "algorithms": [
+      "Min-heap",
+      "Max-heap"
+     ],
+     "dimension": "time",
+     "one_line": "Maintaining the smallest or largest element of a changing collection in logarithmic time per update.",
+     "when": "You repeatedly need the current extreme of a set that is being inserted into and removed from.",
+     "similar": [
+      {
+       "name": "Top-K records",
+       "why": "Finding minimum and maximum when only the single extreme is wanted, repeatedly; Top-K records when k items are wanted."
+      },
+      {
+       "name": "Task prioritization",
+       "why": "Finding minimum and maximum when you need the extreme of a changing collection; Task prioritization when the collection is a task queue and the extreme is what runs next."
+      }
+     ],
+     "related": [
+      "Real-time top-K",
+      "Efficient event ordering"
+     ]
+    },
+    {
+     "name": "Ranking massive datasets",
+     "algorithms": [
+      "Order-statistic trees"
+     ],
+     "dimension": "time",
+     "one_line": "Answering what rank a value has, or which value holds rank r, over a large and possibly changing collection.",
+     "when": "You need ranks or percentiles on demand, not a single one-off sort.",
+     "similar": [
+      {
+       "name": "Maintaining continuously sorted data",
+       "why": "Ranking massive datasets when ranks and percentiles are needed; Maintaining continuously sorted data when ordered access and neighbours are needed."
+      },
+      {
+       "name": "Approximate quantiles",
+       "why": "Ranking massive datasets when exact ranks are required; Approximate quantiles when a bounded rank error is acceptable in exchange for tiny memory."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Sorting streaming data",
+     "algorithms": [
+      "Online sorting techniques"
+     ],
+     "dimension": "throughput",
+     "one_line": "Producing ordered output from records that arrive continuously and mostly, but not exactly, in order.",
+     "when": "Input is an unbounded or nearly sorted stream and you cannot wait for it to end before ordering it.",
+     "similar": [
+      {
+       "name": "Maintaining continuously sorted data",
+       "why": "Sorting streaming data when an arriving stream must be emitted in order; Maintaining continuously sorted data when a mutable set must stay ordered for lookups."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Merging multiple sorted datasets",
+     "algorithms": [
+      "K-way merge"
+     ],
+     "dimension": "io",
+     "one_line": "Combining many sorted runs into one sorted output in a single pass using a tournament or heap.",
+     "when": "You hold k sorted files, partitions or SSTables and need their ordered union.",
+     "similar": [
+      {
+       "name": "Sorting data larger than RAM",
+       "why": "Merging multiple sorted datasets when sorted runs already exist and only need combining; Sorting data larger than RAM when sorted runs still have to be produced."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "aggregation_analytics",
+   "name": "Data aggregation and analytics",
+   "description": "Computing statistics and summaries over enormous datasets.",
+   "subcategories": [
+    {
+     "name": "Counting occurrences",
+     "algorithms": [
+      "Hash maps"
+     ],
+     "dimension": "time",
+     "one_line": "Tallying how many times each distinct key appears by accumulating counters in a hash map.",
+     "when": "The number of distinct keys fits in memory and you need exact counts per key.",
+     "similar": [
+      {
+       "name": "Group-by operations",
+       "why": "Counting occurrences when the aggregate is a simple count per key; Group-by operations when arbitrary aggregates are computed per group inside a query."
+      },
+      {
+       "name": "Counting streaming events",
+       "why": "Counting occurrences when all distinct keys fit in memory and counts must be exact; Counting streaming events when keys are unbounded and counts may be approximate."
+      }
+     ],
+     "related": [
+      "Efficient memory indexing",
+      "Fast record lookup"
+     ]
+    },
+    {
+     "name": "Frequency distribution",
+     "algorithms": [
+      "Frequency counters"
+     ],
+     "dimension": "space",
+     "one_line": "Summarising how often values occur across the whole dataset, as a histogram or as moments of the frequency vector.",
+     "when": "You want the shape of the distribution, such as skew or self-join size, not individual counts.",
+     "similar": [
+      {
+       "name": "Finding most frequent elements",
+       "why": "Frequency distribution when the whole distribution or its moments are wanted; Finding most frequent elements when only the items above a threshold are wanted."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding most frequent elements",
+     "algorithms": [
+      "Heavy hitters algorithms"
+     ],
+     "dimension": "space",
+     "one_line": "Identifying the items whose frequency exceeds a threshold using far fewer counters than distinct items.",
+     "when": "You need the heavy hitters of a huge key space and cannot afford a counter per key.",
+     "similar": [
+      {
+       "name": "Frequency distribution",
+       "why": "Finding most frequent elements when only the items above a threshold are wanted; Frequency distribution when the whole distribution or its moments are wanted."
+      },
+      {
+       "name": "Finding frequent events",
+       "why": "Finding most frequent elements when the data can be re-read or sketched in batch; Finding frequent events when one pass over a live stream is all you get."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Calculating averages",
+     "algorithms": [
+      "Running aggregation"
+     ],
+     "dimension": "throughput",
+     "one_line": "Maintaining means and variances incrementally, or estimating them early from a sample, instead of rescanning the data.",
+     "when": "An average must stay current as rows arrive, or be reported before the full scan completes.",
+     "similar": [
+      {
+       "name": "Real-time statistics",
+       "why": "Calculating averages when a mean or variance is the target; Real-time statistics when a suite of statistics must stay live on data that is never stored."
+      },
+      {
+       "name": "Finding trends",
+       "why": "Calculating averages when a single mean summarises a set of values; Finding trends when smoothing reveals direction over time."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Calculating sums",
+     "algorithms": [
+      "Prefix sums"
+     ],
+     "dimension": "time",
+     "one_line": "Precomputing cumulative totals so the sum over any contiguous range is a subtraction of two stored values.",
+     "when": "Many range-sum queries hit data that changes rarely.",
+     "similar": [
+      {
+       "name": "Range aggregation",
+       "why": "Calculating sums when the data is static and prefix totals suffice; Range aggregation when values change between range queries."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Range aggregation",
+     "algorithms": [
+      "Fenwick tree",
+      "Segment tree"
+     ],
+     "dimension": "time",
+     "one_line": "Answering sum, min or max over an arbitrary index range while the underlying values keep changing.",
+     "when": "Both updates and range queries are frequent, so plain prefix sums would be rebuilt too often.",
+     "similar": [
+      {
+       "name": "Calculating sums",
+       "why": "Range aggregation when values change between range queries; Calculating sums when the data is static and prefix totals suffice."
+      },
+      {
+       "name": "Range-based queries",
+       "why": "Range aggregation when the index is an arbitrary array position; Range-based queries when the index is time and the series is long."
+      }
+     ],
+     "related": [
+      "Searching time-series data",
+      "Range queries"
+     ]
+    },
+    {
+     "name": "Distinct element counting",
+     "algorithms": [
+      "HyperLogLog"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Estimating how many different values a dataset contains from a tiny fixed-size sketch.",
+     "when": "You need count-distinct over billions of rows and an error of a few percent is acceptable.",
+     "similar": [
+      {
+       "name": "Tracking unique elements",
+       "why": "Distinct element counting when a stored dataset is summarised; Tracking unique elements when the count is maintained live on a stream."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Approximate quantiles",
+     "algorithms": [
+      "t-digest",
+      "KLL sketch"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Estimating percentiles of a huge dataset from a compact summary with a known rank or relative error.",
+     "when": "Exact percentiles would require a full sort and a bounded-error answer is enough.",
+     "similar": [
+      {
+       "name": "Ranking massive datasets",
+       "why": "Approximate quantiles when a bounded rank error is acceptable in exchange for tiny memory; Ranking massive datasets when exact ranks are required."
+      },
+      {
+       "name": "Approximate median",
+       "why": "Approximate quantiles when percentiles of data at rest or across shards are estimated; Approximate median when a stream's quantiles are tracked continuously."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Median calculation",
+     "algorithms": [
+      "Two heaps"
+     ],
+     "dimension": "time",
+     "one_line": "Maintaining the exact middle value of a growing collection, classically with a max-heap and a min-heap.",
+     "when": "The exact median must be available after every insertion and all values can be kept.",
+     "similar": [
+      {
+       "name": "Approximate median",
+       "why": "Median calculation when the exact middle value is required and data can be kept; Approximate median when the stream is too large to keep and an estimate will do."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Group-by operations",
+     "algorithms": [
+      "Hash aggregation"
+     ],
+     "dimension": "time",
+     "one_line": "Partitioning rows by grouping key and computing an aggregate per group, usually with a hash table of running states.",
+     "when": "A query aggregates per key and the number of groups is large but each group's state is small.",
+     "similar": [
+      {
+       "name": "Counting occurrences",
+       "why": "Group-by operations when arbitrary aggregates are computed per group inside a query; Counting occurrences when the aggregate is a simple count per key."
+      },
+      {
+       "name": "Distributed aggregation",
+       "why": "Group-by operations when grouping runs on one machine; Distributed aggregation when groups must be shuffled and combined across machines."
+      },
+      {
+       "name": "Aggregation optimization",
+       "why": "Group-by operations when you need the operator that groups and aggregates; Aggregation optimization when the operator exists and its placement and memory use are tuned."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Real-time statistics",
+     "algorithms": [
+      "Streaming algorithms"
+     ],
+     "dimension": "throughput",
+     "one_line": "Keeping summary statistics up to date as data flows past, in one pass and sublinear memory.",
+     "when": "Dashboards or alerts need statistics on data that is never stored in full.",
+     "similar": [
+      {
+       "name": "Calculating averages",
+       "why": "Real-time statistics when a suite of statistics must stay live on data that is never stored; Calculating averages when a mean or variance is the target."
+      },
+      {
+       "name": "Stream aggregation",
+       "why": "Real-time statistics when summaries are approximate and sublinear in memory; Stream aggregation when exact aggregates are updated incrementally per event."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Multi-dimensional aggregation",
+     "algorithms": [
+      "Data cubes",
+      "Multidimensional indexes"
+     ],
+     "dimension": "time",
+     "one_line": "Precomputing aggregates across combinations of dimensions so slice-and-dice queries avoid rescanning facts.",
+     "when": "Analysts group the same fact table by many different dimension subsets.",
+     "similar": [
+      {
+       "name": "Materialized view maintenance",
+       "why": "Multi-dimensional aggregation when aggregates across dimension combinations are precomputed; Materialized view maintenance when stored results must be kept fresh as base data changes."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "dedup",
+   "name": "Duplicate detection and data deduplication",
+   "description": "Identifying duplicate or near-duplicate records in massive datasets.",
+   "subcategories": [
+    {
+     "name": "Exact duplicate detection",
+     "algorithms": [
+      "Hashing"
+     ],
+     "dimension": "time",
+     "one_line": "Finding byte-identical records by comparing short fingerprints instead of full contents.",
+     "when": "Duplicates are exact copies and a hash collision is rare enough to verify or ignore.",
+     "similar": [
+      {
+       "name": "Duplicate data storage",
+       "why": "Exact duplicate detection when the aim is only to know which records are identical; Duplicate data storage when the aim is to reclaim storage by keeping one copy."
+      },
+      {
+       "name": "Entity resolution",
+       "why": "Exact duplicate detection when records are byte-identical; Entity resolution when records refer to the same thing but differ in detail."
+      },
+      {
+       "name": "Secure data fingerprinting",
+       "why": "Exact duplicate detection when accidental collisions are the only concern; Secure data fingerprinting when an adversary may try to craft collisions."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Approximate duplicate detection",
+     "algorithms": [
+      "Bloom filters"
+     ],
+     "dimension": "space",
+     "one_line": "Testing whether an item has probably been seen before with a compact filter that never misses a true repeat.",
+     "when": "The seen-set is too large to store exactly and an occasional false 'duplicate' is tolerable.",
+     "similar": [
+      {
+       "name": "Memory-efficient representations",
+       "why": "Approximate duplicate detection when the compact set exists specifically to ask whether an item was seen before; Memory-efficient representations when you need a compact set representation for any purpose."
+      },
+      {
+       "name": "Event deduplication",
+       "why": "Approximate duplicate detection when the seen-set is static or built in batch; Event deduplication when the seen-set must age out old entries over an unbounded stream."
+      },
+      {
+       "name": "Fast filtering",
+       "why": "Approximate duplicate detection when a positive answer means the item is probably a duplicate; Fast filtering when a negative answer lets a query skip rows or files."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Near-duplicate documents",
+     "algorithms": [
+      "MinHash"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Detecting documents that share most of their content by comparing small signatures of their shingle sets.",
+     "when": "Copies differ by boilerplate, formatting or small edits and exact hashes no longer match.",
+     "similar": [
+      {
+       "name": "Similarity detection",
+       "why": "Near-duplicate documents when documents are compared by shared shingles; Similarity detection when any item type is hashed so similar ones collide."
+      },
+      {
+       "name": "Duplicate image detection",
+       "why": "Near-duplicate documents when the content is text; Duplicate image detection when the content is pixels."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Similarity detection",
+     "algorithms": [
+      "Locality-Sensitive Hashing"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Hashing items so similar ones collide, turning an all-pairs similarity problem into bucket lookups.",
+     "when": "You need candidate similar pairs among many items without comparing every pair.",
+     "similar": [
+      {
+       "name": "Finding similar records",
+       "why": "Similarity detection when all similar pairs in the collection are wanted; Finding similar records when one query record is compared against the collection."
+      },
+      {
+       "name": "Near-duplicate documents",
+       "why": "Similarity detection when any item type is hashed so similar ones collide; Near-duplicate documents when documents are compared by shared shingles."
+      }
+     ],
+     "related": [
+      "Approximate searching",
+      "High-dimensional similarity search"
+     ]
+    },
+    {
+     "name": "Duplicate image detection",
+     "algorithms": [
+      "Perceptual hashing"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Recognising the same picture after resizing, recompression or small edits via hashes of visual content.",
+     "when": "Copies are visually the same but not bit-identical.",
+     "similar": [
+      {
+       "name": "Near-duplicate documents",
+       "why": "Duplicate image detection when the content is pixels; Near-duplicate documents when the content is text."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Duplicate transaction detection",
+     "algorithms": [
+      "Hash indexes"
+     ],
+     "dimension": "throughput",
+     "one_line": "Recognising a request or payment that was already processed by looking up its identifier in a keyed index.",
+     "when": "Retries and at-least-once delivery can replay the same business operation.",
+     "similar": [
+      {
+       "name": "Event deduplication",
+       "why": "Duplicate transaction detection when a business operation must not be applied twice and exact keyed lookup is needed; Event deduplication when replayed events are dropped approximately in bounded memory."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Entity resolution",
+     "algorithms": [
+      "Record linkage algorithms"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Deciding which records from one or several sources refer to the same real-world entity despite differing fields.",
+     "when": "There is no shared key and identity must be inferred from names, addresses and other noisy attributes.",
+     "similar": [
+      {
+       "name": "Exact duplicate detection",
+       "why": "Entity resolution when records refer to the same thing but differ in detail; Exact duplicate detection when records are byte-identical."
+      },
+      {
+       "name": "Similar string detection",
+       "why": "Entity resolution when whole records are matched across several noisy fields; Similar string detection when two strings are compared."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Similar string detection",
+     "algorithms": [
+      "Edit distance",
+      "n-grams"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Finding strings within a small number of edits of each other, or sharing most of their character n-grams.",
+     "when": "Typos, transliterations or OCR noise mean equal values are spelled differently.",
+     "similar": [
+      {
+       "name": "Entity resolution",
+       "why": "Similar string detection when two strings are compared; Entity resolution when whole records are matched across several noisy fields."
+      },
+      {
+       "name": "Pattern matching",
+       "why": "Similar string detection when matches may differ by a few edits; Pattern matching when matches must be exact."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Large-scale deduplication",
+     "algorithms": [
+      "Distributed hashing"
+     ],
+     "dimension": "scale",
+     "one_line": "Removing duplicate chunks across a storage cluster when the fingerprint index is too large for one node.",
+     "when": "Deduplication must span many servers and the chunk index cannot live in one machine's RAM.",
+     "similar": [
+      {
+       "name": "Duplicate data storage",
+       "why": "Large-scale deduplication when the chunk index itself must be spread over a cluster; Duplicate data storage when identical content is wasting capacity inside one storage system."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "streaming",
+   "name": "Data streaming and real-time processing",
+   "description": "Processing data continuously without storing everything in memory.",
+   "subcategories": [
+    {
+     "name": "Counting streaming events",
+     "algorithms": [
+      "Count-Min Sketch"
+     ],
+     "dimension": "space",
+     "one_line": "Estimating per-key event counts in a stream with a small array of counters shared by all keys.",
+     "when": "Keys are too numerous for exact counters and a small overestimate per key is acceptable.",
+     "similar": [
+      {
+       "name": "Counting occurrences",
+       "why": "Counting streaming events when keys are unbounded and counts may be approximate; Counting occurrences when all distinct keys fit in memory and counts must be exact."
+      },
+      {
+       "name": "Tracking unique elements",
+       "why": "Counting streaming events when you count how often each key appeared; Tracking unique elements when you count how many different keys appeared."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Tracking unique elements",
+     "algorithms": [
+      "HyperLogLog"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Maintaining a running estimate of how many distinct keys a stream has contained so far.",
+     "when": "You report unique users or flows continuously and cannot keep the set of all keys seen.",
+     "similar": [
+      {
+       "name": "Distinct element counting",
+       "why": "Tracking unique elements when the count is maintained live on a stream; Distinct element counting when a stored dataset is summarised."
+      },
+      {
+       "name": "Counting streaming events",
+       "why": "Tracking unique elements when you count how many different keys appeared; Counting streaming events when you count how often each key appeared."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding frequent events",
+     "algorithms": [
+      "Misra-Gries"
+     ],
+     "dimension": "space",
+     "one_line": "Reporting the events that make up more than a given share of a stream using a bounded set of counters.",
+     "when": "You watch for hot keys, top talkers or trending items in one pass.",
+     "similar": [
+      {
+       "name": "Finding most frequent elements",
+       "why": "Finding frequent events when one pass over a live stream is all you get; Finding most frequent elements when the data can be re-read or sketched in batch."
+      },
+      {
+       "name": "Real-time top-K",
+       "why": "Finding frequent events when items above a frequency threshold are reported; Real-time top-K when the k best by any score are maintained."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Detecting recent activity",
+     "algorithms": [
+      "Sliding window"
+     ],
+     "dimension": "space",
+     "one_line": "Answering questions about only the last N events or last T seconds of a stream as old data expires.",
+     "when": "Only recent behaviour matters and stale events must stop influencing the answer.",
+     "similar": [
+      {
+       "name": "Maintaining recent records",
+       "why": "Detecting recent activity when a summary of the recent window is enough; Maintaining recent records when the recent records themselves must be retained."
+      },
+      {
+       "name": "Time-window aggregation",
+       "why": "Detecting recent activity when you ask what happened lately, with old data expiring; Time-window aggregation when you compute an aggregate per window as it slides."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Maintaining recent records",
+     "algorithms": [
+      "Circular buffer"
+     ],
+     "dimension": "throughput",
+     "one_line": "Keeping the most recent items in a fixed-size ring that overwrites the oldest entry on each append.",
+     "when": "You need the last N records available at constant cost and bounded memory.",
+     "similar": [
+      {
+       "name": "Detecting recent activity",
+       "why": "Maintaining recent records when the recent records themselves must be retained; Detecting recent activity when a summary of the recent window is enough."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Real-time top-K",
+     "algorithms": [
+      "Min-heap"
+     ],
+     "dimension": "throughput",
+     "one_line": "Keeping the current k highest-scoring items of a stream up to date as each new event arrives.",
+     "when": "A leaderboard or trending list must refresh continuously.",
+     "similar": [
+      {
+       "name": "Top-K records",
+       "why": "Real-time top-K when the ranking must stay current as events arrive; Top-K records when the data is at rest and queried once."
+      },
+      {
+       "name": "Finding frequent events",
+       "why": "Real-time top-K when the k best by any score are maintained; Finding frequent events when items above a frequency threshold are reported."
+      }
+     ],
+     "related": [
+      "Finding minimum and maximum",
+      "Efficient event ordering"
+     ]
+    },
+    {
+     "name": "Stream aggregation",
+     "algorithms": [
+      "Online algorithms"
+     ],
+     "dimension": "throughput",
+     "one_line": "Computing sums, counts and other aggregates incrementally so each event updates the result once.",
+     "when": "Aggregates must be emitted continuously and recomputing from scratch per event is too slow.",
+     "similar": [
+      {
+       "name": "Real-time statistics",
+       "why": "Stream aggregation when exact aggregates are updated incrementally per event; Real-time statistics when summaries are approximate and sublinear in memory."
+      },
+      {
+       "name": "Time-window aggregation",
+       "why": "Stream aggregation when aggregates update once per event; Time-window aggregation when aggregates are scoped to time windows."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Approximate median",
+     "algorithms": [
+      "Quantile sketches"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Tracking the median and other quantiles of a stream from a summary far smaller than the data.",
+     "when": "You monitor latency percentiles or medians continuously and cannot retain every value.",
+     "similar": [
+      {
+       "name": "Approximate quantiles",
+       "why": "Approximate median when a stream's quantiles are tracked continuously; Approximate quantiles when percentiles of data at rest or across shards are estimated."
+      },
+      {
+       "name": "Median calculation",
+       "why": "Approximate median when the stream is too large to keep and an estimate will do; Median calculation when the exact middle value is required and data can be kept."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Event deduplication",
+     "algorithms": [
+      "Bloom filters"
+     ],
+     "dimension": "space",
+     "one_line": "Dropping events that were already seen in the stream without storing every past event identifier.",
+     "when": "Upstream systems may deliver the same event more than once and memory for a seen-set is limited.",
+     "similar": [
+      {
+       "name": "Approximate duplicate detection",
+       "why": "Event deduplication when the seen-set must age out old entries over an unbounded stream; Approximate duplicate detection when the seen-set is static or built in batch."
+      },
+      {
+       "name": "Duplicate transaction detection",
+       "why": "Event deduplication when replayed events are dropped approximately in bounded memory; Duplicate transaction detection when a business operation must not be applied twice and exact keyed lookup is needed."
+      }
+     ],
+     "related": [
+      "Memory-efficient representations",
+      "Fast filtering"
+     ]
+    },
+    {
+     "name": "Detecting sudden changes",
+     "algorithms": [
+      "Change-point detection"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Raising an alarm as soon as the statistical behaviour of a stream shifts.",
+     "when": "You watch a live metric for a level shift or drift and must react while it happens.",
+     "similar": [
+      {
+       "name": "Detecting anomalies",
+       "why": "Detecting sudden changes when the behaviour moves to a new regime; Detecting anomalies when isolated points depart from an unchanged regime."
+      },
+      {
+       "name": "Change detection",
+       "why": "Detecting sudden changes when the shift must be caught online as it happens; Change detection when a recorded series is segmented after the fact."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Event ordering",
+     "algorithms": [
+      "Priority queues"
+     ],
+     "dimension": "throughput",
+     "one_line": "Delivering events in timestamp or causal order even though they are produced concurrently on many machines.",
+     "when": "Consumers need a consistent order of events and arrival order cannot be trusted.",
+     "similar": [
+      {
+       "name": "Processing out-of-order events",
+       "why": "Event ordering when events must be delivered in order; Processing out-of-order events when events are accepted late and results are corrected by event time."
+      },
+      {
+       "name": "Efficient event ordering",
+       "why": "Event ordering when order across machines is the difficulty; Efficient event ordering when extracting the earliest pending event quickly is the difficulty."
+      }
+     ],
+     "related": [
+      "Distributed task scheduling",
+      "Task prioritization"
+     ]
+    },
+    {
+     "name": "Processing out-of-order events",
+     "algorithms": [
+      "Watermark and window algorithms"
+     ],
+     "dimension": "throughput",
+     "one_line": "Producing correct windowed results when events arrive late or out of sequence relative to their event time.",
+     "when": "Event time and arrival time diverge and windows must still close with the right contents.",
+     "similar": [
+      {
+       "name": "Event ordering",
+       "why": "Processing out-of-order events when events are accepted late and results are corrected by event time; Event ordering when events must be delivered in order."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "distributed",
+   "name": "Distributed data processing",
+   "description": "Processing massive datasets across multiple machines.",
+   "subcategories": [
+    {
+     "name": "Distributing data",
+     "algorithms": [
+      "Consistent hashing"
+     ],
+     "dimension": "scale",
+     "one_line": "Assigning keys to machines so that adding or removing a machine moves only a small fraction of the keys.",
+     "when": "The node set changes over time and a full reshuffle on every change is unacceptable.",
+     "similar": [
+      {
+       "name": "Searching distributed datasets",
+       "why": "Distributing data when the problem is deciding which node should hold it; Searching distributed datasets when the problem is finding which node holds a key."
+      },
+      {
+       "name": "Data partitioning",
+       "why": "Distributing data when placement must survive nodes joining and leaving; Data partitioning when you choose the key and scheme that split the data into shards."
+      },
+      {
+       "name": "Avoiding data hotspots",
+       "why": "Distributing data when keys are spread evenly by hash; Avoiding data hotspots when even spreading still leaves skewed load to fix."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Load balancing",
+     "algorithms": [
+      "Round-robin",
+      "Weighted scheduling"
+     ],
+     "dimension": "throughput",
+     "one_line": "Spreading requests across servers so none is overloaded while others sit idle.",
+     "when": "Work arrives at a front end and must be dispatched to interchangeable workers.",
+     "similar": [
+      {
+       "name": "Avoiding data hotspots",
+       "why": "Load balancing when any server can handle any request; Avoiding data hotspots when load follows the data and cannot be redirected without moving it."
+      },
+      {
+       "name": "CPU load balancing",
+       "why": "Load balancing when requests are dispatched across servers; CPU load balancing when runnable tasks are spread across processors."
+      },
+      {
+       "name": "Resource allocation",
+       "why": "Load balancing when work is spread over interchangeable servers; Resource allocation when scarce capacity is divided among jobs by policy."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Data partitioning",
+     "algorithms": [
+      "Hash partitioning",
+      "Range partitioning"
+     ],
+     "dimension": "scale",
+     "one_line": "Splitting a dataset into shards by hash or key range so each machine holds and processes a part.",
+     "when": "One machine cannot hold or scan the table and work must be divided along a partitioning key.",
+     "similar": [
+      {
+       "name": "Distributing data",
+       "why": "Data partitioning when you choose the key and scheme that split the data into shards; Distributing data when placement must survive nodes joining and leaving."
+      },
+      {
+       "name": "Database partitioning",
+       "why": "Data partitioning when shards live on different machines; Database partitioning when fragments of a table are pruned by the query planner."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Distributed searching",
+     "algorithms": [
+      "Distributed indexes"
+     ],
+     "dimension": "scale",
+     "one_line": "Serving index lookups from an index that is itself partitioned and replicated across many servers.",
+     "when": "The index is too large or too heavily queried for a single machine.",
+     "similar": [
+      {
+       "name": "Full-text search",
+       "why": "Distributed searching when an existing index must be partitioned over servers; Full-text search when the index structure itself is being designed."
+      },
+      {
+       "name": "Searching distributed datasets",
+       "why": "Distributed searching when a managed cluster serves a sharded index; Searching distributed datasets when peers route a key lookup with no central directory."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Distributed sorting",
+     "algorithms": [
+      "Sample sort"
+     ],
+     "dimension": "scale",
+     "one_line": "Globally ordering data across a cluster by range-partitioning on sampled splitters, then sorting each partition.",
+     "when": "A total order is required over data that only fits across many nodes.",
+     "similar": [
+      {
+       "name": "Sorting distributed data",
+       "why": "Distributed sorting when you are engineering the shuffle and partition balance on a real cluster; Sorting distributed data when you are choosing a parallel sorting algorithm and its splitters."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Distributed aggregation",
+     "algorithms": [
+      "MapReduce"
+     ],
+     "dimension": "scale",
+     "one_line": "Computing aggregates over data spread across machines by aggregating locally, shuffling by key and combining.",
+     "when": "A group-by or reduction runs over more data than one machine can read in reasonable time.",
+     "similar": [
+      {
+       "name": "Group-by operations",
+       "why": "Distributed aggregation when groups must be shuffled and combined across machines; Group-by operations when grouping runs on one machine."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Distributed joins",
+     "algorithms": [
+      "Hash join",
+      "Sort-merge join"
+     ],
+     "dimension": "scale",
+     "one_line": "Joining tables that live on different machines by co-partitioning or broadcasting so matching rows meet.",
+     "when": "Both join inputs are partitioned across a cluster and the shuffle dominates the cost.",
+     "similar": [
+      {
+       "name": "Join optimization",
+       "why": "Distributed joins when matching rows must first be brought to the same machine; Join optimization when the join runs on one node and the algorithm is tuned."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Data replication",
+     "algorithms": [
+      "Replication algorithms"
+     ],
+     "dimension": "scale",
+     "one_line": "Keeping copies of data on several machines so reads scale and a failure loses nothing.",
+     "when": "Availability or read throughput requires more than one copy and the copies must stay in step.",
+     "similar": [
+      {
+       "name": "Maintaining consistency",
+       "why": "Data replication when copies are kept and updated; Maintaining consistency when replicas must agree on one order of decisions."
+      },
+      {
+       "name": "Data consistency checking",
+       "why": "Data replication when updates are propagated to copies; Data consistency checking when divergence between copies is detected afterwards."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Maintaining consistency",
+     "algorithms": [
+      "Consensus algorithms"
+     ],
+     "dimension": "scale",
+     "one_line": "Getting a set of machines to agree on a single sequence of decisions despite crashes and message delays.",
+     "when": "Replicas must not diverge on leader election, configuration or committed writes.",
+     "similar": [
+      {
+       "name": "Data replication",
+       "why": "Maintaining consistency when replicas must agree on one order of decisions; Data replication when copies are kept and updated."
+      },
+      {
+       "name": "Detecting node failures",
+       "why": "Maintaining consistency when you decide what the surviving nodes agree on; Detecting node failures when you decide which nodes are down."
+      },
+      {
+       "name": "Secure distributed consensus",
+       "why": "Maintaining consistency when nodes may crash but do not lie; Secure distributed consensus when some nodes may behave maliciously."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Detecting node failures",
+     "algorithms": [
+      "Failure detectors"
+     ],
+     "dimension": "throughput",
+     "one_line": "Deciding which machines are down from missing heartbeats, quickly and without false alarms.",
+     "when": "The system must reroute or re-replicate after a crash and cannot tell a slow node from a dead one for certain.",
+     "similar": [
+      {
+       "name": "Maintaining consistency",
+       "why": "Detecting node failures when you decide which nodes are down; Maintaining consistency when you decide what the surviving nodes agree on."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Minimizing network communication",
+     "algorithms": [
+      "Communication-efficient algorithms"
+     ],
+     "dimension": "io",
+     "one_line": "Designing distributed computations that exchange as few bits or rounds as possible.",
+     "when": "Network transfer, not CPU, bounds the job, or rounds of shuffling are the expensive resource.",
+     "similar": [
+      {
+       "name": "Reducing communication overhead",
+       "why": "Minimizing network communication when the algorithm is redesigned to exchange fewer bits or rounds; Reducing communication overhead when the same messages are batched and compressed."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Distributed task scheduling",
+     "algorithms": [
+      "Priority queues",
+      "DAG scheduling"
+     ],
+     "dimension": "throughput",
+     "one_line": "Deciding which task runs on which machine and when, honouring priorities, dependencies and data locality.",
+     "when": "Many jobs share a cluster and placement decisions determine completion time and fairness.",
+     "similar": [
+      {
+       "name": "Dependency management",
+       "why": "Distributed task scheduling when the question is where and when each task runs; Dependency management when the question is the order that dependencies allow."
+      },
+      {
+       "name": "Resource allocation",
+       "why": "Distributed task scheduling when individual tasks are placed and ordered; Resource allocation when shares of capacity are divided among jobs."
+      },
+      {
+       "name": "Optimizing batch execution",
+       "why": "Distributed task scheduling when tasks are placed on machines across a cluster; Optimizing batch execution when work is grouped and sequenced to cut overhead."
+      }
+     ],
+     "related": [
+      "Event ordering",
+      "Task prioritization"
+     ]
+    },
+    {
+     "name": "Avoiding data hotspots",
+     "algorithms": [
+      "Adaptive partitioning"
+     ],
+     "dimension": "scale",
+     "one_line": "Stopping a few popular keys or ranges from overloading single partitions by repartitioning as load shifts.",
+     "when": "Access is skewed and static hashing leaves some shards saturated.",
+     "similar": [
+      {
+       "name": "Distributing data",
+       "why": "Avoiding data hotspots when even spreading still leaves skewed load to fix; Distributing data when keys are spread evenly by hash."
+      },
+      {
+       "name": "Load balancing",
+       "why": "Avoiding data hotspots when load follows the data and cannot be redirected without moving it; Load balancing when any server can handle any request."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "query_optimization",
+   "name": "Database query optimization",
+   "description": "Improving the speed of queries over enormous databases.",
+   "subcategories": [
+    {
+     "name": "Query execution optimization",
+     "algorithms": [
+      "Cost-based optimization"
+     ],
+     "dimension": "time",
+     "one_line": "Choosing among equivalent execution strategies by estimating what each will cost on the actual data.",
+     "when": "The same query can run orders of magnitude faster or slower depending on the plan chosen.",
+     "similar": [
+      {
+       "name": "Query plan optimization",
+       "why": "Query execution optimization when plans are compared by estimated cost; Query plan optimization when the join-order search space is enumerated."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Join optimization",
+     "algorithms": [
+      "Hash join",
+      "Merge join"
+     ],
+     "dimension": "time",
+     "one_line": "Picking and tuning the join algorithm so matching rows are found without comparing every pair.",
+     "when": "A join dominates query time and the choice between hashing and sorting matters.",
+     "similar": [
+      {
+       "name": "Distributed joins",
+       "why": "Join optimization when the join runs on one node and the algorithm is tuned; Distributed joins when matching rows must first be brought to the same machine."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Index selection",
+     "algorithms": [
+      "B-tree",
+      "Bitmap index"
+     ],
+     "dimension": "time",
+     "one_line": "Deciding which indexes to build for a workload under a storage and maintenance budget.",
+     "when": "Queries are slow for want of an index, but every extra index costs space and slows writes.",
+     "similar": [
+      {
+       "name": "Efficient memory indexing",
+       "why": "Index selection when a whole workload needs a set of indexes chosen under a budget; Efficient memory indexing when one in-memory table needs an index structure."
+      },
+      {
+       "name": "Multi-column filtering",
+       "why": "Index selection when you choose which indexes to create; Multi-column filtering when you design one index over several columns."
+      }
+     ],
+     "related": [
+      "Efficient data storage",
+      "Efficient disk access"
+     ]
+    },
+    {
+     "name": "Query plan optimization",
+     "algorithms": [
+      "Dynamic programming"
+     ],
+     "dimension": "time",
+     "one_line": "Searching the space of join orders efficiently by building optimal plans for subsets of tables bottom-up.",
+     "when": "A query joins many tables and the join order decides its cost.",
+     "similar": [
+      {
+       "name": "Query execution optimization",
+       "why": "Query plan optimization when the join-order search space is enumerated; Query execution optimization when plans are compared by estimated cost."
+      },
+      {
+       "name": "Minimizing redundant calculations",
+       "why": "Query plan optimization when the overlapping subproblems are join orders; Minimizing redundant calculations when any problem with overlapping subproblems is solved."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Range queries",
+     "algorithms": [
+      "B+ tree",
+      "Segment tree"
+     ],
+     "dimension": "io",
+     "one_line": "Returning all rows whose key lies in an interval by seeking to the start and scanning in order.",
+     "when": "Predicates are BETWEEN, inequalities or prefixes over an ordered attribute.",
+     "similar": [
+      {
+       "name": "Efficient disk access",
+       "why": "Range queries when the query returns an ordered interval of keys; Efficient disk access when point lookups on disk must touch few pages."
+      },
+      {
+       "name": "Searching sorted datasets",
+       "why": "Range queries when you scan an ordered interval through a tree index; Searching sorted datasets when you probe for single keys in an ordered array."
+      }
+     ],
+     "related": [
+      "Searching time-series data",
+      "Range aggregation",
+      "Range-based queries",
+      "Time-based indexing"
+     ]
+    },
+    {
+     "name": "Fast filtering",
+     "algorithms": [
+      "Bloom filters"
+     ],
+     "dimension": "time",
+     "one_line": "Discarding rows or blocks that cannot match before doing the expensive work of joining or reading them.",
+     "when": "Most probed rows or files will not qualify and a cheap pre-test can skip them.",
+     "similar": [
+      {
+       "name": "Approximate duplicate detection",
+       "why": "Fast filtering when a negative answer lets a query skip rows or files; Approximate duplicate detection when a positive answer means the item is probably a duplicate."
+      }
+     ],
+     "related": [
+      "Memory-efficient representations",
+      "Event deduplication"
+     ]
+    },
+    {
+     "name": "Multi-column filtering",
+     "algorithms": [
+      "Composite indexes"
+     ],
+     "dimension": "time",
+     "one_line": "Indexing several attributes together so conjunctive predicates are answered from one structure.",
+     "when": "Queries filter on combinations of columns and single-column indexes are not selective enough.",
+     "similar": [
+      {
+       "name": "Searching spatial data",
+       "why": "Multi-column filtering when the dimensions are arbitrary table columns in a conjunctive predicate; Searching spatial data when the dimensions are spatial coordinates."
+      },
+      {
+       "name": "Index selection",
+       "why": "Multi-column filtering when you design one index over several columns; Index selection when you choose which indexes to create."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Sorting query results",
+     "algorithms": [
+      "External merge sort"
+     ],
+     "dimension": "io",
+     "one_line": "Producing ORDER BY output, or sorted input for merge joins and grouping, when the result exceeds memory.",
+     "when": "A query must return or consume rows in order and no suitable index order exists.",
+     "similar": [
+      {
+       "name": "Sorting data larger than RAM",
+       "why": "Sorting query results when the sort is one operator inside a query plan; Sorting data larger than RAM when you sort a large file as a job in its own right."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Aggregation optimization",
+     "algorithms": [
+      "Hash aggregation"
+     ],
+     "dimension": "time",
+     "one_line": "Speeding up GROUP BY by pre-aggregating early, choosing hash versus sort, and keeping state cache-resident.",
+     "when": "Aggregation, not scanning, is where a query spends its time.",
+     "similar": [
+      {
+       "name": "Group-by operations",
+       "why": "Aggregation optimization when the operator exists and its placement and memory use are tuned; Group-by operations when you need the operator that groups and aggregates."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Query caching",
+     "algorithms": [
+      "LRU",
+      "LFU"
+     ],
+     "dimension": "throughput",
+     "one_line": "Keeping hot pages or results in memory, with a replacement policy tuned to database access patterns.",
+     "when": "Repeated queries hit the same pages and the buffer pool is smaller than the hot set.",
+     "similar": [
+      {
+       "name": "Cache memory optimization",
+       "why": "Query caching when the cache holds database pages or query results under SQL access patterns; Cache memory optimization when you tune a general cache or buffer for hit ratio."
+      },
+      {
+       "name": "Avoiding repeated computations",
+       "why": "Query caching when pages or results are kept under a replacement policy; Avoiding repeated computations when a computation's output is reused whenever its inputs recur."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Database partitioning",
+     "algorithms": [
+      "Range partitioning",
+      "Hash partitioning"
+     ],
+     "dimension": "scale",
+     "one_line": "Dividing tables horizontally or vertically so queries touch only the relevant fragments.",
+     "when": "Tables are large enough that pruning partitions is the main lever on scan cost.",
+     "similar": [
+      {
+       "name": "Data partitioning",
+       "why": "Database partitioning when fragments of a table are pruned by the query planner; Data partitioning when shards live on different machines."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Materialized view maintenance",
+     "algorithms": [
+      "Incremental view maintenance"
+     ],
+     "dimension": "time",
+     "one_line": "Updating stored query results by applying only the changes to the base tables instead of recomputing.",
+     "when": "Precomputed views speed up reads but the underlying data keeps changing.",
+     "similar": [
+      {
+       "name": "Multi-dimensional aggregation",
+       "why": "Materialized view maintenance when stored results must be kept fresh as base data changes; Multi-dimensional aggregation when aggregates across dimension combinations are precomputed."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "graph",
+   "name": "Graph processing and network analytics",
+   "description": "Processing massive interconnected datasets such as social networks, transportation networks, and communication networks.",
+   "subcategories": [
+    {
+     "name": "Finding shortest paths",
+     "algorithms": [
+      "Dijkstra",
+      "Bellman-Ford"
+     ],
+     "dimension": "time",
+     "one_line": "Computing minimum-cost routes between nodes of a weighted graph.",
+     "when": "The question is the cheapest or fastest way from A to B.",
+     "similar": [
+      {
+       "name": "Finding minimum spanning trees",
+       "why": "Finding shortest paths when one route between two nodes is minimised; Finding minimum spanning trees when the total cost of connecting all nodes is minimised."
+      },
+      {
+       "name": "Graph traversal",
+       "why": "Finding shortest paths when edges carry weights and the cheapest route is wanted; Graph traversal when reachability or visiting order is wanted."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding connected components",
+     "algorithms": [
+      "Union-Find"
+     ],
+     "dimension": "time",
+     "one_line": "Grouping nodes into sets that are mutually reachable, typically with a disjoint-set forest.",
+     "when": "You need to know which nodes belong together, or whether two nodes are linked at all.",
+     "similar": [
+      {
+       "name": "Detecting communities",
+       "why": "Finding connected components when groups are defined by reachability; Detecting communities when groups are denser inside than outside but still linked to each other."
+      },
+      {
+       "name": "Finding strongly connected components",
+       "why": "Finding connected components when edges are undirected or direction is ignored; Finding strongly connected components when direction matters and mutual reachability is required."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Detecting communities",
+     "algorithms": [
+      "Louvain algorithm"
+     ],
+     "dimension": "scale",
+     "one_line": "Partitioning a network into groups of nodes that are more densely connected to each other than to the rest.",
+     "when": "You look for clusters in a network with no predefined group labels.",
+     "similar": [
+      {
+       "name": "Finding connected components",
+       "why": "Detecting communities when groups are denser inside than outside but still linked to each other; Finding connected components when groups are defined by reachability."
+      },
+      {
+       "name": "Clustering patterns",
+       "why": "Detecting communities when the input is a network of links; Clustering patterns when the input is points in a feature space."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding influential nodes",
+     "algorithms": [
+      "PageRank"
+     ],
+     "dimension": "scale",
+     "one_line": "Scoring nodes by their structural importance, where a link from an important node counts for more.",
+     "when": "You rank pages, accounts or entities by position in the link structure rather than by content.",
+     "similar": [
+      {
+       "name": "Finding network anomalies",
+       "why": "Finding influential nodes when nodes are ranked by importance; Finding network anomalies when nodes are flagged for unusual connectivity."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Detecting cycles",
+     "algorithms": [
+      "DFS"
+     ],
+     "dimension": "time",
+     "one_line": "Determining whether a directed graph contains a cycle, and listing cycles when it does.",
+     "when": "Dependencies, transactions or references must be acyclic, or the loops are themselves the signal.",
+     "similar": [
+      {
+       "name": "Finding strongly connected components",
+       "why": "Detecting cycles when you ask whether any cycle exists; Finding strongly connected components when you want the maximal groups of mutually reachable nodes."
+      },
+      {
+       "name": "Dependency management",
+       "why": "Detecting cycles when a cycle is the thing to find; Dependency management when a cycle is an error and an execution order is wanted."
+      }
+     ],
+     "related": [
+      "Graph traversal"
+     ]
+    },
+    {
+     "name": "Finding strongly connected components",
+     "algorithms": [
+      "Tarjan",
+      "Kosaraju"
+     ],
+     "dimension": "time",
+     "one_line": "Decomposing a directed graph into maximal sets of nodes that can all reach one another.",
+     "when": "You need the cyclic cores of a directed graph, or its condensation into a DAG.",
+     "similar": [
+      {
+       "name": "Finding connected components",
+       "why": "Finding strongly connected components when direction matters and mutual reachability is required; Finding connected components when edges are undirected or direction is ignored."
+      },
+      {
+       "name": "Detecting cycles",
+       "why": "Finding strongly connected components when you want the maximal groups of mutually reachable nodes; Detecting cycles when you ask whether any cycle exists."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding minimum spanning trees",
+     "algorithms": [
+      "Kruskal",
+      "Prim"
+     ],
+     "dimension": "time",
+     "one_line": "Selecting the cheapest set of edges that connects every node of a weighted graph.",
+     "when": "You design a minimum-cost backbone or need the spanning tree as a step in clustering.",
+     "similar": [
+      {
+       "name": "Finding shortest paths",
+       "why": "Finding minimum spanning trees when the total cost of connecting all nodes is minimised; Finding shortest paths when one route between two nodes is minimised."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Graph traversal",
+     "algorithms": [
+      "BFS",
+      "DFS"
+     ],
+     "dimension": "time",
+     "one_line": "Visiting every node reachable from a start node in breadth-first or depth-first order.",
+     "when": "Reachability, levels or a visiting order is the primitive the rest of the analysis needs.",
+     "similar": [
+      {
+       "name": "Finding shortest paths",
+       "why": "Graph traversal when reachability or visiting order is wanted; Finding shortest paths when edges carry weights and the cheapest route is wanted."
+      },
+      {
+       "name": "Distributed graph computation",
+       "why": "Graph traversal when the graph fits on one machine; Distributed graph computation when traversal and iteration must run across a cluster."
+      }
+     ],
+     "related": [
+      "Detecting cycles"
+     ]
+    },
+    {
+     "name": "Graph pattern matching",
+     "algorithms": [
+      "Subgraph isomorphism"
+     ],
+     "dimension": "time",
+     "one_line": "Finding every occurrence of a small query graph inside a large data graph.",
+     "when": "The query is a structural shape and the match must respect it exactly.",
+     "similar": [
+      {
+       "name": "Pattern matching",
+       "why": "Graph pattern matching when the pattern and data are graphs; Pattern matching when the pattern and data are strings."
+      },
+      {
+       "name": "Discovering data relationships",
+       "why": "Graph pattern matching when a query subgraph is given; Discovering data relationships when frequent subgraphs must be discovered."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding network anomalies",
+     "algorithms": [
+      "Graph analytics"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Spotting nodes, edges or subgraphs whose connectivity deviates from the rest of the network.",
+     "when": "Fraud rings, intrusions or bots show up in who connects to whom rather than in any single record.",
+     "similar": [
+      {
+       "name": "Finding influential nodes",
+       "why": "Finding network anomalies when nodes are flagged for unusual connectivity; Finding influential nodes when nodes are ranked by importance."
+      },
+      {
+       "name": "Outlier detection",
+       "why": "Finding network anomalies when the anomaly is in the link structure; Outlier detection when the anomaly is in a record's attribute values."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Large graph storage",
+     "algorithms": [
+      "Compressed sparse row (CSR)"
+     ],
+     "dimension": "space",
+     "one_line": "Storing billions of edges compactly while keeping neighbour iteration fast.",
+     "when": "The edge list will not fit in memory as pointers or objects.",
+     "similar": [
+      {
+       "name": "Sparse data compression",
+       "why": "Large graph storage when the sparse object is a graph's adjacency; Sparse data compression when the sparse object is any matrix or bitmap."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Distributed graph computation",
+     "algorithms": [
+      "Pregel-style algorithms"
+     ],
+     "dimension": "scale",
+     "one_line": "Running iterative graph algorithms across a cluster with vertices exchanging messages in synchronised rounds.",
+     "when": "The graph exceeds a single machine and the algorithm is naturally iterative per vertex.",
+     "similar": [
+      {
+       "name": "Graph traversal",
+       "why": "Distributed graph computation when traversal and iteration must run across a cluster; Graph traversal when the graph fits on one machine."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "compression_transmission",
+   "name": "Data compression and transmission",
+   "description": "Reducing the storage and communication cost of massive datasets.",
+   "subcategories": [
+    {
+     "name": "Lossless compression",
+     "algorithms": [
+      "Huffman",
+      "LZW"
+     ],
+     "dimension": "space",
+     "one_line": "Encoding data in fewer bits so that the original can be reconstructed exactly.",
+     "when": "Every bit must survive the round trip, as with records, logs, text or code.",
+     "similar": [
+      {
+       "name": "Data compression",
+       "why": "Lossless compression when exact reconstruction is the stated requirement and coders are being compared; Data compression when you are deciding whether and how to shrink stored data in general."
+      },
+      {
+       "name": "Dictionary compression",
+       "why": "Lossless compression when skewed symbol frequencies are what you exploit; Dictionary compression when repeated substrings are what you exploit."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Dictionary compression",
+     "algorithms": [
+      "LZ77",
+      "LZ78"
+     ],
+     "dimension": "space",
+     "one_line": "Replacing repeated substrings with references to an earlier occurrence or a dictionary entry.",
+     "when": "Data contains repeated phrases and no statistical model is known in advance.",
+     "similar": [
+      {
+       "name": "Lossless compression",
+       "why": "Dictionary compression when repeated substrings are what you exploit; Lossless compression when skewed symbol frequencies are what you exploit."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Integer compression",
+     "algorithms": [
+      "Variable-byte encoding"
+     ],
+     "dimension": "space",
+     "one_line": "Storing sequences of integers in fewer bytes by spending bits in proportion to each value's size.",
+     "when": "Posting lists, row ids or offsets dominate storage and must decode at memory speed.",
+     "similar": [
+      {
+       "name": "Time-series compression",
+       "why": "Integer compression when the values are arbitrary integers such as ids; Time-series compression when the values are successive samples close to their predecessors."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Time-series compression",
+     "algorithms": [
+      "Delta encoding"
+     ],
+     "dimension": "space",
+     "one_line": "Encoding each sample as a small difference from its predecessor so slowly varying series shrink dramatically.",
+     "when": "Consecutive timestamps and values are close together, as in metrics and sensor feeds.",
+     "similar": [
+      {
+       "name": "Integer compression",
+       "why": "Time-series compression when the values are successive samples close to their predecessors; Integer compression when the values are arbitrary integers such as ids."
+      },
+      {
+       "name": "Compressing timestamped data",
+       "why": "Time-series compression when you are choosing an encoding for samples; Compressing timestamped data when you are sizing retention for a time-series store."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Sparse data compression",
+     "algorithms": [
+      "Sparse matrices"
+     ],
+     "dimension": "space",
+     "one_line": "Storing only the non-zero entries of mostly empty matrices or bitmaps together with their positions.",
+     "when": "The vast majority of cells are zero or absent.",
+     "similar": [
+      {
+       "name": "Memory-efficient representations",
+       "why": "Sparse data compression when mostly-empty matrices or bitmaps are stored exactly by position; Memory-efficient representations when a set is squeezed into bits, possibly with false positives."
+      },
+      {
+       "name": "Large graph storage",
+       "why": "Sparse data compression when the sparse object is any matrix or bitmap; Large graph storage when the sparse object is a graph's adjacency."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Network data compression",
+     "algorithms": [
+      "Run-length encoding"
+     ],
+     "dimension": "io",
+     "one_line": "Shrinking data in flight by collapsing runs and removing content the receiver has already seen.",
+     "when": "Bandwidth, not storage, is the scarce resource and payloads are repetitive.",
+     "similar": [
+      {
+       "name": "Reducing communication overhead",
+       "why": "Network data compression when the payload bytes are shrunk; Reducing communication overhead when the number and framing of messages is reduced."
+      }
+     ],
+     "related": [
+      "Data compression"
+     ]
+    },
+    {
+     "name": "Efficient data transmission",
+     "algorithms": [
+      "Erasure coding"
+     ],
+     "dimension": "io",
+     "one_line": "Adding coded redundancy so data survives lost packets or failed disks at far less overhead than full copies.",
+     "when": "Loss is expected and retransmission or triple replication is too expensive.",
+     "similar": [
+      {
+       "name": "Error correction",
+       "why": "Efficient data transmission when whole packets or disks are lost and must be rebuilt; Error correction when bits inside received data are wrong and must be fixed."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Error detection",
+     "algorithms": [
+      "Checksums",
+      "CRC"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Appending a short check value so that corruption in transit or at rest is noticed.",
+     "when": "Bits can flip silently and the receiver must know whether to trust what arrived.",
+     "similar": [
+      {
+       "name": "Error correction",
+       "why": "Error detection when corruption only needs to be noticed; Error correction when corruption must be repaired without resending."
+      },
+      {
+       "name": "Detecting corrupted records",
+       "why": "Error detection when a check code is designed for a channel; Detecting corrupted records when stored records are audited against their checksums."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Error correction",
+     "algorithms": [
+      "Reed-Solomon codes"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Encoding data with enough structured redundancy to repair errors without asking for it again.",
+     "when": "Retransmission is impossible or too slow, as with storage media and one-way links.",
+     "similar": [
+      {
+       "name": "Efficient data transmission",
+       "why": "Error correction when bits inside received data are wrong and must be fixed; Efficient data transmission when whole packets or disks are lost and must be rebuilt."
+      },
+      {
+       "name": "Error detection",
+       "why": "Error correction when corruption must be repaired without resending; Error detection when corruption only needs to be noticed."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Reducing communication overhead",
+     "algorithms": [
+      "Compression",
+      "Batching"
+     ],
+     "dimension": "throughput",
+     "one_line": "Cutting per-message cost by coalescing small messages and compressing what is sent.",
+     "when": "Many small messages waste headers, round trips and system calls.",
+     "similar": [
+      {
+       "name": "Minimizing network communication",
+       "why": "Reducing communication overhead when the same messages are batched and compressed; Minimizing network communication when the algorithm is redesigned to exchange fewer bits or rounds."
+      },
+      {
+       "name": "Network data compression",
+       "why": "Reducing communication overhead when the number and framing of messages is reduced; Network data compression when the payload bytes are shrunk."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "security_integrity",
+   "name": "Data security and integrity",
+   "description": "Algorithms and data structures that improve the reliability and integrity of massive data systems.",
+   "subcategories": [
+    {
+     "name": "Detecting corrupted records",
+     "algorithms": [
+      "Checksums"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Catching records that were silently altered by faulty disks, memory or networks.",
+     "when": "Hardware is assumed fallible and each read should prove the data is what was written.",
+     "similar": [
+      {
+       "name": "Error detection",
+       "why": "Detecting corrupted records when stored records are audited against their checksums; Error detection when a check code is designed for a channel."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Data integrity verification",
+     "algorithms": [
+      "Merkle trees"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Proving that a large dataset is unmodified by checking one root hash derived from all of its parts.",
+     "when": "You must verify integrity of big data, or of one piece of it, against a small trusted digest.",
+     "similar": [
+      {
+       "name": "Verifying large datasets",
+       "why": "Data integrity verification when the whole dataset is checked against a root hash; Verifying large datasets when one item's membership is proved without the rest."
+      },
+      {
+       "name": "Detecting unauthorized modifications",
+       "why": "Data integrity verification when that the data is unchanged must be provable; Detecting unauthorized modifications when who wrote the data must be provable."
+      },
+      {
+       "name": "Efficient integrity verification",
+       "why": "Data integrity verification when a static dataset is verified; Efficient integrity verification when verified data keeps changing and proofs must stay cheap."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Secure data fingerprinting",
+     "algorithms": [
+      "Cryptographic hashing"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Deriving a short digest that identifies data and cannot feasibly be forged or collided.",
+     "when": "The fingerprint must hold up against an adversary, not just against accidents.",
+     "similar": [
+      {
+       "name": "Exact duplicate detection",
+       "why": "Secure data fingerprinting when an adversary may try to craft collisions; Exact duplicate detection when accidental collisions are the only concern."
+      },
+      {
+       "name": "Detecting unauthorized modifications",
+       "why": "Secure data fingerprinting when a digest identifies content; Detecting unauthorized modifications when a signature binds content to a key holder."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Verifying large datasets",
+     "algorithms": [
+      "Merkle proofs"
+     ],
+     "dimension": "io",
+     "one_line": "Checking that one item belongs to a committed dataset using a logarithmic-size proof instead of the whole set.",
+     "when": "A verifier holds only a root digest and cannot download everything.",
+     "similar": [
+      {
+       "name": "Data integrity verification",
+       "why": "Verifying large datasets when one item's membership is proved without the rest; Data integrity verification when the whole dataset is checked against a root hash."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Detecting unauthorized modifications",
+     "algorithms": [
+      "Digital signatures"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Binding data to its author so that any later change by anyone else is detectable.",
+     "when": "Integrity must be verifiable by third parties who share no secret with the writer.",
+     "similar": [
+      {
+       "name": "Data integrity verification",
+       "why": "Detecting unauthorized modifications when who wrote the data must be provable; Data integrity verification when that the data is unchanged must be provable."
+      },
+      {
+       "name": "Secure data fingerprinting",
+       "why": "Detecting unauthorized modifications when a signature binds content to a key holder; Secure data fingerprinting when a digest identifies content."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Efficient integrity verification",
+     "algorithms": [
+      "Hash trees"
+     ],
+     "dimension": "time",
+     "one_line": "Keeping verification cheap as data changes by re-hashing only the path from a changed block to the root.",
+     "when": "Verified data is updated or queried often and full re-hashing would be prohibitive.",
+     "similar": [
+      {
+       "name": "Data integrity verification",
+       "why": "Efficient integrity verification when verified data keeps changing and proofs must stay cheap; Data integrity verification when a static dataset is verified."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Secure distributed consensus",
+     "algorithms": [
+      "Byzantine fault-tolerant algorithms"
+     ],
+     "dimension": "scale",
+     "one_line": "Reaching agreement among replicas even when some of them lie or behave arbitrarily.",
+     "when": "Participants may be compromised, not merely crashed.",
+     "similar": [
+      {
+       "name": "Maintaining consistency",
+       "why": "Secure distributed consensus when some nodes may behave maliciously; Maintaining consistency when nodes may crash but do not lie."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Data consistency checking",
+     "algorithms": [
+      "Version vectors"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Detecting when replicas have diverged by comparing compact per-replica update counters.",
+     "when": "Copies are updated independently and must be reconciled or flagged as conflicting.",
+     "similar": [
+      {
+       "name": "Data replication",
+       "why": "Data consistency checking when divergence between copies is detected afterwards; Data replication when updates are propagated to copies."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "ml_data",
+   "name": "Machine learning and AI data processing",
+   "description": "Handling massive datasets used for training and inference.",
+   "subcategories": [
+    {
+     "name": "Nearest-neighbor search",
+     "algorithms": [
+      "KD-tree",
+      "HNSW"
+     ],
+     "dimension": "time",
+     "one_line": "Finding the stored vector closest to a query vector with an index instead of a full scan.",
+     "when": "Inference needs the closest embeddings or examples and brute force is too slow.",
+     "similar": [
+      {
+       "name": "Searching spatial data",
+       "why": "Nearest-neighbor search when vectors are embeddings and the query is the closest stored vector; Searching spatial data when coordinates are low-dimensional and queries are by region."
+      },
+      {
+       "name": "Finding similar records",
+       "why": "Nearest-neighbor search when you need an index that returns the closest vector quickly; Finding similar records when you want the k most similar records under some measure."
+      },
+      {
+       "name": "Approximate nearest neighbors",
+       "why": "Nearest-neighbor search when the true nearest vector is wanted; Approximate nearest neighbors when almost-nearest is acceptable for large speedups."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "High-dimensional similarity search",
+     "algorithms": [
+      "LSH"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Searching for similar vectors when dimensionality is so high that tree indexes degrade to scans.",
+     "when": "Vectors have hundreds or thousands of dimensions and provable sublinear search is wanted.",
+     "similar": [
+      {
+       "name": "Approximate searching",
+       "why": "High-dimensional similarity search when dimensionality itself is what breaks exact indexes; Approximate searching when a near match will do and speed is the goal in any metric space."
+      },
+      {
+       "name": "Dimensionality reduction",
+       "why": "High-dimensional similarity search when you search in the original high-dimensional space; Dimensionality reduction when you shrink the space first."
+      }
+     ],
+     "related": [
+      "Similarity detection"
+     ]
+    },
+    {
+     "name": "Feature selection",
+     "algorithms": [
+      "Greedy algorithms"
+     ],
+     "dimension": "time",
+     "one_line": "Choosing a small subset of informative features by adding or removing one at a time.",
+     "when": "There are far more candidate features than the model or budget can use.",
+     "similar": [
+      {
+       "name": "Dimensionality reduction",
+       "why": "Feature selection when original features are kept or dropped; Dimensionality reduction when new combined features replace the originals."
+      }
+     ],
+     "related": [
+      "Resource allocation"
+     ]
+    },
+    {
+     "name": "Clustering massive datasets",
+     "algorithms": [
+      "Mini-batch K-means"
+     ],
+     "dimension": "scale",
+     "one_line": "Grouping very large numbers of points by updating cluster centres from small random batches.",
+     "when": "Full passes of Lloyd's algorithm over the data are too slow.",
+     "similar": [
+      {
+       "name": "Clustering patterns",
+       "why": "Clustering massive datasets when centroid methods are scaled to huge inputs; Clustering patterns when density defines clusters of arbitrary shape."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Large-scale classification",
+     "algorithms": [
+      "Distributed learning algorithms"
+     ],
+     "dimension": "scale",
+     "one_line": "Training classifiers on datasets too large for one machine by distributing the optimisation.",
+     "when": "Training data or model size exceeds a single node.",
+     "similar": [
+      {
+       "name": "Streaming model updates",
+       "why": "Large-scale classification when a fixed large dataset is trained on in parallel; Streaming model updates when the model is updated example by example as data arrives."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Efficient training data sampling",
+     "algorithms": [
+      "Reservoir sampling"
+     ],
+     "dimension": "space",
+     "one_line": "Drawing a uniform or weighted random sample from data of unknown or unbounded size in one pass.",
+     "when": "You need a fixed-size sample of a stream or a file too large to index.",
+     "similar": [
+      {
+       "name": "Reducing computational complexity",
+       "why": "Efficient training data sampling when a random subset stands in for the data; Reducing computational complexity when an algorithm with a provable approximation ratio replaces the exact one."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Dimensionality reduction",
+     "algorithms": [
+      "PCA",
+      "Randomized SVD"
+     ],
+     "dimension": "time",
+     "one_line": "Projecting data onto far fewer dimensions while preserving most of its variance or pairwise distances.",
+     "when": "Feature vectors are too wide to store, visualise or learn from efficiently.",
+     "similar": [
+      {
+       "name": "High-dimensional similarity search",
+       "why": "Dimensionality reduction when you shrink the space first; High-dimensional similarity search when you search in the original high-dimensional space."
+      },
+      {
+       "name": "Feature selection",
+       "why": "Dimensionality reduction when new combined features replace the originals; Feature selection when original features are kept or dropped."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding patterns",
+     "algorithms": [
+      "Frequent itemset mining"
+     ],
+     "dimension": "time",
+     "one_line": "Discovering sets of items that co-occur often enough to serve as features or rules.",
+     "when": "Transactions or events are sets and co-occurrence is the signal you want to learn from.",
+     "similar": [
+      {
+       "name": "Frequent itemset mining",
+       "why": "Finding patterns when co-occurrence patterns are wanted as input features; Frequent itemset mining when all itemsets above a support threshold are enumerated."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Recommendation systems",
+     "algorithms": [
+      "Collaborative filtering"
+     ],
+     "dimension": "scale",
+     "one_line": "Predicting what a user will like from the behaviour of many other users.",
+     "when": "You have a large, sparse user-item interaction matrix and little content metadata.",
+     "similar": [
+      {
+       "name": "Similarity computation",
+       "why": "Recommendation systems when user behaviour is turned into predictions; Similarity computation when distances between vectors are computed quickly."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Similarity computation",
+     "algorithms": [
+      "Vector indexes"
+     ],
+     "dimension": "time",
+     "one_line": "Computing or approximating distances between very many vector pairs quickly, often on compressed codes.",
+     "when": "The cost of evaluating similarities, not of finding candidates, dominates.",
+     "similar": [
+      {
+       "name": "Recommendation systems",
+       "why": "Similarity computation when distances between vectors are computed quickly; Recommendation systems when user behaviour is turned into predictions."
+      },
+      {
+       "name": "Approximate nearest neighbors",
+       "why": "Similarity computation when evaluating distances is the cost; Approximate nearest neighbors when finding candidates is the cost."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Approximate nearest neighbors",
+     "algorithms": [
+      "HNSW",
+      "IVF"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Retrieving almost-nearest vectors from billions with graph or inverted-file indexes at a tunable recall.",
+     "when": "You serve embedding search at scale and can trade a little recall for large speedups.",
+     "similar": [
+      {
+       "name": "Approximate searching",
+       "why": "Approximate nearest neighbors when graph or inverted-file indexes tuned for recall are the tool; Approximate searching when hashing with provable guarantees is the tool."
+      },
+      {
+       "name": "Nearest-neighbor search",
+       "why": "Approximate nearest neighbors when almost-nearest is acceptable for large speedups; Nearest-neighbor search when the true nearest vector is wanted."
+      },
+      {
+       "name": "Similarity computation",
+       "why": "Approximate nearest neighbors when finding candidates is the cost; Similarity computation when evaluating distances is the cost."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Streaming model updates",
+     "algorithms": [
+      "Online learning"
+     ],
+     "dimension": "throughput",
+     "one_line": "Updating a model one example or mini-batch at a time as data arrives, instead of retraining from scratch.",
+     "when": "Data arrives continuously or is too large to revisit.",
+     "similar": [
+      {
+       "name": "Large-scale classification",
+       "why": "Streaming model updates when the model is updated example by example as data arrives; Large-scale classification when a fixed large dataset is trained on in parallel."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "time_series",
+   "name": "Time-series and temporal data processing",
+   "description": "Processing enormous volumes of timestamped data.",
+   "subcategories": [
+    {
+     "name": "Finding trends",
+     "algorithms": [
+      "Moving averages"
+     ],
+     "dimension": "time",
+     "one_line": "Smoothing short-term noise out of a series to expose its underlying direction.",
+     "when": "You want the level and slope of a noisy metric, updated cheaply as points arrive.",
+     "similar": [
+      {
+       "name": "Calculating averages",
+       "why": "Finding trends when smoothing reveals direction over time; Calculating averages when a single mean summarises a set of values."
+      },
+      {
+       "name": "Finding periodic patterns",
+       "why": "Finding trends when the slow direction of a series is wanted; Finding periodic patterns when its repeating cycles are wanted."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Range-based queries",
+     "algorithms": [
+      "Segment trees"
+     ],
+     "dimension": "time",
+     "one_line": "Answering minimum, maximum or sum over an arbitrary time interval faster than scanning it.",
+     "when": "Dashboards ask for aggregates over arbitrary time ranges of a long series.",
+     "similar": [
+      {
+       "name": "Searching time-series data",
+       "why": "Range-based queries when you aggregate over a given time interval; Searching time-series data when you look for similar shapes or subsequences."
+      },
+      {
+       "name": "Range aggregation",
+       "why": "Range-based queries when the index is time and the series is long; Range aggregation when the index is an arbitrary array position."
+      }
+     ],
+     "related": [
+      "Range queries"
+     ]
+    },
+    {
+     "name": "Time-window aggregation",
+     "algorithms": [
+      "Sliding windows"
+     ],
+     "dimension": "throughput",
+     "one_line": "Computing an aggregate over each window of time as the window slides, without reprocessing overlapping data.",
+     "when": "Reports are per minute, hour or session over a continuous feed.",
+     "similar": [
+      {
+       "name": "Detecting recent activity",
+       "why": "Time-window aggregation when you compute an aggregate per window as it slides; Detecting recent activity when you ask what happened lately, with old data expiring."
+      },
+      {
+       "name": "Stream aggregation",
+       "why": "Time-window aggregation when aggregates are scoped to time windows; Stream aggregation when aggregates update once per event."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Detecting anomalies",
+     "algorithms": [
+      "Statistical detection algorithms"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Flagging timestamps whose values depart from what the series' own history predicts.",
+     "when": "You monitor metrics for spikes, dips or drifts and have no labelled incidents.",
+     "similar": [
+      {
+       "name": "Detecting sudden changes",
+       "why": "Detecting anomalies when isolated points depart from an unchanged regime; Detecting sudden changes when the behaviour moves to a new regime."
+      },
+      {
+       "name": "Finding peaks and valleys",
+       "why": "Detecting anomalies when only statistically unusual points are flagged; Finding peaks and valleys when every local turning point is located."
+      },
+      {
+       "name": "Outlier detection",
+       "why": "Detecting anomalies when the baseline is the series' own history; Outlier detection when records are compared with each other regardless of time."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding peaks and valleys",
+     "algorithms": [
+      "Monotonic stacks"
+     ],
+     "dimension": "time",
+     "one_line": "Locating local maxima and minima, or each point's nearest larger or smaller neighbour, in one linear pass.",
+     "when": "You need turning points or 'next greater' relations across a long series.",
+     "similar": [
+      {
+       "name": "Detecting anomalies",
+       "why": "Finding peaks and valleys when every local turning point is located; Detecting anomalies when only statistically unusual points are flagged."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Time-based indexing",
+     "algorithms": [
+      "B+ trees"
+     ],
+     "dimension": "io",
+     "one_line": "Indexing records by timestamp, and by version, so any past interval or state can be fetched directly.",
+     "when": "Queries ask what held during a period, or what the data looked like at a past time.",
+     "similar": [
+      {
+       "name": "Efficient disk access",
+       "why": "Time-based indexing when the key is a timestamp or version and past states are queried; Efficient disk access when the key is arbitrary."
+      },
+      {
+       "name": "Historical data retrieval",
+       "why": "Time-based indexing when the index must find a past interval or version; Historical data retrieval when the storage engine must absorb continuous appends."
+      }
+     ],
+     "related": [
+      "Range queries"
+     ]
+    },
+    {
+     "name": "Efficient event ordering",
+     "algorithms": [
+      "Min-heaps"
+     ],
+     "dimension": "throughput",
+     "one_line": "Releasing timestamped events in time order by always extracting the earliest pending one.",
+     "when": "Timers, simulations or merged feeds must emit events strictly by timestamp.",
+     "similar": [
+      {
+       "name": "Event ordering",
+       "why": "Efficient event ordering when extracting the earliest pending event quickly is the difficulty; Event ordering when order across machines is the difficulty."
+      }
+     ],
+     "related": [
+      "Finding minimum and maximum",
+      "Real-time top-K"
+     ]
+    },
+    {
+     "name": "Compressing timestamped data",
+     "algorithms": [
+      "Delta encoding"
+     ],
+     "dimension": "space",
+     "one_line": "Reducing the footprint of stored time series by encoding regular timestamps and slowly changing values as deltas.",
+     "when": "A time-series store must retain long histories within a fixed memory or disk budget.",
+     "similar": [
+      {
+       "name": "Time-series compression",
+       "why": "Compressing timestamped data when you are sizing retention for a time-series store; Time-series compression when you are choosing an encoding for samples."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Finding periodic patterns",
+     "algorithms": [
+      "FFT"
+     ],
+     "dimension": "time",
+     "one_line": "Decomposing a series into frequencies to reveal cycles such as daily or weekly seasonality.",
+     "when": "You suspect repeating structure and need its period and strength.",
+     "similar": [
+      {
+       "name": "Searching time-series data",
+       "why": "Finding periodic patterns when recurring cycles must be discovered from the series itself; Searching time-series data when a query pattern is supplied."
+      },
+      {
+       "name": "Finding trends",
+       "why": "Finding periodic patterns when its repeating cycles are wanted; Finding trends when the slow direction of a series is wanted."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Change detection",
+     "algorithms": [
+      "Change-point algorithms"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Segmenting a recorded series at the points where its statistical properties change.",
+     "when": "You analyse history to find when a regime shift happened, and how many there were.",
+     "similar": [
+      {
+       "name": "Detecting sudden changes",
+       "why": "Change detection when a recorded series is segmented after the fact; Detecting sudden changes when the shift must be caught online as it happens."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Historical data retrieval",
+     "algorithms": [
+      "LSM trees"
+     ],
+     "dimension": "io",
+     "one_line": "Storing an ever-growing history so that writes stay sequential and old ranges remain cheap to read.",
+     "when": "Ingest is continuous and append-heavy, with reads mostly over time ranges.",
+     "similar": [
+      {
+       "name": "Efficient data storage",
+       "why": "Historical data retrieval when the store is an append-heavy history read mostly by time range; Efficient data storage when you are choosing a general-purpose layout for mixed reads and writes."
+      },
+      {
+       "name": "Time-based indexing",
+       "why": "Historical data retrieval when the storage engine must absorb continuous appends; Time-based indexing when the index must find a past interval or version."
+      }
+     ],
+     "related": []
+    }
+   ]
+  },
+  {
+   "id": "compute_resources",
+   "name": "Computational optimization and resource management",
+   "description": "Reducing processing time and computational resource consumption.",
+   "subcategories": [
+    {
+     "name": "CPU load balancing",
+     "algorithms": [
+      "Scheduling algorithms"
+     ],
+     "dimension": "throughput",
+     "one_line": "Assigning runnable work to processors so that none is idle while another has a backlog.",
+     "when": "Tasks queue unevenly across cores or hosts.",
+     "similar": [
+      {
+       "name": "Load balancing",
+       "why": "CPU load balancing when runnable tasks are spread across processors; Load balancing when requests are dispatched across servers."
+      },
+      {
+       "name": "Parallel workload distribution",
+       "why": "CPU load balancing when the operating system or cluster spreads whole processes; Parallel workload distribution when idle workers steal tasks inside one parallel program."
+      }
+     ],
+     "related": [
+      "Optimizing batch execution"
+     ]
+    },
+    {
+     "name": "Task prioritization",
+     "algorithms": [
+      "Priority queues"
+     ],
+     "dimension": "time",
+     "one_line": "Always running the most urgent pending task next by keeping tasks in a priority queue.",
+     "when": "Work items differ in importance or deadline and the queue is long.",
+     "similar": [
+      {
+       "name": "Finding minimum and maximum",
+       "why": "Task prioritization when the collection is a task queue and the extreme is what runs next; Finding minimum and maximum when you need the extreme of a changing collection."
+      }
+     ],
+     "related": [
+      "Event ordering",
+      "Distributed task scheduling"
+     ]
+    },
+    {
+     "name": "Parallel task execution",
+     "algorithms": [
+      "Divide and conquer"
+     ],
+     "dimension": "time",
+     "one_line": "Splitting a problem into independent subproblems that run concurrently and then combining their results.",
+     "when": "The computation decomposes recursively and cores are available.",
+     "similar": [
+      {
+       "name": "Parallel workload distribution",
+       "why": "Parallel task execution when the problem is decomposed into independent subproblems; Parallel workload distribution when already-created tasks are balanced among workers."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Dependency management",
+     "algorithms": [
+      "Topological sorting"
+     ],
+     "dimension": "time",
+     "one_line": "Ordering tasks so that each runs only after everything it depends on has finished.",
+     "when": "Jobs, builds or operators form a dependency DAG.",
+     "similar": [
+      {
+       "name": "Distributed task scheduling",
+       "why": "Dependency management when the question is the order that dependencies allow; Distributed task scheduling when the question is where and when each task runs."
+      },
+      {
+       "name": "Detecting cycles",
+       "why": "Dependency management when a cycle is an error and an execution order is wanted; Detecting cycles when a cycle is the thing to find."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Minimizing redundant calculations",
+     "algorithms": [
+      "Dynamic programming"
+     ],
+     "dimension": "time",
+     "one_line": "Solving overlapping subproblems once, in dependency order, and reusing their stored answers.",
+     "when": "A recursive formulation revisits the same subproblems exponentially often.",
+     "similar": [
+      {
+       "name": "Query plan optimization",
+       "why": "Minimizing redundant calculations when any problem with overlapping subproblems is solved; Query plan optimization when the overlapping subproblems are join orders."
+      },
+      {
+       "name": "Avoiding repeated computations",
+       "why": "Minimizing redundant calculations when subproblems are solved bottom-up in a planned order; Avoiding repeated computations when results are cached on demand as calls recur."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Avoiding repeated computations",
+     "algorithms": [
+      "Memoization"
+     ],
+     "dimension": "time",
+     "one_line": "Caching the results of expensive function calls or job stages and reusing them when the same inputs recur.",
+     "when": "The same computation is requested again, across calls or across pipeline runs.",
+     "similar": [
+      {
+       "name": "Query caching",
+       "why": "Avoiding repeated computations when a computation's output is reused whenever its inputs recur; Query caching when pages or results are kept under a replacement policy."
+      },
+      {
+       "name": "Minimizing redundant calculations",
+       "why": "Avoiding repeated computations when results are cached on demand as calls recur; Minimizing redundant calculations when subproblems are solved bottom-up in a planned order."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Resource allocation",
+     "algorithms": [
+      "Greedy algorithms",
+      "Optimization"
+     ],
+     "dimension": "throughput",
+     "one_line": "Dividing limited CPU, memory or machines among competing jobs under fairness or efficiency goals.",
+     "when": "Demand exceeds capacity and an allocation policy must be chosen.",
+     "similar": [
+      {
+       "name": "Load balancing",
+       "why": "Resource allocation when scarce capacity is divided among jobs by policy; Load balancing when work is spread over interchangeable servers."
+      },
+      {
+       "name": "Distributed task scheduling",
+       "why": "Resource allocation when shares of capacity are divided among jobs; Distributed task scheduling when individual tasks are placed and ordered."
+      }
+     ],
+     "related": [
+      "Feature selection"
+     ]
+    },
+    {
+     "name": "Parallel workload distribution",
+     "algorithms": [
+      "Work stealing"
+     ],
+     "dimension": "throughput",
+     "one_line": "Balancing dynamically created tasks by letting idle workers take work from busy workers' queues.",
+     "when": "Parallel work is irregular and cannot be divided evenly in advance.",
+     "similar": [
+      {
+       "name": "CPU load balancing",
+       "why": "Parallel workload distribution when idle workers steal tasks inside one parallel program; CPU load balancing when the operating system or cluster spreads whole processes."
+      },
+      {
+       "name": "Parallel task execution",
+       "why": "Parallel workload distribution when already-created tasks are balanced among workers; Parallel task execution when the problem is decomposed into independent subproblems."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Minimizing I/O operations",
+     "algorithms": [
+      "External memory algorithms"
+     ],
+     "dimension": "io",
+     "one_line": "Restructuring an algorithm so it transfers as few disk blocks as possible.",
+     "when": "Block transfers, not instructions executed, bound the running time.",
+     "similar": [
+      {
+       "name": "Large datasets exceeding RAM",
+       "why": "Minimizing I/O operations when the algorithm already runs out of core and its block transfers must be cut; Large datasets exceeding RAM when the trouble is that the input no longer fits in memory."
+      },
+      {
+       "name": "Improving cache locality",
+       "why": "Minimizing I/O operations when the boundary is between RAM and disk; Improving cache locality when the boundary is between CPU cache and RAM."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Improving cache locality",
+     "algorithms": [
+      "Cache-aware algorithms"
+     ],
+     "dimension": "time",
+     "one_line": "Arranging data and loop order so memory accesses stay within the CPU caches.",
+     "when": "An in-memory algorithm is limited by cache misses rather than by instruction count.",
+     "similar": [
+      {
+       "name": "Cache memory optimization",
+       "why": "Improving cache locality when the CPU's hardware caches are missed because of data layout; Cache memory optimization when a software cache decides what to keep and evict."
+      },
+      {
+       "name": "Minimizing I/O operations",
+       "why": "Improving cache locality when the boundary is between CPU cache and RAM; Minimizing I/O operations when the boundary is between RAM and disk."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Reducing computational complexity",
+     "algorithms": [
+      "Approximation algorithms"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Replacing an exact but infeasible computation with one that provably comes close at far lower cost.",
+     "when": "The exact problem is NP-hard or simply too large, and a bounded error is acceptable.",
+     "similar": [
+      {
+       "name": "Efficient training data sampling",
+       "why": "Reducing computational complexity when an algorithm with a provable approximation ratio replaces the exact one; Efficient training data sampling when a random subset stands in for the data."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Optimizing batch execution",
+     "algorithms": [
+      "Scheduling algorithms",
+      "Batching"
+     ],
+     "dimension": "throughput",
+     "one_line": "Grouping work into batches and ordering them to cut per-item overhead and total completion time.",
+     "when": "Per-item overhead dominates, or many jobs compete for a shared cluster.",
+     "similar": [
+      {
+       "name": "Distributed task scheduling",
+       "why": "Optimizing batch execution when work is grouped and sequenced to cut overhead; Distributed task scheduling when tasks are placed on machines across a cluster."
+      }
+     ],
+     "related": [
+      "CPU load balancing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pattern_mining",
+   "name": "Pattern mining and knowledge discovery",
+   "description": "Finding hidden relationships and recurring patterns in massive datasets.",
+   "subcategories": [
+    {
+     "name": "Frequent itemset mining",
+     "algorithms": [
+      "Apriori",
+      "FP-Growth"
+     ],
+     "dimension": "time",
+     "one_line": "Enumerating all sets of items that appear together in at least a minimum number of transactions.",
+     "when": "You want every co-occurring combination above a support threshold.",
+     "similar": [
+      {
+       "name": "Finding patterns",
+       "why": "Frequent itemset mining when all itemsets above a support threshold are enumerated; Finding patterns when co-occurrence patterns are wanted as input features."
+      },
+      {
+       "name": "Sequential pattern mining",
+       "why": "Frequent itemset mining when order within a transaction is ignored; Sequential pattern mining when the order of events is the pattern."
+      },
+      {
+       "name": "Association rule discovery",
+       "why": "Frequent itemset mining when the output is the frequent sets; Association rule discovery when the output is rules with confidence derived from those sets."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Sequential pattern mining",
+     "algorithms": [
+      "PrefixSpan"
+     ],
+     "dimension": "time",
+     "one_line": "Finding ordered subsequences of events that recur across many sequences.",
+     "when": "Order matters, as in clickstreams, purchase histories or logs.",
+     "similar": [
+      {
+       "name": "Frequent itemset mining",
+       "why": "Sequential pattern mining when the order of events is the pattern; Frequent itemset mining when order within a transaction is ignored."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Association rule discovery",
+     "algorithms": [
+      "Apriori"
+     ],
+     "dimension": "time",
+     "one_line": "Deriving if-then rules between itemsets together with measures of how reliable each rule is.",
+     "when": "You want actionable implications, not only co-occurrence counts.",
+     "similar": [
+      {
+       "name": "Frequent itemset mining",
+       "why": "Association rule discovery when the output is rules with confidence derived from those sets; Frequent itemset mining when the output is the frequent sets."
+      },
+      {
+       "name": "Correlation discovery",
+       "why": "Association rule discovery when itemsets are linked by support and confidence; Correlation discovery when numeric variables are tested for dependence."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Frequent substring detection",
+     "algorithms": [
+      "Suffix arrays"
+     ],
+     "dimension": "space",
+     "one_line": "Finding substrings that repeat within or across large texts using a sorted array of suffixes.",
+     "when": "You need repeats or common substrings in genomes, logs or corpora at low memory cost.",
+     "similar": [
+      {
+       "name": "Text pattern discovery",
+       "why": "Frequent substring detection when memory is tight and a suffix array is used; Text pattern discovery when a suffix tree's richer queries are worth its space."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Pattern matching",
+     "algorithms": [
+      "KMP",
+      "Rabin-Karp"
+     ],
+     "dimension": "time",
+     "one_line": "Locating every occurrence of a pattern string in a text in time linear in their combined length.",
+     "when": "You scan text for exact occurrences of one or many patterns.",
+     "similar": [
+      {
+       "name": "Full-text search",
+       "why": "Pattern matching when a pattern is scanned for directly in raw text; Full-text search when a prebuilt index over a collection answers keyword queries."
+      },
+      {
+       "name": "Similar string detection",
+       "why": "Pattern matching when matches must be exact; Similar string detection when matches may differ by a few edits."
+      },
+      {
+       "name": "Graph pattern matching",
+       "why": "Pattern matching when the pattern and data are strings; Graph pattern matching when the pattern and data are graphs."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Text pattern discovery",
+     "algorithms": [
+      "Suffix trees"
+     ],
+     "dimension": "time",
+     "one_line": "Indexing all suffixes of a text in a tree so repeated, common or unusual substrings can be found quickly.",
+     "when": "The patterns are not known in advance and must be discovered from the text.",
+     "similar": [
+      {
+       "name": "Frequent substring detection",
+       "why": "Text pattern discovery when a suffix tree's richer queries are worth its space; Frequent substring detection when memory is tight and a suffix array is used."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Correlation discovery",
+     "algorithms": [
+      "Statistical algorithms"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Finding pairs or groups of variables that vary together, including non-linear dependence.",
+     "when": "You screen many variables for relationships worth investigating.",
+     "similar": [
+      {
+       "name": "Association rule discovery",
+       "why": "Correlation discovery when numeric variables are tested for dependence; Association rule discovery when itemsets are linked by support and confidence."
+      },
+      {
+       "name": "Discovering data relationships",
+       "why": "Correlation discovery when relationships are statistical, between variables; Discovering data relationships when relationships are structural, in a graph."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Outlier detection",
+     "algorithms": [
+      "Isolation Forest"
+     ],
+     "dimension": "accuracy",
+     "one_line": "Identifying records that differ markedly from the bulk of the data, without labels.",
+     "when": "Rare, unusual records are the ones of interest.",
+     "similar": [
+      {
+       "name": "Finding network anomalies",
+       "why": "Outlier detection when the anomaly is in a record's attribute values; Finding network anomalies when the anomaly is in the link structure."
+      },
+      {
+       "name": "Detecting anomalies",
+       "why": "Outlier detection when records are compared with each other regardless of time; Detecting anomalies when the baseline is the series' own history."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Clustering patterns",
+     "algorithms": [
+      "DBSCAN"
+     ],
+     "dimension": "time",
+     "one_line": "Grouping points into dense regions of arbitrary shape while marking sparse points as noise.",
+     "when": "Clusters are not round, their number is unknown, and noise should be set aside.",
+     "similar": [
+      {
+       "name": "Detecting communities",
+       "why": "Clustering patterns when the input is points in a feature space; Detecting communities when the input is a network of links."
+      },
+      {
+       "name": "Clustering massive datasets",
+       "why": "Clustering patterns when density defines clusters of arbitrary shape; Clustering massive datasets when centroid methods are scaled to huge inputs."
+      }
+     ],
+     "related": []
+    },
+    {
+     "name": "Discovering data relationships",
+     "algorithms": [
+      "Graph mining"
+     ],
+     "dimension": "time",
+     "one_line": "Mining recurring substructures and structural regularities from data represented as graphs.",
+     "when": "Relationships between entities, not the entities themselves, carry the pattern.",
+     "similar": [
+      {
+       "name": "Graph pattern matching",
+       "why": "Discovering data relationships when frequent subgraphs must be discovered; Graph pattern matching when a query subgraph is given."
+      },
+      {
+       "name": "Correlation discovery",
+       "why": "Discovering data relationships when relationships are structural, in a graph; Correlation discovery when relationships are statistical, between variables."
+      }
+     ],
+     "related": []
+    }
+   ]
+  }
+ ],
+ "essentials": {
+  "top25": [
+   [
+    1,
+    "Fast lookup in billions of records",
+    "Hash tables",
+    "Fast record lookup"
+   ],
+   [
+    2,
+    "Duplicate detection at scale",
+    "Bloom filters",
+    "Approximate duplicate detection"
+   ],
+   [
+    3,
+    "Approximate unique counting",
+    "HyperLogLog",
+    "Distinct element counting"
+   ],
+   [
+    4,
+    "Finding top-K elements",
+    "Heaps",
+    "Top-K records"
+   ],
+   [
+    5,
+    "Large-scale sorting",
+    "External merge sort",
+    "Sorting data larger than RAM"
+   ],
+   [
+    6,
+    "Efficient range queries",
+    "Segment trees",
+    "Range aggregation"
+   ],
+   [
+    7,
+    "Fast text search",
+    "Inverted indexes",
+    "Full-text search"
+   ],
+   [
+    8,
+    "Similarity search",
+    "LSH, HNSW",
+    "Approximate nearest neighbors"
+   ],
+   [
+    9,
+    "Real-time frequency counting",
+    "Count-Min Sketch",
+    "Counting streaming events"
+   ],
+   [
+    10,
+    "Distributed data partitioning",
+    "Consistent hashing",
+    "Distributing data"
+   ],
+   [
+    11,
+    "Efficient database joins",
+    "Hash join",
+    "Join optimization"
+   ],
+   [
+    12,
+    "Data compression",
+    "Huffman, LZ",
+    "Lossless compression"
+   ],
+   [
+    13,
+    "Stream processing",
+    "Sliding windows",
+    "Detecting recent activity"
+   ],
+   [
+    14,
+    "Finding frequent patterns",
+    "FP-Growth",
+    "Frequent itemset mining"
+   ],
+   [
+    15,
+    "Large-scale graph traversal",
+    "BFS, DFS",
+    "Graph traversal"
+   ],
+   [
+    16,
+    "Shortest-path computation",
+    "Dijkstra",
+    "Finding shortest paths"
+   ],
+   [
+    17,
+    "Fast caching",
+    "LRU, LFU",
+    "Cache memory optimization"
+   ],
+   [
+    18,
+    "Efficient priority scheduling",
+    "Heaps",
+    "Task prioritization"
+   ],
+   [
+    19,
+    "Approximate quantile computation",
+    "KLL, t-digest",
+    "Approximate quantiles"
+   ],
+   [
+    20,
+    "Data integrity verification",
+    "Merkle trees",
+    "Data integrity verification"
+   ],
+   [
+    21,
+    "Efficient spatial search",
+    "R-trees",
+    "Searching spatial data"
+   ],
+   [
+    22,
+    "Large-scale clustering",
+    "Mini-batch K-means",
+    "Clustering massive datasets"
+   ],
+   [
+    23,
+    "Efficient time-series indexing",
+    "LSM trees",
+    "Historical data retrieval"
+   ],
+   [
+    24,
+    "Parallel computation",
+    "Divide and conquer",
+    "Parallel task execution"
+   ],
+   [
+    25,
+    "Distributed aggregation",
+    "MapReduce",
+    "Distributed aggregation"
+   ]
+  ],
+  "dimensions": [
+   {
+    "id": "time",
+    "name": "Time complexity",
+    "question": "How can processing time be reduced?",
+    "examples": "O(n²) to O(n log n), or O(n) to O(1) lookup"
+   },
+   {
+    "id": "space",
+    "name": "Space complexity",
+    "question": "How can memory consumption be reduced?",
+    "examples": "Bloom filters, compression, bitmaps"
+   },
+   {
+    "id": "io",
+    "name": "I/O complexity",
+    "question": "How can disk and network operations be minimized?",
+    "examples": "B-trees, external merge sort, batching"
+   },
+   {
+    "id": "scale",
+    "name": "Scalability",
+    "question": "How can processing scale across multiple machines?",
+    "examples": "partitioning, MapReduce, consistent hashing"
+   },
+   {
+    "id": "accuracy",
+    "name": "Accuracy versus efficiency",
+    "question": "How can useful answers be obtained without processing every record exactly?",
+    "examples": "HyperLogLog, Count-Min Sketch, approximate nearest neighbors"
+   },
+   {
+    "id": "throughput",
+    "name": "Throughput and latency",
+    "question": "How can a system process more data while responding faster?",
+    "examples": "streaming algorithms, parallel processing, caching"
+   }
+  ],
+  "focus_areas": [
+   {
+    "name": "Probabilistic data structures",
+    "algos": "Bloom filters, Count-Min Sketch, HyperLogLog, Cuckoo filters",
+    "leaves": [
+     "Memory-efficient representations",
+     "Counting streaming events",
+     "Distinct element counting",
+     "Approximate duplicate detection"
+    ]
+   },
+   {
+    "name": "External memory algorithms",
+    "algos": "B-trees, LSM trees, external sorting, cache-oblivious algorithms",
+    "leaves": [
+     "Efficient disk access",
+     "Historical data retrieval",
+     "Sorting data larger than RAM",
+     "Improving cache locality"
+    ]
+   },
+   {
+    "name": "Streaming algorithms",
+    "algos": "Sliding windows, reservoir sampling, heavy hitters, approximate quantiles",
+    "leaves": [
+     "Detecting recent activity",
+     "Efficient training data sampling",
+     "Finding frequent events",
+     "Approximate median"
+    ]
+   },
+   {
+    "name": "Distributed algorithms",
+    "algos": "Consistent hashing, distributed joins, partitioning, aggregation and consensus",
+    "leaves": [
+     "Distributing data",
+     "Distributed joins",
+     "Data partitioning",
+     "Distributed aggregation",
+     "Maintaining consistency"
+    ]
+   },
+   {
+    "name": "Similarity and graph algorithms",
+    "algos": "HNSW, LSH, graph traversal, PageRank and community detection",
+    "leaves": [
+     "Approximate nearest neighbors",
+     "Approximate searching",
+     "Graph traversal",
+     "Finding influential nodes",
+     "Detecting communities"
+    ]
+   }
+  ],
+  "systems": [
+   {
+    "name": "Search engines",
+    "uses": "Inverted indexes, tries, ranking algorithms, distributed indexing and top-K retrieval.",
+    "example": "Google-like search infrastructure",
+    "leaves": [
+     "Full-text search",
+     "Prefix searching",
+     "Finding influential nodes",
+     "Distributed searching",
+     "Top-K records"
+    ]
+   },
+   {
+    "name": "Financial systems",
+    "uses": "Streaming algorithms, priority queues, time-series indexes and anomaly detection.",
+    "example": "Real-time transaction analytics",
+    "leaves": [
+     "Real-time statistics",
+     "Event ordering",
+     "Time-based indexing",
+     "Detecting anomalies",
+     "Duplicate transaction detection"
+    ]
+   },
+   {
+    "name": "Big data platforms",
+    "uses": "Hash partitioning, distributed sorting, MapReduce, external memory algorithms and parallel processing.",
+    "example": "Hadoop and Spark-like systems",
+    "leaves": [
+     "Data partitioning",
+     "Distributed sorting",
+     "Distributed aggregation",
+     "Large datasets exceeding RAM",
+     "Parallel task execution"
+    ]
+   },
+   {
+    "name": "Social networks",
+    "uses": "Graph traversal, PageRank, community detection and graph indexing.",
+    "example": "Friend recommendations and influence analysis",
+    "leaves": [
+     "Graph traversal",
+     "Finding influential nodes",
+     "Detecting communities",
+     "Large graph storage"
+    ]
+   },
+   {
+    "name": "AI and vector databases",
+    "uses": "HNSW, approximate nearest-neighbor search, vector indexing and clustering.",
+    "example": "Semantic search and retrieval-augmented generation",
+    "leaves": [
+     "Approximate nearest neighbors",
+     "Nearest-neighbor search",
+     "Similarity computation",
+     "Clustering massive datasets"
+    ]
+   }
+  ],
+  "caveat": "Not every massive-data problem can be solved by choosing a better data structure. Some require distributed systems, database architecture, parallel computing, statistical methods, or hardware-aware optimization. The strongest solutions combine these disciplines."
+ }
+}

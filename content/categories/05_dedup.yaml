@@ -1,0 +1,92 @@
+id: dedup
+name: "Duplicate detection and data deduplication"
+blurb: "Identifying duplicate or near-duplicate records in massive datasets."
+leaves:
+  - name: "Exact duplicate detection"
+    algos: ["Hashing"]
+    dim: time
+    line: "Finding byte-identical records by comparing short fingerprints instead of full contents."
+    when: "Duplicates are exact copies and a hash collision is rare enough to verify or ignore."
+    kw: ["fingerprinting", "Rabin fingerprint", "hash-based duplicate detection"]
+    papers:
+      - [broder1993, 9, "Describes applications of Rabin fingerprints, short hashes for testing whether two objects are identical."]
+      - [karp1987, 8, "Uses random fingerprints to compare strings quickly with a small, bounded error probability."]
+  - name: "Approximate duplicate detection"
+    algos: ["Bloom filters"]
+    dim: space
+    line: "Testing whether an item has probably been seen before with a compact filter that never misses a true repeat."
+    when: "The seen-set is too large to store exactly and an occasional false 'duplicate' is tolerable."
+    kw: ["Bloom filter membership", "seen-set filter", "counting Bloom filter"]
+    papers:
+      - [bloom1970, 9, "The Bloom filter: probabilistic membership testing with one-sided error."]
+      - [broder2004, 9, "Survey of Bloom filters and their variants in networked systems."]
+      - [fan2000, 8, "Summary Cache: introduces the counting Bloom filter so members can be removed."]
+  - name: "Near-duplicate documents"
+    algos: ["MinHash"]
+    dim: accuracy
+    line: "Detecting documents that share most of their content by comparing small signatures of their shingle sets."
+    when: "Copies differ by boilerplate, formatting or small edits and exact hashes no longer match."
+    kw: ["MinHash", "document resemblance", "shingling"]
+    papers:
+      - [broder1997, 10, "Defines resemblance and containment of documents and estimates them from min-wise samples of shingles."]
+      - [broder1997b, 9, "Applies shingle sketches to cluster near-identical pages across a large web crawl."]
+      - [henzinger2006, 9, "Large-scale comparison of shingling and random-projection methods for near-duplicate web pages."]
+  - name: "Similarity detection"
+    algos: ["Locality-Sensitive Hashing"]
+    dim: accuracy
+    line: "Hashing items so similar ones collide, turning an all-pairs similarity problem into bucket lookups."
+    when: "You need candidate similar pairs among many items without comparing every pair."
+    kw: ["SimHash", "similarity hashing", "candidate pair generation"]
+    papers:
+      - [charikar2002, 10, "Derives similarity-preserving hash functions from rounding algorithms, including random-hyperplane (SimHash) signatures."]
+      - [manku2007, 9, "Uses SimHash fingerprints to detect near-duplicate pages during a web crawl."]
+      - [broder2000, 8, "Studies min-wise independent permutation families, the theory underneath MinHash."]
+  - name: "Duplicate image detection"
+    algos: ["Perceptual hashing"]
+    dim: accuracy
+    line: "Recognising the same picture after resizing, recompression or small edits via hashes of visual content."
+    when: "Copies are visually the same but not bit-identical."
+    kw: ["perceptual image hashing", "robust image hash", "image copy detection"]
+    papers:
+      - [venkatesan2000, 9, "An image hash from wavelet statistics designed to survive common image manipulations."]
+      - [monga2006, 9, "Perceptual hashing from visually significant feature points, with a robustness evaluation."]
+      - [swaminathan2006, 8, "A robust and secure image hash with analysis of the trade-off between the two properties."]
+  - name: "Duplicate transaction detection"
+    algos: ["Hash indexes"]
+    dim: throughput
+    line: "Recognising a request or payment that was already processed by looking up its identifier in a keyed index."
+    when: "Retries and at-least-once delivery can replay the same business operation."
+    kw: ["idempotent processing", "duplicate request detection", "transaction deduplication"]
+    papers:
+      - [helland2012, 9, "Argues that retried messages are unavoidable in distributed systems and that operations must be idempotent."]
+      - [hernandez1995, 7, "The sorted-neighbourhood merge/purge method for finding duplicate records in large databases."]
+  - name: "Entity resolution"
+    algos: ["Record linkage algorithms"]
+    dim: accuracy
+    line: "Deciding which records from one or several sources refer to the same real-world entity despite differing fields."
+    when: "There is no shared key and identity must be inferred from names, addresses and other noisy attributes."
+    kw: ["record linkage", "entity resolution", "duplicate record detection"]
+    papers:
+      - [fellegi1969, 10, "The probabilistic theory of record linkage that most later methods extend."]
+      - [elmagarmid2007, 9, "Survey of duplicate record detection: similarity metrics, matching models and efficiency techniques."]
+      - [hernandez1995, 9, "Sorted-neighbourhood blocking for merge/purge, which makes pairwise matching tractable on large files."]
+  - name: "Similar string detection"
+    algos: ["Edit distance", "n-grams"]
+    dim: accuracy
+    line: "Finding strings within a small number of edits of each other, or sharing most of their character n-grams."
+    when: "Typos, transliterations or OCR noise mean equal values are spelled differently."
+    kw: ["edit distance", "approximate string matching", "q-gram filtering"]
+    papers:
+      - [wagner1974, 10, "Gives the dynamic-programming algorithm for edit distance between two strings."]
+      - [navarro2001, 9, "Survey of approximate string matching algorithms."]
+      - [ukkonen1992, 9, "Uses q-gram statistics to bound edit distance and filter candidate matches."]
+  - name: "Large-scale deduplication"
+    algos: ["Distributed hashing"]
+    dim: scale
+    line: "Removing duplicate chunks across a storage cluster when the fingerprint index is too large for one node."
+    when: "Deduplication must span many servers and the chunk index cannot live in one machine's RAM."
+    kw: ["distributed deduplication", "scalable chunk index", "deduplication cluster"]
+    papers:
+      - [bhagwat2009, 9, "Extreme Binning: partitions the chunk index by file similarity so deduplication parallelises across nodes."]
+      - [xia2016, 9, "Survey of deduplication, including index scaling and distributed designs."]
+      - [meyer2012, 8, "Empirical study of the savings deduplication achieves at scale across many file systems."]

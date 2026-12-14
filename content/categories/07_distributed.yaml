@@ -1,0 +1,133 @@
+id: distributed
+name: "Distributed data processing"
+blurb: "Processing massive datasets across multiple machines."
+leaves:
+  - name: "Distributing data"
+    algos: ["Consistent hashing"]
+    dim: scale
+    line: "Assigning keys to machines so that adding or removing a machine moves only a small fraction of the keys."
+    when: "The node set changes over time and a full reshuffle on every change is unacceptable."
+    kw: ["consistent hashing", "key placement", "hash ring"]
+    papers:
+      - [karger1997, 10, "Introduces consistent hashing for assigning objects to a changing set of caches."]
+      - [decandia2007, 9, "Dynamo: uses consistent hashing with virtual nodes to partition and replicate a key-value store."]
+      - [mirrokni2018, 8, "Consistent hashing with bounded loads: caps each server's load while keeping movement small."]
+  - name: "Load balancing"
+    algos: ["Round-robin", "Weighted scheduling"]
+    dim: throughput
+    line: "Spreading requests across servers so none is overloaded while others sit idle."
+    when: "Work arrives at a front end and must be dispatched to interchangeable workers."
+    kw: ["load balancing", "power of two choices", "weighted round robin"]
+    papers:
+      - [mitzenmacher2001, 10, "Shows that choosing the less loaded of two random servers sharply reduces the maximum load."]
+      - [azar1999, 9, "Balanced allocations: the analysis of multiple-choice placement behind two-choice load balancing."]
+      - [shreedhar1996, 9, "Deficit round-robin: near-fair weighted scheduling at constant work per packet."]
+  - name: "Data partitioning"
+    algos: ["Hash partitioning", "Range partitioning"]
+    dim: scale
+    line: "Splitting a dataset into shards by hash or key range so each machine holds and processes a part."
+    when: "One machine cannot hold or scan the table and work must be divided along a partitioning key."
+    kw: ["horizontal partitioning", "sharding", "range and hash partitioning"]
+    papers:
+      - [dewitt1992, 10, "Sets out shared-nothing parallel databases and their round-robin, hash and range partitioning."]
+      - [chang2008, 8, "Bigtable: rows kept in key order and split dynamically into range-partitioned tablets."]
+      - [lakshman2010, 8, "Cassandra: partitions data across nodes with order-preserving consistent hashing."]
+  - name: "Distributed searching"
+    algos: ["Distributed indexes"]
+    dim: scale
+    line: "Serving index lookups from an index that is itself partitioned and replicated across many servers."
+    when: "The index is too large or too heavily queried for a single machine."
+    kw: ["distributed index", "index sharding", "scalable search serving"]
+    papers:
+      - [barroso2003, 9, "Describes Google's cluster architecture, with the index split into shards served by replicated machines."]
+      - [aguilera2008, 9, "A scalable distributed B-tree built on transactions over a cluster."]
+  - name: "Distributed sorting"
+    algos: ["Sample sort"]
+    dim: scale
+    line: "Globally ordering data across a cluster by range-partitioning on sampled splitters, then sorting each partition."
+    when: "A total order is required over data that only fits across many nodes."
+    kw: ["distributed sort", "range partitioning by sampling", "parallel sample sort"]
+    papers:
+      - [dewitt1991, 10, "Parallel sorting on shared-nothing hardware with probabilistic splitting to balance partitions."]
+      - [blelloch1991, 9, "Compares sample sort with bitonic and radix sort on a massively parallel machine."]
+      - [dean2008, 7, "MapReduce, whose shuffle phase sorts and partitions intermediate keys across the cluster."]
+  - name: "Distributed aggregation"
+    algos: ["MapReduce"]
+    dim: scale
+    line: "Computing aggregates over data spread across machines by aggregating locally, shuffling by key and combining."
+    when: "A group-by or reduction runs over more data than one machine can read in reasonable time."
+    kw: ["MapReduce", "dataflow engine", "parallel aggregation"]
+    papers:
+      - [dean2008, 10, "MapReduce: a programming model and runtime for map-then-reduce-by-key jobs on large clusters."]
+      - [isard2007, 9, "Dryad: generalises data-parallel jobs to arbitrary dataflow graphs."]
+      - [zaharia2016, 9, "Describes Apache Spark as a unified engine for batch, streaming and interactive processing."]
+  - name: "Distributed joins"
+    algos: ["Hash join", "Sort-merge join"]
+    dim: scale
+    line: "Joining tables that live on different machines by co-partitioning or broadcasting so matching rows meet."
+    when: "Both join inputs are partitioned across a cluster and the shuffle dominates the cost."
+    kw: ["parallel hash join", "repartition join", "broadcast join"]
+    papers:
+      - [schneider1989, 10, "Evaluates four parallel join algorithms on a shared-nothing multiprocessor."]
+      - [kitsuregawa1983, 9, "The GRACE hash join: partition both inputs by hash, then join partition by partition."]
+      - [blanas2010, 9, "Compares repartition, broadcast and semi-join strategies for joins in MapReduce."]
+  - name: "Data replication"
+    algos: ["Replication algorithms"]
+    dim: scale
+    line: "Keeping copies of data on several machines so reads scale and a failure loses nothing."
+    when: "Availability or read throughput requires more than one copy and the copies must stay in step."
+    kw: ["state machine replication", "primary-backup replication", "anti-entropy gossip"]
+    papers:
+      - [schneider1990, 9, "Tutorial on the state machine approach: replicas stay consistent by applying the same commands in the same order."]
+      - [demers1987, 9, "Epidemic (gossip) algorithms for propagating updates between database replicas."]
+      - [gray1996, 9, "Analyses how update-anywhere replication breaks down as it scales and proposes an alternative."]
+  - name: "Maintaining consistency"
+    algos: ["Consensus algorithms"]
+    dim: scale
+    line: "Getting a set of machines to agree on a single sequence of decisions despite crashes and message delays."
+    when: "Replicas must not diverge on leader election, configuration or committed writes."
+    kw: ["Paxos", "Raft consensus", "distributed agreement"]
+    papers:
+      - [lamport1998, 10, "The Paxos algorithm for reaching consensus among unreliable processes."]
+      - [fischer1985, 9, "Proves deterministic consensus is impossible in an asynchronous system with even one faulty process."]
+      - [howard2020, 8, "Compares Paxos and Raft and locates their real difference in leader election."]
+  - name: "Detecting node failures"
+    algos: ["Failure detectors"]
+    dim: throughput
+    line: "Deciding which machines are down from missing heartbeats, quickly and without false alarms."
+    when: "The system must reroute or re-replicate after a crash and cannot tell a slow node from a dead one for certain."
+    kw: ["failure detector", "heartbeat membership", "gossip failure detection"]
+    papers:
+      - [chandra1996, 10, "Defines unreliable failure detectors and the classes strong enough to solve consensus."]
+      - [hayashibara2004, 9, "The phi accrual detector: outputs a suspicion level instead of a binary up or down."]
+      - [das2002, 9, "SWIM: scalable membership with randomised probing and gossip-based dissemination."]
+  - name: "Minimizing network communication"
+    algos: ["Communication-efficient algorithms"]
+    dim: io
+    line: "Designing distributed computations that exchange as few bits or rounds as possible."
+    when: "Network transfer, not CPU, bounds the job, or rounds of shuffling are the expensive resource."
+    kw: ["communication complexity", "MapReduce rounds", "massively parallel computation"]
+    papers:
+      - [yao1979, 9, "Founds communication complexity: how many bits two parties must exchange to compute a function."]
+      - [beame2017, 9, "Bounds the communication rounds needed to evaluate join queries in a massively parallel model."]
+      - [karloff2010, 8, "A formal model of MapReduce computation in terms of rounds and machine memory."]
+  - name: "Distributed task scheduling"
+    algos: ["Priority queues", "DAG scheduling"]
+    dim: throughput
+    line: "Deciding which task runs on which machine and when, honouring priorities, dependencies and data locality."
+    when: "Many jobs share a cluster and placement decisions determine completion time and fairness."
+    kw: ["cluster scheduling", "DAG scheduler", "fair scheduling"]
+    papers:
+      - [isard2009, 9, "Quincy: fair cluster scheduling formulated as a min-cost flow problem."]
+      - [zaharia2010, 9, "Delay scheduling: briefly waiting for a local slot achieves both locality and fairness."]
+      - [verma2015, 9, "Borg: Google's cluster manager for scheduling very large numbers of jobs across machines."]
+  - name: "Avoiding data hotspots"
+    algos: ["Adaptive partitioning"]
+    dim: scale
+    line: "Stopping a few popular keys or ranges from overloading single partitions by repartitioning as load shifts."
+    when: "Access is skewed and static hashing leaves some shards saturated."
+    kw: ["skew handling", "elastic partitioning", "hot key mitigation"]
+    papers:
+      - [taft2014, 10, "E-Store: detects hot tuples and migrates them in a two-tier elastic partitioning scheme."]
+      - [curino2010, 9, "Schism: derives partitions from the workload graph to minimise distributed transactions."]
+      - [karger1997, 8, "Consistent hashing, proposed specifically to relieve hot spots in distributed caching."]

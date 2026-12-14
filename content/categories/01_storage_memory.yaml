@@ -1,0 +1,103 @@
+id: storage_memory
+name: "Data storage and memory management"
+blurb: "Problems involving storing massive amounts of data efficiently."
+leaves:
+  - name: "Efficient data storage"
+    algos: ["Arrays", "Linked lists", "B-trees"]
+    dim: space
+    line: "Choosing the physical layout of records so a huge dataset is stored compactly and still reached at predictable cost."
+    when: "You are fixing how records sit in memory or on disk, before any index, cache or compression is layered on top."
+    kw: ["storage layout", "B-tree storage engine", "log-structured storage"]
+    papers:
+      - [bayer1972, 10, "Introduces the B-tree, the balanced multiway page structure that most disk-based storage engines still build on."]
+      - [oneil1996, 8, "Introduces the LSM-tree, the write-optimised alternative layout that defers and batches index changes."]
+      - [graefe2011, 8, "Survey of how B-tree storage is engineered in practice, from page layout to logging and bulk loading."]
+  - name: "Memory fragmentation"
+    algos: ["Buddy allocation", "Free lists"]
+    dim: space
+    line: "Free memory splinters into unusable holes as blocks of mixed sizes are allocated and released over time."
+    when: "Allocation fails or memory use balloons even though the total free space would be enough."
+    kw: ["buddy system allocator", "dynamic storage allocation", "free list coalescing"]
+    papers:
+      - [knowlton1965, 10, "Describes the buddy system, where blocks split and merge in powers of two so freed space coalesces quickly."]
+      - [wilson1995, 10, "Survey and critique of allocator designs and the fragmentation they cause; the standard reference on the problem."]
+  - name: "Memory optimization"
+    algos: ["Memory pooling", "Compact data structures"]
+    dim: space
+    line: "Shrinking the memory a workload needs by pooling allocations and by encoding structures close to their information content."
+    when: "The data is right and the algorithm is right, but the process does not fit in RAM or spends its time in the allocator."
+    kw: ["memory pool allocator", "succinct data structures", "compact data structures"]
+    papers:
+      - [berger2000, 9, "Hoard: per-processor heaps over pooled superblocks, built to bound memory blow-up in multithreaded programs."]
+      - [jacobson1989, 9, "Founding work on succinct structures: trees and graphs stored in near-minimal space yet still navigable."]
+      - [navarro2007, 7, "Survey of compressed full-text indexes that answer queries without decompressing the text."]
+  - name: "Duplicate data storage"
+    algos: ["Hashing", "Deduplication algorithms"]
+    dim: space
+    line: "The same bytes are stored many times across files, backups or versions, wasting capacity."
+    when: "Storage holds many copies or near-copies of the same content and you want each unique chunk kept once."
+    kw: ["storage deduplication", "content-defined chunking", "chunk fingerprint index"]
+    papers:
+      - [muthitacharoen2001, 9, "LBFS: content-defined chunks identified by hash, so data the other side already holds is not sent again."]
+      - [xia2016, 9, "Survey of data deduplication covering chunking, fingerprint indexing and restore performance."]
+      - [meyer2012, 8, "Measurement study of deduplication on real file systems, comparing whole-file and block-level savings."]
+  - name: "Data compression"
+    algos: ["Huffman coding", "LZW", "Run-Length Encoding"]
+    dim: space
+    line: "Re-encoding data in fewer bits by exploiting skewed symbol frequencies and repetition."
+    when: "Bytes at rest cost more than the CPU needed to encode and decode them."
+    kw: ["lossless data compression", "entropy coding", "run-length encoding"]
+    papers:
+      - [huffman1952, 10, "Gives the construction of optimal prefix codes from symbol frequencies, now known as Huffman coding."]
+      - [welch1984, 10, "Presents LZW, the adaptive dictionary coder later used in formats such as GIF and Unix compress."]
+      - [golomb1966, 8, "Analyses run-length encodings and introduces the codes for run lengths now called Golomb codes."]
+  - name: "Efficient memory indexing"
+    algos: ["Hash tables", "Bitmap indexes"]
+    dim: time
+    line: "Building in-memory indexes that locate rows by key or by attribute value without scanning."
+    when: "Lookups or filters over an in-memory table are too slow and you can afford an auxiliary index."
+    kw: ["in-memory index", "bitmap index", "extendible hashing"]
+    papers:
+      - [fagin1979, 9, "Extendible hashing: a hash index that grows with the file by splitting buckets rather than rehashing everything."]
+      - [oneil1997, 9, "Compares bitmap, projection and bit-sliced indexes for read-mostly analytic queries."]
+      - [chambi2016, 8, "Roaring: a hybrid compressed bitmap format that keeps set operations fast on sparse and dense data."]
+  - name: "Large datasets exceeding RAM"
+    algos: ["External memory algorithms"]
+    dim: io
+    line: "The data no longer fits in main memory, so cost is dominated by block transfers to and from disk."
+    when: "An in-memory algorithm thrashes or dies once input size passes available RAM."
+    kw: ["external memory model", "out-of-core algorithms", "I/O complexity"]
+    papers:
+      - [aggarwal1988, 10, "Defines the external-memory model and proves tight I/O bounds for sorting and related problems."]
+      - [vitter2001, 10, "Survey of external-memory algorithms and data structures for massive data."]
+      - [arge2003, 8, "The buffer tree: batches updates down a tree so sequences of operations meet the sorting I/O bound."]
+  - name: "Efficient disk access"
+    algos: ["B-trees", "B+ trees"]
+    dim: io
+    line: "Organising on-disk data so a lookup or range scan touches as few pages as possible."
+    when: "Each query pays for random page reads and you need a bounded number of them per lookup."
+    kw: ["B+-tree index", "disk page access", "ordered index"]
+    papers:
+      - [comer1979, 10, "Classic survey of the B-tree family, including the B+-tree variant that keeps records in linked leaves."]
+      - [bayer1972, 10, "Original B-tree paper: lookups, inserts and deletes in a logarithmic number of page accesses."]
+      - [graefe2011, 8, "Survey of modern B-tree engineering for disk-based systems."]
+  - name: "Cache memory optimization"
+    algos: ["LRU", "LFU", "ARC"]
+    dim: throughput
+    line: "Deciding which items a fixed-size cache keeps and which it evicts so most requests are served from memory."
+    when: "A buffer pool or object cache is smaller than the working set and the hit ratio drives latency."
+    kw: ["cache replacement policy", "page replacement algorithm", "adaptive replacement cache"]
+    papers:
+      - [megiddo2004, 10, "Presents ARC, which balances recency and frequency on its own and needs no workload tuning."]
+      - [belady1966, 9, "Early study of page replacement, including the offline policy that later algorithms are measured against."]
+      - [sleator1985, 9, "Introduces competitive analysis of paging and bounds how far LRU can fall behind the offline optimum."]
+  - name: "Memory-efficient representations"
+    algos: ["Bitsets", "Bloom filters"]
+    dim: space
+    line: "Representing a set in a few bits per element, accepting bit-level encodings or a small false-positive rate."
+    when: "You must hold membership information for far more keys than would fit as explicit values."
+    kw: ["Bloom filter", "compressed bitmap", "approximate membership"]
+    papers:
+      - [bloom1970, 10, "Introduces the Bloom filter: set membership in a bit array with no false negatives and tunable false positives."]
+      - [fan2014, 9, "Cuckoo filter: an approximate-membership structure that also supports deletion."]
+      - [chambi2016, 8, "Roaring bitmaps: compressed bitsets for integer sets, widely used in analytic engines."]

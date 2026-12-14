@@ -1,0 +1,102 @@
+id: sorting_ordering
+name: "Data sorting and ordering"
+blurb: "Ordering massive datasets efficiently."
+leaves:
+  - name: "Sorting millions of records"
+    algos: ["Merge sort", "Quick sort"]
+    dim: time
+    line: "Putting a large in-memory collection into key order in O(n log n) comparisons."
+    when: "The data fits in memory and a general comparison sort is the bottleneck."
+    kw: ["quicksort", "merge sort", "parallel in-memory sorting"]
+    papers:
+      - [hoare1962, 10, "The original presentation and analysis of quicksort."]
+      - [cole1988, 8, "A parallel merge sort that runs in logarithmic time on a linear number of processors."]
+      - [satish2010, 8, "Compares SIMD merge sort and radix sort on CPUs and GPUs as memory bandwidth becomes the limit."]
+  - name: "Sorting data larger than RAM"
+    algos: ["External merge sort"]
+    dim: io
+    line: "Sorting a file too big for memory by producing sorted runs and merging them with few passes over disk."
+    when: "The input is bigger than memory and disk passes, not comparisons, decide the running time."
+    kw: ["external merge sort", "external sorting", "run generation and merging"]
+    papers:
+      - [aggarwal1988, 10, "Proves the I/O lower bound for sorting and shows that multiway merging meets it."]
+      - [nyberg1995, 9, "AlphaSort: an external sort engineered around CPU cache behaviour and parallel disk I/O."]
+      - [graefe2006, 9, "Survey of how external merge sort is implemented inside database systems."]
+  - name: "Sorting integer datasets"
+    algos: ["Radix sort", "Counting sort"]
+    dim: time
+    line: "Sorting fixed-width keys by their digits or by counting, avoiding comparisons altogether."
+    when: "Keys are integers or short fixed-length strings and a comparison sort is leaving speed on the table."
+    kw: ["radix sort", "counting sort", "integer sorting"]
+    papers:
+      - [andersson1998, 9, "Asks how fast integers can be sorted on a word RAM and gives algorithms that beat the comparison bound."]
+      - [satish2010, 8, "Measures radix sort against merge sort on multicore CPUs and GPUs across key widths."]
+  - name: "Sorting distributed data"
+    algos: ["Distributed sample sort"]
+    dim: scale
+    line: "Sorting data held on many machines by sampling splitters, routing records to ranges and sorting each range locally."
+    when: "The dataset is partitioned across a cluster and the output must be globally ordered."
+    kw: ["sample sort", "parallel sorting splitters", "shared-nothing sorting"]
+    papers:
+      - [frazer1970, 9, "Introduces samplesort: sort a sample first and use it to split the remaining keys into buckets."]
+      - [blelloch1991, 9, "Implements and compares bitonic, radix and sample sort on a massively parallel machine."]
+      - [dewitt1991, 9, "Parallel sort on a shared-nothing database machine using sampled, probabilistic splitting."]
+  - name: "Maintaining continuously sorted data"
+    algos: ["Balanced BST"]
+    dim: time
+    line: "Keeping a changing set in key order so inserts, deletes and ordered lookups all take logarithmic time."
+    when: "Elements arrive and leave continually and you need ordered access between updates."
+    kw: ["balanced binary search tree", "red-black tree", "skip list"]
+    papers:
+      - [guibas1978, 10, "Introduces the red-black framework for balanced binary search trees."]
+      - [bayer1972b, 9, "Symmetric binary B-trees, the structure from which red-black trees derive."]
+      - [pugh1990, 9, "Skip lists: a randomised ordered structure offered as a simpler alternative to balanced trees."]
+  - name: "Top-K records"
+    algos: ["Heap", "Quickselect"]
+    dim: time
+    line: "Extracting only the k largest or best-scoring records without sorting everything."
+    when: "Only the head of the ranking is needed and k is small next to n."
+    kw: ["top-k query", "quickselect", "threshold algorithm"]
+    papers:
+      - [hoare1961, 9, "The selection algorithm now called quickselect: finds the k-th smallest element by partitioning."]
+      - [fagin2003, 9, "The threshold algorithm for top-k over several ranked lists, shown to be instance-optimal."]
+      - [ilyas2008, 8, "Survey of top-k query processing techniques in relational databases."]
+  - name: "Finding minimum and maximum"
+    algos: ["Min-heap", "Max-heap"]
+    dim: time
+    line: "Maintaining the smallest or largest element of a changing collection in logarithmic time per update."
+    when: "You repeatedly need the current extreme of a set that is being inserted into and removed from."
+    kw: ["binary heap", "priority queue", "heap data structure"]
+    papers:
+      - [williams1964, 10, "Introduces the binary heap as part of heapsort."]
+      - [fredman1987, 9, "Fibonacci heaps: constant amortised insert and decrease-key, with logarithmic delete-min."]
+      - [vuillemin1978, 8, "Binomial queues: a mergeable priority queue built from binomial trees."]
+  - name: "Ranking massive datasets"
+    algos: ["Order-statistic trees"]
+    dim: time
+    line: "Answering what rank a value has, or which value holds rank r, over a large and possibly changing collection."
+    when: "You need ranks or percentiles on demand, not a single one-off sort."
+    kw: ["order statistics", "rank and select", "selection algorithm"]
+    papers:
+      - [blum1973, 9, "Proves selection of the k-th smallest element can be done in worst-case linear time."]
+      - [floyd1975, 8, "A sampling-based selection algorithm with a very low expected number of comparisons."]
+      - [munro1980, 8, "Relates the storage needed for selection and sorting to the number of passes over the data."]
+  - name: "Sorting streaming data"
+    algos: ["Online sorting techniques"]
+    dim: throughput
+    line: "Producing ordered output from records that arrive continuously and mostly, but not exactly, in order."
+    when: "Input is an unbounded or nearly sorted stream and you cannot wait for it to end before ordering it."
+    kw: ["online sorting", "nearly sorted data", "stream reordering"]
+    papers:
+      - [chandramouli2014, 9, "Revisits patience sort and merging for nearly sorted logs, exploiting the order already in the stream."]
+      - [munro1980, 8, "Classic limited-storage analysis: how much memory selection and sorting need for a given number of passes."]
+  - name: "Merging multiple sorted datasets"
+    algos: ["K-way merge"]
+    dim: io
+    line: "Combining many sorted runs into one sorted output in a single pass using a tournament or heap."
+    when: "You hold k sorted files, partitions or SSTables and need their ordered union."
+    kw: ["k-way merge", "multiway merging", "tournament tree"]
+    papers:
+      - [sanders2000, 9, "Sequence heaps: a cache-efficient priority queue built on k-way merging."]
+      - [dementiev2008, 8, "STXXL: an external-memory library whose sorters and queues rest on multiway merging."]
+      - [graefe2006, 8, "Covers merge planning, fan-in and run management in database sort implementations."]

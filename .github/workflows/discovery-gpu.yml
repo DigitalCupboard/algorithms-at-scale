@@ -1,0 +1,267 @@
+name: discovery-gpu
+# NEW-paper discovery on your own GPU. Creates a FRESH RunPod pod, runs the real
+# Ollama pipeline ON the pod (keeping the "no third-party LLM" posture), pulls the
+# run back, folds it into the corpus, commits, and ALWAYS terminates the pod.
+#
+# MANUAL ONLY. The weekly schedule now belongs to discovery.yml, which judges
+# papers with Claude on a Claude subscription. This workflow is kept as the
+# self-hosted alternative (nothing leaves your own GPU) and runs only when you
+# start it from the Actions tab. Both share one concurrency group, so they never
+# write the corpus at the same time.
+#
+# When started, the create step is
+# built to actually land a GPU: it validates GPU names against RunPod's live
+# catalog (so a typo can't break it), auto-includes every >=24GB GPU, and tries
+# SECURE then COMMUNITY cloud. In the rare event no GPU is available anywhere,
+# the run SKIPS cleanly (green) instead of erroring - so a capacity blip never
+# reddens the repo. Real bugs (bad API key, bad request) still fail loudly.
+#
+# SECURITY (hardened):
+#   * SSH keypair is generated FRESH PER RUN (ephemeral). No long-lived private
+#     key is stored as a secret; the throwaway public key is injected into the
+#     pod at create time and the private key dies with the runner.
+#   * API keys are written to a 0600 env file, scp'd to the pod, then sourced and
+#     deleted there - they never appear on any process command line.
+#   * The Ollama installer is downloaded + sha256-verified on the pod (see
+#     pod_discovery.sh); pin it via the OLLAMA_INSTALL_SHA256 repo variable.
+#
+# Required repo secret:   RUNPOD_API_KEY
+# Optional repo secrets (forwarded to the pod): SEMANTIC_SCHOLAR_API_KEY,
+#                                  OPENALEX_MAILTO, UNPAYWALL_EMAIL, SERPAPI_API_KEY
+# Optional repo variables: OLLAMA_VERSION, OLLAMA_INSTALL_SHA256
+on:
+  workflow_dispatch:
+    inputs:
+      gpu_types:
+        description: "Comma-separated RunPod GPU type ids to try (any order)"
+        default: "NVIDIA GeForce RTX 4090,NVIDIA RTX A5000,NVIDIA A40,NVIDIA L40S,NVIDIA GeForce RTX 3090"
+      template_id:
+        description: "RunPod template id to create from (recommended; overrides image)"
+        default: ""
+      image:
+        description: "Container image (used only if template_id is blank)"
+        default: "runpod/pytorch@sha256:2594f25beeef751aeebcc207ba4c45a382ba174655f01e15cbbfad0e2bdb5ef8"
+      config:
+        description: "Pipeline config on the pod"
+        default: "config/ci.yaml"
+permissions:
+  contents: write         # push the discovery/<date> branch
+  pull-requests: write    # open the pull request for it
+concurrency:
+  group: discovery
+  cancel-in-progress: false
+env:
+  REMOTE_WORKDIR: /workspace/algoscale-retrieval-work/algorithms-at-scale
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - name: Checkout
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+      - name: Skip if a discovery run already landed today
+        id: guard
+        run: |
+          # merge_corpus.py archives every run under snapshots/<UTC date> and
+          # those dirs are committed, so an archived date == a landed run.
+          #
+          # Test origin/main's LIVE head, NOT the checked-out tree: `schedule`
+          # events pin github.sha at trigger time, so a 04:00 attempt that
+          # overran (timeout-minutes is 240) could commit after a later
+          # attempt's checkout and be missed - paying for a second GPU hour.
+          # Fail-open on a fetch error: a duplicate run beats never running.
+          TODAY="$(date -u +%F)"
+          FRESH=true
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ]; then
+            echo "Manual dispatch: guard bypassed."
+          else
+            git fetch --depth=1 --quiet origin main || echo "WARN: fetch failed; proceeding."
+            if git cat-file -e "origin/main:snapshots/$TODAY" 2>/dev/null; then
+              echo "::notice title=Discovery already ran::snapshots/$TODAY is already on main - skipping this attempt."
+              FRESH=false
+            fi
+          fi
+          echo "guard: fresh=$FRESH (date $TODAY, event $GITHUB_EVENT_NAME)"
+          echo "fresh=$FRESH" >> "$GITHUB_OUTPUT"
+      # NOT gated on the guard: `Terminate pod` runs with if: always() and calls
+      # `python scripts/runpod_pod.py`, so Python must be on PATH even when the
+      # guard skips the run. Costs ~2s.
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.11"
+      - name: Generate ephemeral SSH keypair
+        if: steps.guard.outputs.fresh == 'true'
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          # Fresh throwaway key per run - nothing long-lived is stored as a secret.
+          # The public half is injected into the pod by the create step below.
+          ssh-keygen -t ed25519 -N '' -q -f ~/.ssh/runpod_key
+          chmod 600 ~/.ssh/runpod_key
+      - name: Create pod
+        id: create
+        if: steps.guard.outputs.fresh == 'true'
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
+          GPU_TYPE_IDS: ${{ inputs.gpu_types || 'NVIDIA GeForce RTX 4090,NVIDIA RTX A5000,NVIDIA A40,NVIDIA L40S,NVIDIA GeForce RTX 3090' }}
+          POD_TEMPLATE_ID: ${{ inputs.template_id }}
+          POD_IMAGE: ${{ inputs.image || 'runpod/pytorch@sha256:2594f25beeef751aeebcc207ba4c45a382ba174655f01e15cbbfad0e2bdb5ef8' }}
+          POD_NAME: algoscale-discovery-${{ github.run_number }}
+          POD_CLOUD_TYPE: "SECURE,COMMUNITY"
+          CONTAINER_DISK_GB: "40"
+          VOLUME_GB: "40"
+        run: |
+          set +e
+          PUBLIC_KEY="$(cat ~/.ssh/runpod_key.pub)" \
+            python scripts/runpod_pod.py create > pod_id.txt
+          rc=$?
+          set -e
+          if [ "$rc" -eq 3 ]; then
+            echo "::warning title=Discovery skipped::No GPU capacity available - skipping this run (not a failure)."
+            echo "proceed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "$rc" -ne 0 ]; then
+            echo "create failed with exit code $rc" >&2
+            exit "$rc"
+          fi
+          POD_ID="$(tail -n1 pod_id.txt)"
+          echo "RP_POD_ID=$POD_ID" >> "$GITHUB_ENV"
+          echo "proceed=true" >> "$GITHUB_OUTPUT"
+          echo "Created pod: $POD_ID"
+      - name: Wait for SSH
+        if: steps.create.outputs.proceed == 'true'
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
+        run: |
+          EP="$(python scripts/runpod_pod.py wait --pod-id "$RP_POD_ID" --timeout 1200 --interval 15)"
+          echo "RP_HOST=$(echo "$EP" | cut -d' ' -f1)" >> "$GITHUB_ENV"
+          echo "RP_PORT=$(echo "$EP" | cut -d' ' -f2)" >> "$GITHUB_ENV"
+          echo "Pod SSH at $EP"
+      - name: Run discovery on the pod
+        if: steps.create.outputs.proceed == 'true'
+        env:
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+          OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+          UNPAYWALL_EMAIL: ${{ secrets.UNPAYWALL_EMAIL }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          CONFIG: ${{ inputs.config || 'config/ci.yaml' }}
+          OLLAMA_VERSION: ${{ vars.OLLAMA_VERSION }}
+          OLLAMA_INSTALL_SHA256: ${{ vars.OLLAMA_INSTALL_SHA256 }}
+        run: |
+          # An array, not a string: the options reach ssh as separate words
+          # without relying on word splitting (which shellcheck rejects).
+          SSH_OPTS=(-i ~/.ssh/runpod_key -p "$RP_PORT"
+            -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=~/.ssh/rp_known_hosts
+            -o ConnectTimeout=15 -o ServerAliveInterval=60 -o ServerAliveCountMax=60)
+          # sshd may need a few seconds after the port opens - confirm auth works first.
+          n=0
+          until ssh "${SSH_OPTS[@]}" "root@$RP_HOST" true 2>/dev/null; do
+            n=$((n + 1))
+            if [ "$n" -ge 10 ]; then echo "SSH never became reachable" >&2; exit 1; fi
+            echo "waiting for sshd to accept connections (attempt $n)..."
+            sleep 15
+          done
+          echo "SSH is up; shipping a 0600 env file (keys never touch a command line) and running the pipeline."
+          # Secrets go into a 0600 file -> scp -> sourced and deleted on the pod.
+          # This keeps them out of the remote process's argv (visible via 'ps').
+          umask 077
+          cat > disc_env <<EOF
+          export WORKDIR='$REMOTE_WORKDIR'
+          export REPO_URL='${{ github.server_url }}/${{ github.repository }}.git'
+          export CONFIG='$CONFIG'
+          export OLLAMA_VERSION='$OLLAMA_VERSION'
+          export OLLAMA_INSTALL_SHA256='$OLLAMA_INSTALL_SHA256'
+          export SEMANTIC_SCHOLAR_API_KEY='$SEMANTIC_SCHOLAR_API_KEY'
+          export OPENALEX_MAILTO='$OPENALEX_MAILTO'
+          export UNPAYWALL_EMAIL='$UNPAYWALL_EMAIL'
+          export SERPAPI_API_KEY='$SERPAPI_API_KEY'
+          EOF
+          scp -i ~/.ssh/runpod_key -P "$RP_PORT" \
+            -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=~/.ssh/rp_known_hosts \
+            -o ConnectTimeout=15 \
+            disc_env "root@$RP_HOST:/root/disc_env"
+          rm -f disc_env
+          ssh "${SSH_OPTS[@]}" "root@$RP_HOST" \
+            'set -a; . /root/disc_env; rm -f /root/disc_env; bash -s' < scripts/pod_discovery.sh
+      - name: Fetch run back from the pod
+        if: steps.create.outputs.proceed == 'true'
+        run: |
+          mkdir -p data/output
+          scp -i ~/.ssh/runpod_key -P "$RP_PORT" \
+            -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=~/.ssh/rp_known_hosts \
+            -o ConnectTimeout=15 \
+            "root@$RP_HOST:$REMOTE_WORKDIR/data/output/latest.json" \
+            data/output/latest.json
+      - name: Merge into corpus + rebuild site data
+        if: steps.create.outputs.proceed == 'true'
+        run: |
+          python merge_corpus.py --run data/output/latest.json --corpus corpus.json --snapshot-dir snapshots
+          python build_data.py -i corpus.json -o docs/algo_data.js -e excerpts.json
+      - name: Open a pull request with the new papers
+        if: steps.create.outputs.proceed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # New papers never go straight to main: they were judged from titles and
+          # abstracts, which the papers' own authors write. Same rule as discovery.yml.
+          # corpus.json/algo_data.js are GENERATED and can never be line-merged, so the
+          # branch has to sit on the newest main; if anything landed meanwhile, re-fold
+          # THIS run into that corpus (accretive = union).
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo "main moved while the pod was judging - re-folding onto it."
+            git reset --hard origin/main
+            python merge_corpus.py --run data/output/latest.json --corpus corpus.json --snapshot-dir snapshots
+            python build_data.py -i corpus.json -o docs/algo_data.js -e excerpts.json
+          fi
+          git add corpus.json docs/algo_data.js snapshots
+          if git diff --cached --quiet; then echo "No new papers this run."; exit 0; fi
+          DAY="$(date -u +%Y-%m-%d)"
+          BRANCH="discovery/$DAY"
+          git checkout -B "$BRANCH"   # -B: a re-run for the same day replaces its branch
+          git commit -m "feat(data): discovery run $DAY (local model on a rented GPU)"
+          git push --force-with-lease -u origin "$BRANCH"
+          {
+            echo "Papers judged by the local model on a rented GPU (\`discovery-gpu.yml\`)."
+            echo
+            echo "**Before merging.** The placements come from titles and abstracts, which the"
+            echo "papers' own authors write. Nothing in that text is read as an instruction"
+            echo "(\`SECURITY.md\`), but a paper can still argue its own way onto a list: skim the"
+            echo "new entries under *Files changed* and close this instead of merging if any of"
+            echo "them do not belong. Everything here is generated and can be rebuilt from"
+            echo "\`snapshots/\`."
+          } > pr-body.md
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            echo "::notice title=Pull request updated::The open pull request for $BRANCH now has this run."
+            exit 0
+          fi
+          if gh pr create --base main --head "$BRANCH" --title "Discovery run $DAY (GPU)" --body-file pr-body.md; then
+            echo "::notice title=Pull request opened::Review it and merge to publish the new papers."
+          else
+            echo "::warning title=Branch pushed, pull request not opened::Allow Actions to create pull requests, or open it yourself: https://github.com/$REPO/compare/main...$BRANCH"
+          fi
+      # CRITICAL cost safety: terminate no matter what. Terminate by id if we have
+      # one, then sweep by this run's unique pod name to catch any pod a slow create
+      # may have left without returning an id.
+      - name: Terminate pod
+        if: always()
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
+          POD_NAME: algoscale-discovery-${{ github.run_number }}
+        run: |
+          if [ -n "${RP_POD_ID:-}" ]; then
+            python scripts/runpod_pod.py terminate --pod-id "$RP_POD_ID"
+          fi
+          python scripts/runpod_pod.py cleanup --name "$POD_NAME"
+      - name: Upload run artifact
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: discovery-results
+          path: data/output/
+          retention-days: 30
+          if-no-files-found: ignore

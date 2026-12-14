@@ -1,0 +1,123 @@
+id: compute_resources
+name: "Computational optimization and resource management"
+blurb: "Reducing processing time and computational resource consumption."
+leaves:
+  - name: "CPU load balancing"
+    algos: ["Scheduling algorithms"]
+    dim: throughput
+    line: "Assigning runnable work to processors so that none is idle while another has a backlog."
+    when: "Tasks queue unevenly across cores or hosts."
+    kw: ["processor scheduling", "load sharing", "task migration"]
+    papers:
+      - [harchol1997, 9, "Uses measured process-lifetime distributions to decide which processes are worth migrating."]
+      - [eager1986, 9, "Shows simple adaptive load-sharing policies capture most of the available benefit."]
+      - [liu1973, 8, "Rate-monotonic and earliest-deadline-first scheduling, with their schedulability bounds."]
+  - name: "Task prioritization"
+    algos: ["Priority queues"]
+    dim: time
+    line: "Always running the most urgent pending task next by keeping tasks in a priority queue."
+    when: "Work items differ in importance or deadline and the queue is long."
+    kw: ["priority queue scheduling", "heap-based scheduler", "mergeable heaps"]
+    papers:
+      - [fredman1987, 9, "Fibonacci heaps, with constant amortised decrease-key."]
+      - [vuillemin1978, 9, "Binomial queues, supporting efficient merging of priority queues."]
+      - [liu1973, 8, "Priority assignment rules for periodic tasks under deadlines."]
+  - name: "Parallel task execution"
+    algos: ["Divide and conquer"]
+    dim: time
+    line: "Splitting a problem into independent subproblems that run concurrently and then combining their results."
+    when: "The computation decomposes recursively and cores are available."
+    kw: ["parallel divide and conquer", "fork-join parallelism", "nested parallelism"]
+    papers:
+      - [blelloch1996, 9, "Programming parallel algorithms with nested data parallelism and a work-depth cost model."]
+      - [cole1988, 8, "Parallel merge sort, a canonical divide-and-conquer parallel algorithm."]
+      - [bentley1980, 8, "Multidimensional divide-and-conquer as a general algorithm design paradigm."]
+  - name: "Dependency management"
+    algos: ["Topological sorting"]
+    dim: time
+    line: "Ordering tasks so that each runs only after everything it depends on has finished."
+    when: "Jobs, builds or operators form a dependency DAG."
+    kw: ["topological sort", "dependency graph", "DAG execution order"]
+    papers:
+      - [kahn1962, 10, "Kahn's algorithm for topologically sorting large networks."]
+      - [feldman1979, 9, "Make: rebuilds only out-of-date targets by walking a dependency graph."]
+      - [isard2007, 7, "Dryad: executes jobs expressed as a DAG of operators and channels."]
+  - name: "Minimizing redundant calculations"
+    algos: ["Dynamic programming"]
+    dim: time
+    line: "Solving overlapping subproblems once, in dependency order, and reusing their stored answers."
+    when: "A recursive formulation revisits the same subproblems exponentially often."
+    kw: ["dynamic programming", "optimal substructure", "table-filling algorithm"]
+    papers:
+      - [bellman1954, 10, "Bellman's exposition of dynamic programming and the principle of optimality."]
+      - [galil1992, 8, "Speeding up dynamic programming when costs are convex, concave or sparse."]
+  - name: "Avoiding repeated computations"
+    algos: ["Memoization"]
+    dim: time
+    line: "Caching the results of expensive function calls or job stages and reusing them when the same inputs recur."
+    when: "The same computation is requested again, across calls or across pipeline runs."
+    kw: ["memoization", "incremental computation", "result reuse"]
+    papers:
+      - [michie1968, 10, "Introduces memo functions, which remember previously computed results."]
+      - [acar2006, 9, "Adaptive functional programming: change propagation re-executes only what an input change affects."]
+      - [bhatotia2011, 9, "Incoop: incremental MapReduce that reuses results from earlier runs."]
+  - name: "Resource allocation"
+    algos: ["Greedy algorithms", "Optimization"]
+    dim: throughput
+    line: "Dividing limited CPU, memory or machines among competing jobs under fairness or efficiency goals."
+    when: "Demand exceeds capacity and an allocation policy must be chosen."
+    kw: ["fair resource allocation", "greedy allocation", "max-min fairness"]
+    papers:
+      - [edmonds1971, 9, "Characterises when the greedy algorithm is optimal, via matroids."]
+      - [ghodsi2013, 9, "Constrained max-min fairness for datacentre jobs with placement constraints."]
+      - [verma2015, 8, "Borg's admission control, priorities, quotas and bin-packing for cluster resources."]
+  - name: "Parallel workload distribution"
+    algos: ["Work stealing"]
+    dim: throughput
+    line: "Balancing dynamically created tasks by letting idle workers take work from busy workers' queues."
+    when: "Parallel work is irregular and cannot be divided evenly in advance."
+    kw: ["work stealing", "multithreaded scheduler", "work-stealing deque"]
+    papers:
+      - [blumofe1999, 10, "Proves work stealing schedules multithreaded computations with near-optimal time and space."]
+      - [frigo1998, 9, "Cilk-5: a work-stealing runtime with low overhead on the common path."]
+      - [chase2005, 9, "A dynamic circular deque for lock-free work stealing."]
+  - name: "Minimizing I/O operations"
+    algos: ["External memory algorithms"]
+    dim: io
+    line: "Restructuring an algorithm so it transfers as few disk blocks as possible."
+    when: "Block transfers, not instructions executed, bound the running time."
+    kw: ["I/O-efficient algorithms", "block transfer complexity", "batched I/O"]
+    papers:
+      - [aggarwal1988, 10, "The I/O model and the sorting bound that I/O-efficient algorithms are measured against."]
+      - [arge2003, 9, "Buffer trees: batched updates that reach the optimal amortised I/O cost."]
+      - [vitter2001, 9, "Survey of I/O-efficient algorithm design techniques."]
+  - name: "Improving cache locality"
+    algos: ["Cache-aware algorithms"]
+    dim: time
+    line: "Arranging data and loop order so memory accesses stay within the CPU caches."
+    when: "An in-memory algorithm is limited by cache misses rather than by instruction count."
+    kw: ["cache-oblivious algorithms", "cache-conscious data layout", "loop blocking"]
+    papers:
+      - [frigo1999, 10, "Cache-oblivious algorithms: optimal cache behaviour with no cache parameters in the code."]
+      - [lam1991, 9, "Analyses cache performance of blocked algorithms and how to choose block sizes."]
+      - [manegold2000, 9, "Shows memory access is the new database bottleneck and optimises for it."]
+  - name: "Reducing computational complexity"
+    algos: ["Approximation algorithms"]
+    dim: accuracy
+    line: "Replacing an exact but infeasible computation with one that provably comes close at far lower cost."
+    when: "The exact problem is NP-hard or simply too large, and a bounded error is acceptable."
+    kw: ["approximation algorithm", "coreset", "data synopsis"]
+    papers:
+      - [johnson1974, 9, "Early systematic study of approximation algorithms and their worst-case ratios."]
+      - [cormode2012, 9, "Synopses that let queries run on a summary instead of the full data."]
+      - [badoiu2002, 8, "Core-sets: small subsets that suffice to approximate clustering of the whole dataset."]
+  - name: "Optimizing batch execution"
+    algos: ["Scheduling algorithms", "Batching"]
+    dim: throughput
+    line: "Grouping work into batches and ordering them to cut per-item overhead and total completion time."
+    when: "Per-item overhead dominates, or many jobs compete for a shared cluster."
+    kw: ["batch scheduling", "micro-batching", "makespan scheduling"]
+    papers:
+      - [graham1969, 9, "Bounds on list scheduling for multiprocessors, the basis of makespan analysis."]
+      - [zaharia2013, 8, "Discretized streams: process streams as a sequence of small deterministic batches."]
+      - [ousterhout2013, 8, "Sparrow: decentralised, sampling-based scheduling for very short tasks."]

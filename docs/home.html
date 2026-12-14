@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Algorithms at Scale</title>
+<meta name="claude:search" content="Algorithms at Scale is a browsable review of research papers on the algorithms and data structures used for massive data processing. It organises 15 categories and 163 core problems, each with its algorithms, a one-line definition and the landmark papers behind it. A reader opens one of seven views: explorer, essentials, coverage map, evidence, 3D graph, landscape and mind map. Plain white editorial layout with serif headings; a literature map or paper atlas for big-data algorithms." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet" />
+<style>
+  /* editorial monochrome: serif display + body, system sans for labels; one column, hairline rules */
+  :root {
+    --paper:#ffffff; color-scheme:light; --ink:#111113; --ink-60:#5c5c61; --ink-45:#84848a; --ink-30:#a8a8ae; --ink-20:#c7c7cc;
+    --hair:#e7e7ea; --hair-2:#f1f1f3; --fill:#f4f4f6; --fill-2:#ececef;
+    --serif:"Newsreader", Georgia, "Times New Roman", serif;
+    --sans:-apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --maxw:1180px; --gut:40px;
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--serif); line-height:1.5; }
+  a { color:inherit; text-decoration:none; }
+  a:focus-visible, button:focus-visible { outline:2px solid var(--ink); outline-offset:3px; border-radius:6px; }
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+  .wrap { max-width:var(--maxw); margin:0 auto; padding:56px var(--gut) 80px; }
+  @media (max-width:560px){ :root{ --gut:18px; } .wrap{ padding-top:34px; } }
+
+  .kicker { font-family:var(--sans); font-size:11.5px; letter-spacing:0.18em; text-transform:uppercase; color:var(--ink-45); display:flex; align-items:center; gap:14px; }
+  .kicker::after { content:""; flex:1; height:1px; background:var(--hair); }
+  .title { font-weight:400; letter-spacing:-0.03em; line-height:0.96; font-size:clamp(46px,8vw,104px); margin:22px 0 0; text-wrap:balance; }
+  .stand { font-style:italic; font-weight:300; font-size:clamp(19px,2.3vw,26px); line-height:1.42; color:var(--ink-60); margin:22px 0 0; max-width:44ch; }
+
+  .stats { display:flex; flex-wrap:wrap; gap:26px 42px; margin:42px 0 0; padding:26px 0; border-top:1px solid var(--ink); border-bottom:1px solid var(--hair); }
+  .stat b { display:block; font-size:38px; font-weight:500; letter-spacing:-0.025em; line-height:1; font-variant-numeric:tabular-nums; }
+  .stat span { font-family:var(--sans); font-size:10.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-45); margin-top:8px; display:block; }
+  .highlight { font-family:var(--sans); font-size:12.5px; line-height:1.7; color:var(--ink-60); margin:20px 0 0; max-width:92ch; }
+  .highlight b { color:var(--ink); font-weight:600; }
+  .highlight a { border-bottom:1px solid var(--ink-20); }
+  .highlight a:hover { border-color:var(--ink); }
+
+  .label { font-family:var(--sans); font-size:10.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-45); margin:50px 0 16px; }
+  .dims { display:grid; grid-template-columns:repeat(6,1fr); gap:0; border:1px solid var(--hair); border-radius:14px; overflow:hidden; }
+  .dim { padding:15px 16px 14px; border-right:1px solid var(--hair); transition:background .2s; display:flex; flex-direction:column; gap:4px; min-width:0; }
+  .dim:last-child { border-right:none; }
+  .dim:hover { background:var(--fill); }
+  .dim b { font-size:16.5px; font-weight:500; letter-spacing:-0.01em; line-height:1.15; }
+  .dim span { font-family:var(--sans); font-size:11px; color:var(--ink-45); font-variant-numeric:tabular-nums; }
+  @media (max-width:980px){ .dims { grid-template-columns:repeat(3,1fr); } .dim:nth-child(3){ border-right:none; } .dim:nth-child(-n+3){ border-bottom:1px solid var(--hair); } }
+  @media (max-width:520px){ .dims { grid-template-columns:repeat(2,1fr); } .dim{ border-right:1px solid var(--hair)!important; border-bottom:1px solid var(--hair); } .dim:nth-child(2n){ border-right:none!important; } .dim:nth-last-child(-n+2){ border-bottom:none; } }
+
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+  .card--wide { grid-column:span 2; }
+  @media (max-width:980px){ .grid { grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:560px){ .grid { grid-template-columns:1fr; } .card--wide{ grid-column:auto; } }
+  .card { display:flex; flex-direction:column; border:1px solid var(--hair); border-radius:16px; padding:22px 22px 20px; transition:transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s, border-color .4s; min-height:168px; }
+  .card:hover { transform:translateY(-4px); box-shadow:0 20px 44px -26px rgba(17,17,19,0.32); border-color:#e0e0e3; }
+  .card__n { font-family:var(--sans); font-size:11px; font-weight:600; color:var(--ink-30); letter-spacing:0.04em; }
+  .card__name { font-size:25px; font-weight:500; letter-spacing:-0.02em; margin:10px 0 0; }
+  .card__desc { font-size:14.5px; line-height:1.45; color:var(--ink-60); margin:9px 0 0; font-weight:300; }
+  .card__go { font-family:var(--sans); font-size:12px; color:var(--ink-45); margin-top:auto; padding-top:16px; display:flex; align-items:center; gap:6px; transition:gap .25s, color .25s; }
+  .card:hover .card__go { color:var(--ink); gap:10px; }
+
+  .foot { font-family:var(--sans); font-size:11px; line-height:1.6; color:var(--ink-45); margin-top:46px; padding-top:16px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; gap:14px 30px; flex-wrap:wrap; }
+  .foot b { color:var(--ink); font-weight:600; }
+  .foot div { max-width:74ch; }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="kicker" id="kicker">The Review</div>
+    <h1 class="title">Algorithms at&nbsp;Scale</h1>
+    <p class="stand">The core problems of massive data processing, the algorithms that solve them, and the papers that introduced them.</p>
+
+    <div class="stats" id="stats"></div>
+    <p class="highlight" id="highlight"></p>
+
+    <div class="label">Six dimensions every problem is classified on</div>
+    <div class="dims" id="dims"></div>
+
+    <div class="label">Seven ways to read it</div>
+    <div class="grid" id="grid"></div>
+
+    <div class="foot" id="foot"></div>
+  </main>
+
+  <script src="frame.js"></script>
+  <script src="algo_data.js"></script>
+  <script>
+    const R = window.ALGO, cats = R.categories;
+    const esc = s => (s==null?"":String(s)).replace(/[&<>"]/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+    const totalSubs = cats.reduce((a,c)=>a+c.subs.length,0);
+
+    document.getElementById("kicker").textContent = "The Review · built " + R.generated;
+
+    document.getElementById("stats").innerHTML = `
+      <div class="stat"><b>${cats.length}</b><span>Categories</span></div>
+      <div class="stat"><b>${totalSubs}</b><span>Core problems</span></div>
+      <div class="stat"><b>${R.uniquePapers}</b><span>Papers</span></div>
+      <div class="stat"><b>${R.totalPapers}</b><span>Placements</span></div>`;
+
+    const mostStudied = cats.reduce((a,b)=> b.papers>a.papers ? b : a);
+    const gaps = cats.map(c=>({c,gap:c.subs.filter(s=>!s.papers.length).length})).reduce((a,b)=> b.gap>a.gap ? b : a);
+    const all = cats.flatMap(c=>c.subs.flatMap(s=>s.papers));
+    const years = all.map(p=>p.year).filter(Boolean);
+    const span = years.length ? `Papers span <b>${Math.min(...years)}</b> to <b>${Math.max(...years)}</b>.` : "";
+    document.getElementById("highlight").innerHTML =
+      `Largest category: <a href="explorer.html#c=${mostStudied.id}"><b>${esc(mostStudied.name)}</b></a> (${mostStudied.papers} placements). ` +
+      (gaps.gap ? `Thinnest coverage: <a href="coverage.html"><b>${esc(gaps.c.name)}</b></a> (${gaps.gap} of ${gaps.c.subs.length} problems with no paper yet). `
+                : `Every core problem has at least one paper. `) + span;
+
+    document.getElementById("dims").innerHTML = (R.essentials.dimensions||[]).map(d=>
+      `<a class="dim" href="explorer.html#d=${d.id}" title="${esc(d.question)}"><b>${esc(d.name)}</b><span>${d.subs} problems</span></a>`).join("");
+
+    const VIEWS = [
+      { n:"01", name:"Explorer", file:"explorer.html", wide:true, d:"Browse category to core problem to ranked papers. Each problem shows its algorithms, a definition, when to reach for it and what it is confused with. Search, filter by dimension, sort, export." },
+      { n:"02", name:"Essentials", file:"essentials.html", d:"The 25 problems to master, five areas to go deep on, and where they appear in real systems." },
+      { n:"03", name:"Coverage", file:"coverage.html", d:"A density map of where the reading list is thick, thin, or missing." },
+      { n:"04", name:"Evidence", file:"evidence.html", d:"Findings from papers that were read in full, each with its source." },
+      { n:"05", name:"3D Graph", file:"graph.html", d:"The field as a rotatable cluster of categories and problems." },
+      { n:"06", name:"Landscape", file:"landscape.html", d:"Every selected title on one page, grouped by problem." },
+      { n:"07", name:"Mind Map", file:"mindmap.html", d:"The taxonomy as a drill-down radial; open a problem to read its papers." },
+    ];
+    document.getElementById("grid").innerHTML = VIEWS.map(v=>`
+      <a class="card${v.wide?" card--wide":""}" href="${v.file}">
+        <div class="card__n">${v.n}</div>
+        <div class="card__name">${v.name}</div>
+        <div class="card__desc">${v.d}</div>
+        <div class="card__go">Open <span>→</span></div>
+      </a>`).join("");
+
+    const seeded = R.model === "curated-seed";
+    document.getElementById("foot").innerHTML =
+      `<div><b>${R.uniquePapers}</b> papers in <b>${R.totalPapers}</b> placements across <b>${cats.length}</b> categories · taxonomy v${esc(R.taxonomy_version||"1.0")}</div>
+       <div>${seeded
+          ? `Seed set curated by Claude. Every record was matched against Crossref on title, first author and year; citation counts are Crossref's as of ${esc(R.generated)}.`
+          : `Selected and scored by ${esc(R.model||"an LLM")} · ${esc(R.generated)}.`}
+          ${R.notReadInFull ? ` ${R.notReadInFull===R.totalPapers?"No paper was":`${R.notReadInFull} placements were not`} read in full: each “why it's here” line is a pointer written from the ${seeded?"bibliographic record":"abstract"}, and is labelled so.` : ""}</div>`;
+  </script>
+</body>
+</html>

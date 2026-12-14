@@ -1,0 +1,102 @@
+id: search_retrieval
+name: "Data searching and retrieval"
+blurb: "Finding specific information in massive datasets quickly."
+leaves:
+  - name: "Fast record lookup"
+    algos: ["Hash tables"]
+    dim: time
+    line: "Fetching the record for an exact key in constant expected time, however large the table."
+    when: "Queries are point lookups by exact key and ordering does not matter."
+    kw: ["hash table lookup", "cuckoo hashing", "perfect hashing"]
+    papers:
+      - [pagh2004, 10, "Cuckoo hashing: a dictionary with worst-case constant lookup time using two hash locations per key."]
+      - [carter1979, 9, "Introduces universal hashing, giving expected-time guarantees that do not depend on the input keys."]
+      - [fredman1984, 9, "The two-level perfect hashing scheme: a static table with worst-case constant access in linear space."]
+  - name: "Searching sorted datasets"
+    algos: ["Binary search"]
+    dim: time
+    line: "Locating a key in data kept in sorted order by repeatedly halving the search interval."
+    when: "Data is static or append-mostly, already ordered, and you want lookups without a separate index."
+    kw: ["binary search", "sorted array search", "learned index"]
+    papers:
+      - [khuong2017, 9, "Benchmarks sorted, Eytzinger, B-tree and van Emde Boas array layouts for binary search on modern CPUs."]
+      - [kraska2018, 8, "Proposes learned indexes: models that predict a key's position in sorted data in place of a B-tree."]
+  - name: "Searching unsorted datasets"
+    algos: ["Hash indexing"]
+    dim: time
+    line: "Adding a hash-based index to data with no useful order so lookups avoid a full scan."
+    when: "Records arrive in arbitrary order, cannot be sorted cheaply, and are queried by equality."
+    kw: ["hash index", "dynamic hashing", "hash file organization"]
+    papers:
+      - [fagin1979, 9, "Extendible hashing: a dynamic hash index giving key lookups in at most two page accesses."]
+      - [carter1979, 8, "Universal hash families, the basis for hash indexes with provable expected performance."]
+  - name: "Prefix searching"
+    algos: ["Trie", "Radix tree"]
+    dim: time
+    line: "Finding all keys that begin with a given prefix by walking a tree keyed on successive characters or digits."
+    when: "Queries are autocomplete, longest-prefix match or ordered scans over string or integer keys."
+    kw: ["trie", "radix tree", "longest prefix match"]
+    papers:
+      - [fredkin1960, 10, "Introduces the trie: keys stored along character-by-character paths rather than compared whole."]
+      - [morrison1968, 10, "PATRICIA: the compressed binary radix tree that skips single-child nodes."]
+      - [leis2013, 9, "The adaptive radix tree, with node sizes that adapt to fan-out, designed for main-memory databases."]
+  - name: "Full-text search"
+    algos: ["Inverted index"]
+    dim: time
+    line: "Finding the documents that contain given words by mapping each term to the list of documents it occurs in."
+    when: "Users query large text collections by keywords and expect ranked results in milliseconds."
+    kw: ["inverted index", "posting lists", "text retrieval ranking"]
+    papers:
+      - [zobel2006, 10, "Survey of inverted files: construction, compression and query evaluation for text search engines."]
+      - [brin1998, 9, "Describes the architecture of an early web-scale search engine built on inverted indexes and link analysis."]
+      - [robertson2009, 7, "Sets out the probabilistic relevance framework behind BM25, the standard ranking function over inverted indexes."]
+  - name: "Approximate searching"
+    algos: ["Locality-Sensitive Hashing"]
+    dim: accuracy
+    line: "Returning items close to a query without examining the whole dataset, trading exactness for sublinear time."
+    when: "Exact search is too slow in high dimensions and a near match is as useful as the nearest."
+    kw: ["locality-sensitive hashing", "approximate search", "sublinear similarity search"]
+    papers:
+      - [indyk1998, 10, "Introduces locality-sensitive hashing and sublinear-time approximate nearest-neighbour search."]
+      - [datar2004, 9, "LSH for Euclidean and other lp distances, built on p-stable distributions."]
+      - [andoni2008, 9, "Overview of LSH with a near-optimal scheme for Euclidean space."]
+  - name: "Searching spatial data"
+    algos: ["KD-tree", "R-tree", "Quadtree"]
+    dim: time
+    line: "Answering point, range and neighbour queries over multidimensional coordinates with a space-partitioning index."
+    when: "Records are points or rectangles in two or more dimensions and queries are by region or proximity."
+    kw: ["spatial index", "R-tree", "k-d tree"]
+    papers:
+      - [bentley1975, 10, "Introduces the k-d tree for associative searching on multidimensional keys."]
+      - [guttman1984, 10, "Introduces the R-tree, a dynamic, balanced index of bounding rectangles for spatial data."]
+      - [finkel1974, 10, "Introduces the quadtree for retrieval on composite (two-dimensional) keys."]
+  - name: "Searching time-series data"
+    algos: ["Segment tree", "Time-series indexes"]
+    dim: time
+    line: "Finding the stretches of long time series that match a query pattern or fall in a queried interval."
+    when: "You search many sequences for similar shapes or subsequences, not for single timestamps."
+    kw: ["time series similarity search", "subsequence matching", "time series indexing"]
+    papers:
+      - [faloutsos1994, 9, "Indexes sliding-window features of sequences to find matching subsequences without a full scan."]
+      - [keogh2001, 9, "Piecewise aggregate approximation: reduces series to segment means so they can be indexed for similarity search."]
+      - [lin2007, 8, "SAX: a symbolic representation of time series that supports indexing with a lower-bounding distance."]
+  - name: "Searching distributed datasets"
+    algos: ["Distributed hash tables"]
+    dim: scale
+    line: "Locating the machine that holds a key in a large, changing set of nodes without a central directory."
+    when: "Data is spread over many peers that join and leave, and any node must be able to route a lookup."
+    kw: ["distributed hash table", "peer-to-peer lookup", "key-based routing"]
+    papers:
+      - [stoica2001, 10, "Chord: maps keys to nodes on an identifier ring and resolves lookups in a logarithmic number of hops."]
+      - [maymounkov2002, 9, "Kademlia: a DHT that routes by XOR distance between identifiers."]
+      - [rowstron2001, 9, "Pastry: prefix-based routing and object location for large peer-to-peer overlays."]
+  - name: "Finding similar records"
+    algos: ["KNN", "ANN algorithms"]
+    dim: accuracy
+    line: "Retrieving the k records closest to a query under a distance or similarity measure."
+    when: "The question is which items are most like this one, over vectors or feature tuples."
+    kw: ["k-nearest neighbors", "similarity search", "nearest neighbor query"]
+    papers:
+      - [cover1967, 9, "Founding analysis of the nearest-neighbour rule and its error relative to the Bayes optimum."]
+      - [malkov2018, 9, "HNSW: a layered proximity graph for approximate k-nearest-neighbour search."]
+      - [friedman1977, 8, "Shows k-d trees answer best-match queries in logarithmic expected time."]

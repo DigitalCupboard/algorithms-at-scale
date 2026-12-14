@@ -1,0 +1,122 @@
+id: ml_data
+name: "Machine learning and AI data processing"
+blurb: "Handling massive datasets used for training and inference."
+leaves:
+  - name: "Nearest-neighbor search"
+    algos: ["KD-tree", "HNSW"]
+    dim: time
+    line: "Finding the stored vector closest to a query vector with an index instead of a full scan."
+    when: "Inference needs the closest embeddings or examples and brute force is too slow."
+    kw: ["nearest neighbor index", "k-d tree search", "proximity graph index"]
+    papers:
+      - [friedman1977, 10, "The k-d tree nearest-neighbour algorithm with logarithmic expected search time."]
+      - [malkov2018, 10, "HNSW: hierarchical navigable small-world graphs for approximate nearest-neighbour search."]
+      - [bentley1975, 8, "The k-d tree itself, the classical low-dimensional index."]
+  - name: "High-dimensional similarity search"
+    algos: ["LSH"]
+    dim: accuracy
+    line: "Searching for similar vectors when dimensionality is so high that tree indexes degrade to scans."
+    when: "Vectors have hundreds or thousands of dimensions and provable sublinear search is wanted."
+    kw: ["high-dimensional LSH", "curse of dimensionality", "random projection hashing"]
+    papers:
+      - [indyk1998, 10, "Shows hashing can beat the curse of dimensionality for approximate nearest neighbours."]
+      - [andoni2008, 9, "Near-optimal LSH for Euclidean distance in high dimensions."]
+      - [charikar2002, 8, "Random-hyperplane hashing for cosine similarity."]
+  - name: "Feature selection"
+    algos: ["Greedy algorithms"]
+    dim: time
+    line: "Choosing a small subset of informative features by adding or removing one at a time."
+    when: "There are far more candidate features than the model or budget can use."
+    kw: ["feature subset selection", "greedy forward selection", "submodular maximization"]
+    papers:
+      - [nemhauser1978, 9, "Proves the greedy algorithm is within 1-1/e of optimal for monotone submodular maximisation."]
+      - [peng2005, 9, "mRMR: greedy selection of features with maximal relevance and minimal redundancy."]
+      - [kohavi1997, 9, "Wrapper methods: search feature subsets using the learner itself as the evaluator."]
+  - name: "Clustering massive datasets"
+    algos: ["Mini-batch K-means"]
+    dim: scale
+    line: "Grouping very large numbers of points by updating cluster centres from small random batches."
+    when: "Full passes of Lloyd's algorithm over the data are too slow."
+    kw: ["mini-batch k-means", "scalable clustering", "k-means initialization"]
+    papers:
+      - [sculley2010, 10, "Mini-batch k-means for web-scale clustering."]
+      - [bahmani2012, 9, "k-means||: a parallel initialisation that needs only a few passes over the data."]
+      - [zhang1996, 8, "BIRCH: clustering very large databases in one scan with a compact feature tree."]
+  - name: "Large-scale classification"
+    algos: ["Distributed learning algorithms"]
+    dim: scale
+    line: "Training classifiers on datasets too large for one machine by distributing the optimisation."
+    when: "Training data or model size exceeds a single node."
+    kw: ["distributed training", "scalable gradient boosting", "distributed optimization"]
+    papers:
+      - [chen2016, 9, "XGBoost: scalable tree boosting with sparsity-aware and out-of-core computation."]
+      - [boyd2011, 9, "ADMM as a general method for distributed optimisation and statistical learning."]
+      - [bottou2018, 8, "Review of optimisation methods for large-scale machine learning, centred on stochastic gradient methods."]
+  - name: "Efficient training data sampling"
+    algos: ["Reservoir sampling"]
+    dim: space
+    line: "Drawing a uniform or weighted random sample from data of unknown or unbounded size in one pass."
+    when: "You need a fixed-size sample of a stream or a file too large to index."
+    kw: ["reservoir sampling", "one-pass random sample", "weighted sampling"]
+    papers:
+      - [vitter1985, 10, "Reservoir sampling algorithms for a uniform sample in one pass with fixed memory."]
+      - [efraimidis2006, 9, "Weighted random sampling with a reservoir."]
+  - name: "Dimensionality reduction"
+    algos: ["PCA", "Randomized SVD"]
+    dim: time
+    line: "Projecting data onto far fewer dimensions while preserving most of its variance or pairwise distances."
+    when: "Feature vectors are too wide to store, visualise or learn from efficiently."
+    kw: ["principal component analysis", "randomized SVD", "random projection"]
+    papers:
+      - [halko2011, 10, "Randomised algorithms for low-rank matrix approximation, including randomised SVD."]
+      - [pearson1901, 9, "The original formulation of principal component analysis."]
+      - [achlioptas2003, 8, "Sparse random projections that preserve distances using only simple coin flips."]
+  - name: "Finding patterns"
+    algos: ["Frequent itemset mining"]
+    dim: time
+    line: "Discovering sets of items that co-occur often enough to serve as features or rules."
+    when: "Transactions or events are sets and co-occurrence is the signal you want to learn from."
+    kw: ["frequent pattern mining", "itemset features", "co-occurrence patterns"]
+    papers:
+      - [han2000, 9, "FP-growth: mines frequent patterns from a compact prefix tree without candidate generation."]
+      - [agrawal1993, 9, "Poses the problem of mining association rules between itemsets in large databases."]
+  - name: "Recommendation systems"
+    algos: ["Collaborative filtering"]
+    dim: scale
+    line: "Predicting what a user will like from the behaviour of many other users."
+    when: "You have a large, sparse user-item interaction matrix and little content metadata."
+    kw: ["collaborative filtering", "matrix factorization", "item-based recommendation"]
+    papers:
+      - [sarwar2001, 10, "Item-based collaborative filtering, computing item-item similarities offline."]
+      - [koren2009, 10, "Matrix factorisation for recommender systems."]
+      - [linden2003, 9, "Amazon's item-to-item collaborative filtering at production scale."]
+  - name: "Similarity computation"
+    algos: ["Vector indexes"]
+    dim: time
+    line: "Computing or approximating distances between very many vector pairs quickly, often on compressed codes."
+    when: "The cost of evaluating similarities, not of finding candidates, dominates."
+    kw: ["product quantization", "all-pairs similarity", "vector database"]
+    papers:
+      - [jegou2011, 9, "Product quantisation: compact codes that allow fast approximate distance computation."]
+      - [bayardo2007, 9, "Exact all-pairs similarity search using index pruning."]
+      - [wang2021, 8, "Milvus: a data management system built around vector indexes."]
+  - name: "Approximate nearest neighbors"
+    algos: ["HNSW", "IVF"]
+    dim: accuracy
+    line: "Retrieving almost-nearest vectors from billions with graph or inverted-file indexes at a tunable recall."
+    when: "You serve embedding search at scale and can trade a little recall for large speedups."
+    kw: ["approximate nearest neighbor", "inverted file index", "billion-scale vector search"]
+    papers:
+      - [malkov2018, 10, "HNSW, the graph index most vector databases use."]
+      - [johnson2019, 9, "FAISS on GPUs: billion-scale similarity search with inverted files and product quantisation."]
+      - [babenko2015, 9, "The inverted multi-index, a finer partition of the space for IVF-style search."]
+  - name: "Streaming model updates"
+    algos: ["Online learning"]
+    dim: throughput
+    line: "Updating a model one example or mini-batch at a time as data arrives, instead of retraining from scratch."
+    when: "Data arrives continuously or is too large to revisit."
+    kw: ["online learning", "stochastic gradient descent", "incremental model update"]
+    papers:
+      - [robbins1951, 9, "The stochastic approximation method that underlies stochastic gradient descent."]
+      - [bottou2010, 9, "Argues for stochastic gradient descent as the method of choice when data is abundant."]
+      - [mcmahan2013, 9, "FTRL-Proximal online learning in a production click-prediction system."]

@@ -1,0 +1,122 @@
+id: streaming
+name: "Data streaming and real-time processing"
+blurb: "Processing data continuously without storing everything in memory."
+leaves:
+  - name: "Counting streaming events"
+    algos: ["Count-Min Sketch"]
+    dim: space
+    line: "Estimating per-key event counts in a stream with a small array of counters shared by all keys."
+    when: "Keys are too numerous for exact counters and a small overestimate per key is acceptable."
+    kw: ["Count-Min sketch", "stream frequency estimation", "sketch counters"]
+    papers:
+      - [cormode2005, 10, "Introduces the Count-Min sketch for point, range and inner-product queries over streams."]
+      - [charikar2004, 9, "Count Sketch: the earlier unbiased frequency sketch that Count-Min simplifies."]
+      - [alon1999, 8, "Establishes the small-space sketching approach for frequency statistics of a stream."]
+  - name: "Tracking unique elements"
+    algos: ["HyperLogLog"]
+    dim: accuracy
+    line: "Maintaining a running estimate of how many distinct keys a stream has contained so far."
+    when: "You report unique users or flows continuously and cannot keep the set of all keys seen."
+    kw: ["streaming cardinality", "distinct count sketch", "unique visitors estimation"]
+    papers:
+      - [flajolet2007, 10, "HyperLogLog: near-optimal cardinality estimation in a single pass and a few kilobytes."]
+      - [heule2013, 9, "Practical improvements to HyperLogLog for accuracy at small cardinalities and for lower memory."]
+      - [flajolet1985, 8, "The original probabilistic counting method for distinct elements."]
+  - name: "Finding frequent events"
+    algos: ["Misra-Gries"]
+    dim: space
+    line: "Reporting the events that make up more than a given share of a stream using a bounded set of counters."
+    when: "You watch for hot keys, top talkers or trending items in one pass."
+    kw: ["Misra-Gries summary", "streaming heavy hitters", "frequent items in streams"]
+    papers:
+      - [misra1982, 10, "The counter-based algorithm for finding repeated elements that streaming heavy-hitter methods build on."]
+      - [metwally2005, 9, "Space-Saving, a counter-based refinement with guaranteed error per reported item."]
+      - [cormode2008, 9, "Head-to-head evaluation of frequent-item algorithms on streams."]
+  - name: "Detecting recent activity"
+    algos: ["Sliding window"]
+    dim: space
+    line: "Answering questions about only the last N events or last T seconds of a stream as old data expires."
+    when: "Only recent behaviour matters and stale events must stop influencing the answer."
+    kw: ["sliding window model", "window statistics", "exponential histogram"]
+    papers:
+      - [datar2002, 10, "Introduces the sliding-window model and exponential histograms for counting over the last N elements."]
+      - [arasu2004, 9, "Approximate counts and quantiles over sliding windows in small space."]
+      - [li2005, 8, "Panes: shares sub-aggregates between overlapping windows so each tuple is processed once."]
+  - name: "Maintaining recent records"
+    algos: ["Circular buffer"]
+    dim: throughput
+    line: "Keeping the most recent items in a fixed-size ring that overwrites the oldest entry on each append."
+    when: "You need the last N records available at constant cost and bounded memory."
+    kw: ["ring buffer", "bounded queue", "window state buffer"]
+    papers:
+      - [tangwongsan2015, 7, "Keeps a window of recent items as a flat tree of partial aggregates, updated incrementally as items arrive and expire."]
+      - [michael1996, 6, "Non-blocking and two-lock FIFO queue algorithms, the reference designs for handing items from producers to consumers."]
+  - name: "Real-time top-K"
+    algos: ["Min-heap"]
+    dim: throughput
+    line: "Keeping the current k highest-scoring items of a stream up to date as each new event arrives."
+    when: "A leaderboard or trending list must refresh continuously."
+    kw: ["continuous top-k", "streaming top-k", "top-k monitoring"]
+    papers:
+      - [metwally2005, 9, "Maintains top-k elements of a stream alongside frequent items using Space-Saving counters."]
+      - [mouratidis2006, 9, "Continuous monitoring of top-k queries over sliding windows."]
+      - [fagin2003, 7, "The threshold algorithm, the classical basis for early-terminating top-k evaluation."]
+  - name: "Stream aggregation"
+    algos: ["Online algorithms"]
+    dim: throughput
+    line: "Computing sums, counts and other aggregates incrementally so each event updates the result once."
+    when: "Aggregates must be emitted continuously and recomputing from scratch per event is too slow."
+    kw: ["incremental aggregation", "continuous queries", "streaming aggregate operators"]
+    papers:
+      - [arasu2006, 9, "Defines CQL and its semantics for continuous queries, including windowed aggregation, over streams."]
+      - [tangwongsan2015, 9, "A general framework for incremental sliding-window aggregation, including non-invertible functions."]
+      - [hellerstein1997, 8, "Online aggregation, where the estimate refines as more tuples are consumed."]
+  - name: "Approximate median"
+    algos: ["Quantile sketches"]
+    dim: accuracy
+    line: "Tracking the median and other quantiles of a stream from a summary far smaller than the data."
+    when: "You monitor latency percentiles or medians continuously and cannot retain every value."
+    kw: ["streaming quantiles", "quantile summary", "mergeable quantile sketch"]
+    papers:
+      - [greenwald2001, 10, "The Greenwald-Khanna summary for one-pass quantiles with guaranteed rank error."]
+      - [karnin2016, 9, "KLL: a randomised mergeable quantile sketch with optimal space."]
+      - [masson2019, 9, "DDSketch: a fully mergeable quantile sketch with relative-error guarantees."]
+  - name: "Event deduplication"
+    algos: ["Bloom filters"]
+    dim: space
+    line: "Dropping events that were already seen in the stream without storing every past event identifier."
+    when: "Upstream systems may deliver the same event more than once and memory for a seen-set is limited."
+    kw: ["stream duplicate detection", "stable Bloom filter", "click stream deduplication"]
+    papers:
+      - [metwally2005b, 10, "Detects duplicate clicks in streams using Bloom-filter structures over windows."]
+      - [deng2006, 10, "Stable Bloom filters, which continuously evict stale information so unbounded streams can be deduplicated."]
+      - [fan2014, 7, "Cuckoo filters, an alternative seen-set structure that supports deleting expired entries."]
+  - name: "Detecting sudden changes"
+    algos: ["Change-point detection"]
+    dim: accuracy
+    line: "Raising an alarm as soon as the statistical behaviour of a stream shifts."
+    when: "You watch a live metric for a level shift or drift and must react while it happens."
+    kw: ["online change detection", "CUSUM", "concept drift detection"]
+    papers:
+      - [page1954, 10, "Introduces the cumulative-sum (CUSUM) scheme for detecting a change in a monitored process."]
+      - [bifet2007, 9, "ADWIN: an adaptive sliding window that shrinks when the stream's distribution changes."]
+      - [killick2012, 8, "PELT: exact detection of multiple changepoints at linear computational cost."]
+  - name: "Event ordering"
+    algos: ["Priority queues"]
+    dim: throughput
+    line: "Delivering events in timestamp or causal order even though they are produced concurrently on many machines."
+    when: "Consumers need a consistent order of events and arrival order cannot be trusted."
+    kw: ["event ordering", "logical clocks", "timestamp priority queue"]
+    papers:
+      - [lamport1978, 9, "Defines logical clocks and the happened-before relation for ordering events in a distributed system."]
+      - [brown1988, 9, "Calendar queues: a priority queue with constant expected time per operation for timestamp-ordered event sets."]
+  - name: "Processing out-of-order events"
+    algos: ["Watermark and window algorithms"]
+    dim: throughput
+    line: "Producing correct windowed results when events arrive late or out of sequence relative to their event time."
+    when: "Event time and arrival time diverge and windows must still close with the right contents."
+    kw: ["watermarks", "event-time windowing", "late data handling"]
+    papers:
+      - [akidau2015, 10, "The Dataflow model: windowing, watermarks and triggers for unbounded, out-of-order data."]
+      - [li2008, 10, "Out-of-order processing with punctuations in place of in-order buffering."]
+      - [akidau2013, 9, "MillWheel: a stream processor with low watermarks and exactly-once delivery."]

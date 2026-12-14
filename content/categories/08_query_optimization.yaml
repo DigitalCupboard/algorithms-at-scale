@@ -1,0 +1,123 @@
+id: query_optimization
+name: "Database query optimization"
+blurb: "Improving the speed of queries over enormous databases."
+leaves:
+  - name: "Query execution optimization"
+    algos: ["Cost-based optimization"]
+    dim: time
+    line: "Choosing among equivalent execution strategies by estimating what each will cost on the actual data."
+    when: "The same query can run orders of magnitude faster or slower depending on the plan chosen."
+    kw: ["cost-based optimizer", "cardinality estimation", "query optimizer"]
+    papers:
+      - [selinger1979, 10, "The System R optimizer: cost-based access path selection using statistics and selectivity estimates."]
+      - [chaudhuri1998, 9, "Overview of query optimisation: search space, cost estimation and enumeration."]
+      - [leis2015, 9, "Measures how cardinality misestimates, more than cost models, drive bad plans in real optimizers."]
+  - name: "Join optimization"
+    algos: ["Hash join", "Merge join"]
+    dim: time
+    line: "Picking and tuning the join algorithm so matching rows are found without comparing every pair."
+    when: "A join dominates query time and the choice between hashing and sorting matters."
+    kw: ["hash join", "sort-merge join", "join algorithm performance"]
+    papers:
+      - [mishra1992, 9, "Survey of join processing in relational databases."]
+      - [balkesen2013, 9, "Tunes main-memory hash joins to multicore hardware and compares hardware-conscious variants."]
+      - [kim2009, 9, "Compares sort-merge and hash joins on multicore CPUs with SIMD."]
+  - name: "Index selection"
+    algos: ["B-tree", "Bitmap index"]
+    dim: time
+    line: "Deciding which indexes to build for a workload under a storage and maintenance budget."
+    when: "Queries are slow for want of an index, but every extra index costs space and slows writes."
+    kw: ["index selection problem", "physical database design", "index advisor"]
+    papers:
+      - [kossmann2020, 9, "Experimental evaluation of index selection algorithms under a common framework."]
+      - [finkelstein1988, 9, "Physical database design for relational systems, including automated index choice."]
+      - [chan1998, 8, "Design space and evaluation of bitmap indexes for selection queries."]
+  - name: "Query plan optimization"
+    algos: ["Dynamic programming"]
+    dim: time
+    line: "Searching the space of join orders efficiently by building optimal plans for subsets of tables bottom-up."
+    when: "A query joins many tables and the join order decides its cost."
+    kw: ["join ordering", "dynamic programming plan enumeration", "plan search space"]
+    papers:
+      - [moerkotte2008, 10, "DPhyp: dynamic-programming join enumeration that handles complex predicates efficiently."]
+      - [selinger1979, 9, "Introduces bottom-up dynamic programming over join orders with interesting orders."]
+      - [graefe1993b, 8, "The Volcano optimizer generator: extensible, top-down plan search with memoisation."]
+  - name: "Range queries"
+    algos: ["B+ tree", "Segment tree"]
+    dim: io
+    line: "Returning all rows whose key lies in an interval by seeking to the start and scanning in order."
+    when: "Predicates are BETWEEN, inequalities or prefixes over an ordered attribute."
+    kw: ["range scan", "B+-tree range query", "ordered index scan"]
+    papers:
+      - [comer1979, 9, "Explains how B+-trees support sequential range processing through linked leaves."]
+      - [bayer1977, 8, "Prefix B-trees: shortened separator keys raise fan-out and speed up range access."]
+      - [rao2000, 8, "Cache-sensitive B+-trees for main memory, improving search and scan cache behaviour."]
+  - name: "Fast filtering"
+    algos: ["Bloom filters"]
+    dim: time
+    line: "Discarding rows or blocks that cannot match before doing the expensive work of joining or reading them."
+    when: "Most probed rows or files will not qualify and a cheap pre-test can skip them."
+    kw: ["Bloom filter join", "semi-join reduction", "predicate pushdown filter"]
+    papers:
+      - [mullin1990, 9, "Uses Bloom filters as semijoins to cut the data shipped in distributed joins."]
+      - [putze2009, 9, "Blocked and other cache-efficient Bloom filter variants for high-throughput filtering."]
+      - [lang2019, 9, "Compares Bloom and cuckoo filters for overall query throughput and maps when each wins."]
+  - name: "Multi-column filtering"
+    algos: ["Composite indexes"]
+    dim: time
+    line: "Indexing several attributes together so conjunctive predicates are answered from one structure."
+    when: "Queries filter on combinations of columns and single-column indexes are not selective enough."
+    kw: ["composite index", "multi-attribute index", "multidimensional access method"]
+    papers:
+      - [nievergelt1984, 9, "The grid file: a symmetric multikey structure with two-access retrieval."]
+      - [lomet1990, 9, "The hB-tree: a multiattribute index with good guaranteed performance."]
+      - [gaede1998, 8, "Survey of multidimensional access methods."]
+  - name: "Sorting query results"
+    algos: ["External merge sort"]
+    dim: io
+    line: "Producing ORDER BY output, or sorted input for merge joins and grouping, when the result exceeds memory."
+    when: "A query must return or consume rows in order and no suitable index order exists."
+    kw: ["ORDER BY execution", "database sort operator", "sort memory management"]
+    papers:
+      - [graefe2006, 10, "Comprehensive survey of sort implementation inside database engines."]
+      - [nyberg1995, 8, "AlphaSort: cache-aware techniques for fast external sorting of records."]
+  - name: "Aggregation optimization"
+    algos: ["Hash aggregation"]
+    dim: time
+    line: "Speeding up GROUP BY by pre-aggregating early, choosing hash versus sort, and keeping state cache-resident."
+    when: "Aggregation, not scanning, is where a query spends its time."
+    kw: ["aggregation operator", "pre-aggregation", "group-by pushdown"]
+    papers:
+      - [larson2002, 9, "Partial pre-aggregation below joins and exchanges to shrink intermediate results."]
+      - [muller2015, 9, "A cache-efficient aggregation operator unifying hashing and sorting."]
+      - [graefe1993, 8, "Covers aggregation and duplicate-removal algorithms in query execution."]
+  - name: "Query caching"
+    algos: ["LRU", "LFU"]
+    dim: throughput
+    line: "Keeping hot pages or results in memory, with a replacement policy tuned to database access patterns."
+    when: "Repeated queries hit the same pages and the buffer pool is smaller than the hot set."
+    kw: ["buffer pool replacement", "LRU-K", "cache admission policy"]
+    papers:
+      - [oneil1993, 10, "LRU-K: evicts by the K-th most recent reference, separating hot from briefly touched pages."]
+      - [einziger2017, 9, "TinyLFU: a compact frequency sketch used as a cache admission filter."]
+      - [megiddo2004, 8, "ARC: self-tuning between recency and frequency without workload-specific parameters."]
+  - name: "Database partitioning"
+    algos: ["Range partitioning", "Hash partitioning"]
+    dim: scale
+    line: "Dividing tables horizontally or vertically so queries touch only the relevant fragments."
+    when: "Tables are large enough that pruning partitions is the main lever on scan cost."
+    kw: ["table partitioning", "vertical partitioning", "partition pruning"]
+    papers:
+      - [agrawal2004, 10, "Integrates vertical and horizontal partitioning into automated physical design."]
+      - [navathe1984, 9, "Algorithms for vertical partitioning based on attribute affinity."]
+      - [curino2010, 8, "Workload-driven partitioning that keeps co-accessed tuples together."]
+  - name: "Materialized view maintenance"
+    algos: ["Incremental view maintenance"]
+    dim: time
+    line: "Updating stored query results by applying only the changes to the base tables instead of recomputing."
+    when: "Precomputed views speed up reads but the underlying data keeps changing."
+    kw: ["incremental view maintenance", "materialized views", "delta propagation"]
+    papers:
+      - [gupta1993, 10, "Counting and DRed algorithms for maintaining views incrementally, including recursive ones."]
+      - [blakeley1986, 10, "Derives when and how a materialised view can be updated from base-table changes alone."]
+      - [harinarayan1996, 7, "Chooses which aggregate views are worth materialising in the first place."]
