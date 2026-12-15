@@ -92,7 +92,7 @@
     const esc = s => (s==null?"":String(s)).replace(/[&<>"]/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
     const totalSubs = cats.reduce((a,c)=>a+c.subs.length,0);
 
-    document.getElementById("kicker").textContent = "The Review · built " + R.generated;
+    document.getElementById("kicker").textContent = "The Review · built " + (R.refreshed || R.generated);
 
     document.getElementById("stats").innerHTML = `
       <div class="stat"><b>${cats.length}</b><span>Categories</span></div>

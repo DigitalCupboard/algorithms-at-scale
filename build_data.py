@@ -204,7 +204,11 @@ def build(corpus, meta, excerpts):
 
     all_placed = [p for c in categories for s in c["subs"] for p in s["papers"]]
     return {
+        # Two different dates. "generated" is when the papers were last SELECTED
+        # (a discovery run, which is also what `model` belongs to); "refreshed" is
+        # when the data was last rebuilt, which a citation refresh moves too.
         "generated": fmt(last.get("finished_at") or corpus.get("corpus_updated_at")),
+        "refreshed": fmt(corpus.get("corpus_updated_at") or last.get("finished_at")),
         "model": last.get("llm_model") or "",
         "taxonomy_version": corpus.get("taxonomy_version", ""),
         "totalPapers": total,  # placements (matches per-category sums)
