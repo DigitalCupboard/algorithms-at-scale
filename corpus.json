@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "taxonomy_version": "1.0",
-  "corpus_updated_at": "2026-12-15T10:14:55.420889+00:00",
+  "corpus_updated_at": "2026-12-18T00:16:58.995146+00:00",
   "runs": [
     {
       "run_id": "1149d025-0c1d-4367-ba53-41d3d0da2830",
@@ -281,7 +281,7 @@
       "year": 1996,
       "publication_date": null,
       "venue": "Acta Informatica",
-      "citation_count": 1676,
+      "citation_count": 1677,
       "doi": "10.1007/s002360050048",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -315,7 +315,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/978-3-642-48354-7_3",
@@ -363,7 +363,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1561/9781601984838",
@@ -410,7 +410,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/365628.365655",
@@ -423,7 +423,7 @@
       "year": 1965,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 359,
+      "citation_count": 360,
       "doi": "10.1145/365628.365655",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -446,7 +446,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/3-540-60368-9_19",
@@ -462,7 +462,7 @@
       "year": 1995,
       "publication_date": null,
       "venue": "Lecture Notes in Computer Science",
-      "citation_count": 667,
+      "citation_count": 669,
       "doi": "10.1007/3-540-60368-9_19",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -485,7 +485,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/sfcs.1989.63533",
@@ -498,7 +498,7 @@
       "year": 1989,
       "publication_date": null,
       "venue": "30th Annual Symposium on Foundations of Computer Science",
-      "citation_count": 882,
+      "citation_count": 883,
       "doi": "10.1109/sfcs.1989.63533",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -521,7 +521,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/356989.357000",
@@ -560,7 +560,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1216370.1216372",
@@ -574,7 +574,7 @@
       "year": 2007,
       "publication_date": null,
       "venue": "ACM Computing Surveys",
-      "citation_count": 854,
+      "citation_count": 856,
       "doi": "10.1145/1216370.1216372",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -597,7 +597,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/jproc.2016.2571298",
@@ -652,7 +652,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2078861.2078864",
@@ -700,7 +700,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/502051.502052",
@@ -737,7 +737,7 @@
           "generated_at": "2026-12-08T18:43:24.442186Z"
         }
       ],
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/jrproc.1952.273898",
@@ -750,7 +750,7 @@
       "year": 1952,
       "publication_date": null,
       "venue": "Proceedings of the IRE",
-      "citation_count": 8072,
+      "citation_count": 8082,
       "doi": "10.1109/jrproc.1952.273898",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -784,7 +784,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/mc.1984.1659158",
@@ -797,7 +797,7 @@
       "year": 1984,
       "publication_date": null,
       "venue": "Computer",
-      "citation_count": 2687,
+      "citation_count": 2690,
       "doi": "10.1109/mc.1984.1659158",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -831,7 +831,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tit.1966.1053907",
@@ -844,7 +844,7 @@
       "year": 1966,
       "publication_date": null,
       "venue": "IEEE Transactions on Information Theory",
-      "citation_count": 1409,
+      "citation_count": 1410,
       "doi": "10.1109/tit.1966.1053907",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -878,7 +878,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/320083.320092",
@@ -928,7 +928,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/253262.253268",
@@ -965,7 +965,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1002/spe.2325",
@@ -1026,7 +1026,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/48529.48535",
@@ -1040,7 +1040,7 @@
       "year": 1988,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 1447,
+      "citation_count": 1450,
       "doi": "10.1145/48529.48535",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1085,7 +1085,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/384192.384193",
@@ -1132,7 +1132,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/s00453-003-1021-x",
@@ -1179,7 +1179,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/356770.356776",
@@ -1192,7 +1192,7 @@
       "year": 1979,
       "publication_date": null,
       "venue": "ACM Computing Surveys",
-      "citation_count": 2318,
+      "citation_count": 2320,
       "doi": "10.1145/356770.356776",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1226,7 +1226,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2786.2793",
@@ -1240,7 +1240,7 @@
       "year": 1985,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 2501,
+      "citation_count": 2502,
       "doi": "10.1145/2786.2793",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1263,7 +1263,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/mc.2004.1297303",
@@ -1311,7 +1311,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1147/sj.52.0078",
@@ -1324,7 +1324,7 @@
       "year": 1966,
       "publication_date": null,
       "venue": "IBM Systems Journal",
-      "citation_count": 2087,
+      "citation_count": 2089,
       "doi": "10.1147/sj.52.0078",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1347,7 +1347,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/362686.362692",
@@ -1360,7 +1360,7 @@
       "year": 1970,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 8787,
+      "citation_count": 8792,
       "doi": "10.1145/362686.362692",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1394,7 +1394,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2674005.2674994",
@@ -1410,7 +1410,7 @@
       "year": 2014,
       "publication_date": null,
       "venue": "Proceedings of the 10th ACM International on Conference on emerging Networking Experiments and Technologies",
-      "citation_count": 975,
+      "citation_count": 979,
       "doi": "10.1145/2674005.2674994",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1444,7 +1444,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/j.jalgor.2003.12.002",
@@ -1458,7 +1458,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "Journal of Algorithms",
-      "citation_count": 1292,
+      "citation_count": 1294,
       "doi": "10.1016/j.jalgor.2003.12.002",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1481,7 +1481,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/0022-0000(79)90044-8",
@@ -1495,7 +1495,7 @@
       "year": 1979,
       "publication_date": null,
       "venue": "Journal of Computer and System Sciences",
-      "citation_count": 2725,
+      "citation_count": 2729,
       "doi": "10.1016/0022-0000(79)90044-8",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1529,7 +1529,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/828.1884",
@@ -1544,7 +1544,7 @@
       "year": 1984,
       "publication_date": null,
       "venue": "Journal of the ACM",
-      "citation_count": 935,
+      "citation_count": 937,
       "doi": "10.1145/828.1884",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1567,7 +1567,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3183713.3196909",
@@ -1584,7 +1584,7 @@
       "year": 2018,
       "publication_date": null,
       "venue": "Proceedings of the 2018 International Conference on Management of Data",
-      "citation_count": 1505,
+      "citation_count": 1508,
       "doi": "10.1145/3183713.3196909",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1607,7 +1607,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3053370",
@@ -1644,7 +1644,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/367390.367400",
@@ -1657,7 +1657,7 @@
       "year": 1960,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 1382,
+      "citation_count": 1386,
       "doi": "10.1145/367390.367400",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1680,7 +1680,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/321479.321481",
@@ -1716,7 +1716,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/icde.2013.6544812",
@@ -1754,7 +1754,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/s0169-7552(98)00110-x",
@@ -1768,7 +1768,7 @@
       "year": 1998,
       "publication_date": null,
       "venue": "Computer Networks and ISDN Systems",
-      "citation_count": 18301,
+      "citation_count": 18312,
       "doi": "10.1016/s0169-7552(98)00110-x",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1802,7 +1802,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1132956.1132959",
@@ -1816,7 +1816,7 @@
       "year": 2006,
       "publication_date": null,
       "venue": "ACM Computing Surveys",
-      "citation_count": 1321,
+      "citation_count": 1322,
       "doi": "10.1145/1132956.1132959",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1839,7 +1839,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1561/1500000019",
@@ -1853,7 +1853,7 @@
       "year": 2009,
       "publication_date": null,
       "venue": "Foundations and Trends® in Information Retrieval",
-      "citation_count": 8706,
+      "citation_count": 8764,
       "doi": "10.1561/1500000019",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1876,7 +1876,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/276698.276876",
@@ -1890,7 +1890,7 @@
       "year": 1998,
       "publication_date": null,
       "venue": "Proceedings of the thirtieth annual ACM symposium on Theory of computing - STOC '98",
-      "citation_count": 5504,
+      "citation_count": 5508,
       "doi": "10.1145/276698.276876",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1924,7 +1924,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/997817.997857",
@@ -1940,7 +1940,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "Proceedings of the twentieth annual symposium on Computational geometry",
-      "citation_count": 3572,
+      "citation_count": 3574,
       "doi": "10.1145/997817.997857",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -1963,7 +1963,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1327452.1327494",
@@ -1977,7 +1977,7 @@
       "year": 2008,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 1487,
+      "citation_count": 1489,
       "doi": "10.1145/1327452.1327494",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2011,7 +2011,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/361002.361007",
@@ -2024,7 +2024,7 @@
       "year": 1975,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 9510,
+      "citation_count": 9524,
       "doi": "10.1145/361002.361007",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2058,7 +2058,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/971697.602266",
@@ -2094,7 +2094,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/bf00288933",
@@ -2108,7 +2108,7 @@
       "year": 1974,
       "publication_date": null,
       "venue": "Acta Informatica",
-      "citation_count": 2499,
+      "citation_count": 2502,
       "doi": "10.1007/bf00288933",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2131,7 +2131,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/pl00011669",
@@ -2147,7 +2147,7 @@
       "year": 2001,
       "publication_date": null,
       "venue": "Knowledge and Information Systems",
-      "citation_count": 1853,
+      "citation_count": 1854,
       "doi": "10.1007/pl00011669",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2170,7 +2170,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/191843.191925",
@@ -2208,7 +2208,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/s10618-007-0064-z",
@@ -2224,7 +2224,7 @@
       "year": 2007,
       "publication_date": null,
       "venue": "Data Mining and Knowledge Discovery",
-      "citation_count": 1974,
+      "citation_count": 1976,
       "doi": "10.1007/s10618-007-0064-z",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2247,7 +2247,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tnet.2002.808407",
@@ -2266,7 +2266,7 @@
       "year": 2003,
       "publication_date": null,
       "venue": "IEEE/ACM Transactions on Networking",
-      "citation_count": 3171,
+      "citation_count": 3170,
       "doi": "10.1109/tnet.2002.808407",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2289,7 +2289,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/3-540-45518-3_18",
@@ -2326,7 +2326,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/3-540-45748-8_5",
@@ -2340,7 +2340,7 @@
       "year": 2002,
       "publication_date": null,
       "venue": "Lecture Notes in Computer Science",
-      "citation_count": 3505,
+      "citation_count": 3510,
       "doi": "10.1007/3-540-45748-8_5",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2363,7 +2363,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tit.1967.1053964",
@@ -2377,7 +2377,7 @@
       "year": 1967,
       "publication_date": null,
       "venue": "IEEE Transactions on Information Theory",
-      "citation_count": 21759,
+      "citation_count": 21818,
       "doi": "10.1109/tit.1967.1053964",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2400,7 +2400,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tpami.2018.2889473",
@@ -2414,7 +2414,7 @@
       "year": 2020,
       "publication_date": null,
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "citation_count": 4094,
+      "citation_count": 4118,
       "doi": "10.1109/tpami.2018.2889473",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2459,7 +2459,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/355744.355745",
@@ -2474,7 +2474,7 @@
       "year": 1977,
       "publication_date": null,
       "venue": "ACM Transactions on Mathematical Software",
-      "citation_count": 3478,
+      "citation_count": 3483,
       "doi": "10.1145/355744.355745",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2508,7 +2508,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1093/comjnl/5.1.10",
@@ -2521,7 +2521,7 @@
       "year": 1962,
       "publication_date": null,
       "venue": "The Computer Journal",
-      "citation_count": 1292,
+      "citation_count": 1293,
       "doi": "10.1093/comjnl/5.1.10",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2544,7 +2544,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/0217049",
@@ -2557,7 +2557,7 @@
       "year": 1988,
       "publication_date": null,
       "venue": "SIAM Journal on Computing",
-      "citation_count": 806,
+      "citation_count": 807,
       "doi": "10.1137/0217049",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2591,7 +2591,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1807167.1807207",
@@ -2644,7 +2644,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1132960.1132964",
@@ -2702,7 +2702,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/bf01354877",
@@ -2753,7 +2753,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1006/jcss.1998.1580",
@@ -2791,7 +2791,7 @@
           "generated_at": "2026-12-08T18:43:24.442186Z"
         }
       ],
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/113379.113380",
@@ -2843,7 +2843,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/321592.321600",
@@ -2880,7 +2880,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/pdis.1991.183115",
@@ -2929,7 +2929,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/sfcs.1978.3",
@@ -2943,7 +2943,7 @@
       "year": 1978,
       "publication_date": null,
       "venue": "19th Annual Symposium on Foundations of Computer Science (sfcs 1978)",
-      "citation_count": 847,
+      "citation_count": 848,
       "doi": "10.1109/sfcs.1978.3",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -2966,7 +2966,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/78973.78977",
@@ -3002,7 +3002,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/bf00289509",
@@ -3038,7 +3038,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/s0022-0000(03)00026-6",
@@ -3087,7 +3087,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/366622.366647",
@@ -3123,7 +3123,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1391729.1391730",
@@ -3161,7 +3161,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/28869.28874",
@@ -3175,7 +3175,7 @@
       "year": 1987,
       "publication_date": null,
       "venue": "Journal of the ACM",
-      "citation_count": 3190,
+      "citation_count": 3193,
       "doi": "10.1145/28869.28874",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3209,7 +3209,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/512274.3734138",
@@ -3256,7 +3256,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/359460.359478",
@@ -3303,7 +3303,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/s0022-0000(73)80033-9",
@@ -3320,7 +3320,7 @@
       "year": 1973,
       "publication_date": null,
       "venue": "Journal of Computer and System Sciences",
-      "citation_count": 1496,
+      "citation_count": 1498,
       "doi": "10.1016/s0022-0000(73)80033-9",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3354,7 +3354,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/0304-3975(80)90061-4",
@@ -3413,7 +3413,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/360680.360691",
@@ -3461,7 +3461,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2588555.2593662",
@@ -3498,7 +3498,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/351827.384249",
@@ -3544,7 +3544,7 @@
           "generated_at": "2026-12-08T18:43:24.442186Z"
         }
       ],
-      "last_refreshed": "2026-12-15",
+      "last_refreshed": "2026-12-18",
       "citation_source": "semantic_scholar"
     },
     {
@@ -3583,7 +3583,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/152610.152611",
@@ -3641,7 +3641,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/j.jalgor.2003.12.001",
@@ -3655,7 +3655,7 @@
       "year": 2005,
       "publication_date": null,
       "venue": "Journal of Algorithms",
-      "citation_count": 2618,
+      "citation_count": 2619,
       "doi": "10.1016/j.jalgor.2003.12.001",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3689,7 +3689,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2723372.2747644",
@@ -3751,7 +3751,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1006/jcss.1997.1545",
@@ -3766,7 +3766,7 @@
       "year": 1999,
       "publication_date": null,
       "venue": "Journal of Computer and System Sciences",
-      "citation_count": 1346,
+      "citation_count": 1347,
       "doi": "10.1006/jcss.1997.1545",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3800,7 +3800,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/s0304-3975(03)00400-6",
@@ -3849,7 +3849,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1561/9781601985170",
@@ -3896,7 +3896,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/0167-6423(82)90012-0",
@@ -3910,7 +3910,7 @@
       "year": 1982,
       "publication_date": null,
       "venue": "Science of Computer Programming",
-      "citation_count": 642,
+      "citation_count": 644,
       "doi": "10.1016/0167-6423(82)90012-0",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -3944,7 +3944,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/978-3-540-30570-5_27",
@@ -3959,7 +3959,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "Lecture Notes in Computer Science",
-      "citation_count": 835,
+      "citation_count": 836,
       "doi": "10.1007/978-3-540-30570-5_27",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4004,7 +4004,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/1454159.1454225",
@@ -4052,7 +4052,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1080/00401706.1962.10490022",
@@ -4065,7 +4065,7 @@
       "year": 1962,
       "publication_date": null,
       "venue": "Technometrics",
-      "citation_count": 1159,
+      "citation_count": 1170,
       "doi": "10.1080/00401706.1962.10490022",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4088,7 +4088,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/253262.253291",
@@ -4103,7 +4103,7 @@
       "year": 1997,
       "publication_date": null,
       "venue": "ACM SIGMOD Record",
-      "citation_count": 328,
+      "citation_count": 329,
       "doi": "10.1145/253262.253291",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4137,7 +4137,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2465351.2465355",
@@ -4178,7 +4178,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/322217.322232",
@@ -4192,7 +4192,7 @@
       "year": 1980,
       "publication_date": null,
       "venue": "Journal of the ACM",
-      "citation_count": 1523,
+      "citation_count": 1524,
       "doi": "10.1145/322217.322232",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4215,7 +4215,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/363707.363723",
@@ -4228,7 +4228,7 @@
       "year": 1965,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 635,
+      "citation_count": 636,
       "doi": "10.1145/363707.363723",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4251,7 +4251,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/253262.253274",
@@ -4301,7 +4301,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1002/spe.4380240306",
@@ -4314,7 +4314,7 @@
       "year": 1994,
       "publication_date": null,
       "venue": "Software: Practice and Experience",
-      "citation_count": 313,
+      "citation_count": 314,
       "doi": "10.1002/spe.4380240306",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4348,7 +4348,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/358841.358850",
@@ -4395,7 +4395,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/0217026",
@@ -4442,7 +4442,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.46298/dmtcs.3545",
@@ -4458,7 +4458,7 @@
       "year": 2007,
       "publication_date": null,
       "venue": "Discrete Mathematics & Theoretical Computer Science",
-      "citation_count": 840,
+      "citation_count": 842,
       "doi": "10.46298/dmtcs.3545",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4492,7 +4492,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/0022-0000(85)90041-8",
@@ -4540,7 +4540,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2452376.2452456",
@@ -4589,7 +4589,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/j.simpa.2020.100049",
@@ -4625,7 +4625,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/focs.2016.17",
@@ -4674,7 +4674,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/376284.375670",
@@ -4688,7 +4688,7 @@
       "year": 2001,
       "publication_date": null,
       "venue": "ACM SIGMOD Record",
-      "citation_count": 173,
+      "citation_count": 174,
       "doi": "10.1145/376284.375670",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4722,7 +4722,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/icde.2002.994787",
@@ -4769,7 +4769,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/543613.543615",
@@ -4809,7 +4809,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1561/9781933019604",
@@ -4845,7 +4845,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2500128",
@@ -4863,7 +4863,7 @@
       "year": 2013,
       "publication_date": null,
       "venue": "ACM Transactions on Database Systems",
-      "citation_count": 189,
+      "citation_count": 190,
       "doi": "10.1145/2500128",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4886,7 +4886,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1023/a:1009726021843",
@@ -4906,7 +4906,7 @@
       "year": 1997,
       "publication_date": null,
       "venue": "Data Mining and Knowledge Discovery",
-      "citation_count": 1840,
+      "citation_count": 1841,
       "doi": "10.1023/a:1009726021843",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4929,7 +4929,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/235968.233333",
@@ -4944,7 +4944,7 @@
       "year": 1996,
       "publication_date": null,
       "venue": "ACM SIGMOD Record",
-      "citation_count": 412,
+      "citation_count": 413,
       "doi": "10.1145/235968.233333",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -4978,7 +4978,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/978-1-4613-9323-8_11",
@@ -5014,7 +5014,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1147/rd.312.0249",
@@ -5028,7 +5028,7 @@
       "year": 1987,
       "publication_date": null,
       "venue": "IBM Journal of Research and Development",
-      "citation_count": 1496,
+      "citation_count": 1497,
       "doi": "10.1147/rd.312.0249",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5062,7 +5062,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1080/15427951.2004.10129096",
@@ -5076,7 +5076,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "Internet Mathematics",
-      "citation_count": 2183,
+      "citation_count": 2185,
       "doi": "10.1080/15427951.2004.10129096",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5099,7 +5099,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/90.851975",
@@ -5138,7 +5138,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/sequen.1997.666900",
@@ -5151,7 +5151,7 @@
       "year": 1997,
       "publication_date": null,
       "venue": "Proceedings. Compression and Complexity of SEQUENCES 1997 (Cat. No.97TB100171)",
-      "citation_count": 1605,
+      "citation_count": 1610,
       "doi": "10.1109/sequen.1997.666900",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5174,7 +5174,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/s0169-7552(97)00031-7",
@@ -5190,7 +5190,7 @@
       "year": 1997,
       "publication_date": null,
       "venue": "Computer Networks and ISDN Systems",
-      "citation_count": 1488,
+      "citation_count": 1489,
       "doi": "10.1016/s0169-7552(97)00031-7",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5213,7 +5213,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1148170.1148222",
@@ -5226,7 +5226,7 @@
       "year": 2006,
       "publication_date": null,
       "venue": "Proceedings of the 29th annual international ACM SIGIR conference on Research and development in information retrieval",
-      "citation_count": 506,
+      "citation_count": 507,
       "doi": "10.1145/1148170.1148222",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5249,7 +5249,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/509907.509965",
@@ -5262,7 +5262,7 @@
       "year": 2002,
       "publication_date": null,
       "venue": "Proceedings of the thiry-fourth annual ACM symposium on Theory of computing",
-      "citation_count": 3077,
+      "citation_count": 3085,
       "doi": "10.1145/509907.509965",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5296,7 +5296,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1242572.1242592",
@@ -5334,7 +5334,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/3-540-45022-x_67",
@@ -5370,7 +5370,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/icip.2000.899541",
@@ -5409,7 +5409,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tip.2006.881948",
@@ -5423,7 +5423,7 @@
       "year": 2006,
       "publication_date": null,
       "venue": "IEEE Transactions on Image Processing",
-      "citation_count": 414,
+      "citation_count": 415,
       "doi": "10.1109/tip.2006.881948",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5446,7 +5446,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tifs.2006.873601",
@@ -5461,7 +5461,7 @@
       "year": 2006,
       "publication_date": null,
       "venue": "IEEE Transactions on Information Forensics and Security",
-      "citation_count": 592,
+      "citation_count": 593,
       "doi": "10.1109/tifs.2006.873601",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5484,7 +5484,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2160718.2160734",
@@ -5497,7 +5497,7 @@
       "year": 2012,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 54,
+      "citation_count": 57,
       "doi": "10.1145/2160718.2160734",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5520,7 +5520,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/568271.223807",
@@ -5568,7 +5568,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1080/01621459.1969.10501049",
@@ -5582,7 +5582,7 @@
       "year": 1969,
       "publication_date": null,
       "venue": "Journal of the American Statistical Association",
-      "citation_count": 3169,
+      "citation_count": 3174,
       "doi": "10.1080/01621459.1969.10501049",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5605,7 +5605,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tkde.2007.250581",
@@ -5620,7 +5620,7 @@
       "year": 2007,
       "publication_date": null,
       "venue": "IEEE Transactions on Knowledge and Data Engineering",
-      "citation_count": 2378,
+      "citation_count": 2380,
       "doi": "10.1109/tkde.2007.250581",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5643,7 +5643,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/321796.321811",
@@ -5657,7 +5657,7 @@
       "year": 1974,
       "publication_date": null,
       "venue": "Journal of the ACM",
-      "citation_count": 3650,
+      "citation_count": 3654,
       "doi": "10.1145/321796.321811",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5680,7 +5680,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/375360.375365",
@@ -5693,7 +5693,7 @@
       "year": 2001,
       "publication_date": null,
       "venue": "ACM Computing Surveys",
-      "citation_count": 3274,
+      "citation_count": 3275,
       "doi": "10.1145/375360.375365",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5716,7 +5716,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/0304-3975(92)90143-4",
@@ -5752,7 +5752,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/mascot.2009.5366623",
@@ -5791,7 +5791,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/s0097539701398363",
@@ -5841,7 +5841,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1055558.1055598",
@@ -5855,7 +5855,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "Proceedings of the twenty-third ACM SIGMOD-SIGACT-SIGART symposium on Principles of database systems",
-      "citation_count": 401,
+      "citation_count": 402,
       "doi": "10.1145/1055558.1055598",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -5878,7 +5878,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1058150.1058158",
@@ -5929,7 +5929,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/2752939.2752940",
@@ -5990,7 +5990,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.21236/ada309412",
@@ -6027,7 +6027,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1142473.1142544",
@@ -6065,7 +6065,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/s00778-004-0147-z",
@@ -6080,7 +6080,7 @@
       "year": 2005,
       "publication_date": null,
       "venue": "The VLDB Journal",
-      "citation_count": 1325,
+      "citation_count": 1326,
       "doi": "10.1007/s00778-004-0147-z",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6103,7 +6103,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/3352063.3352135",
@@ -6141,7 +6141,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1142473.1142477",
@@ -6178,7 +6178,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1060745.1060753",
@@ -6216,7 +6216,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.2307/2333009",
@@ -6262,7 +6262,7 @@
           "generated_at": "2026-12-08T18:43:24.442186Z"
         }
       ],
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/1.9781611972771.42",
@@ -6276,7 +6276,7 @@
       "year": 2007,
       "publication_date": null,
       "venue": "Proceedings of the 2007 SIAM International Conference on Data Mining",
-      "citation_count": 2712,
+      "citation_count": 2725,
       "doi": "10.1137/1.9781611972771.42",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6299,7 +6299,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1080/01621459.2012.737745",
@@ -6314,7 +6314,7 @@
       "year": 2012,
       "publication_date": null,
       "venue": "Journal of the American Statistical Association",
-      "citation_count": 3433,
+      "citation_count": 3446,
       "doi": "10.1080/01621459.2012.737745",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6348,7 +6348,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/359545.359563",
@@ -6361,7 +6361,7 @@
       "year": 1978,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 10529,
+      "citation_count": 10534,
       "doi": "10.1145/359545.359563",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6384,7 +6384,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/63039.63045",
@@ -6431,7 +6431,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/2824032.2824076",
@@ -6454,7 +6454,7 @@
       "year": 2015,
       "publication_date": null,
       "venue": "Proceedings of the VLDB Endowment",
-      "citation_count": 1181,
+      "citation_count": 1185,
       "doi": "10.14778/2824032.2824076",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6477,7 +6477,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/1453856.1453890",
@@ -6518,7 +6518,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/2536222.2536229",
@@ -6540,7 +6540,7 @@
       "year": 2013,
       "publication_date": null,
       "venue": "Proceedings of the VLDB Endowment",
-      "citation_count": 749,
+      "citation_count": 751,
       "doi": "10.14778/2536222.2536229",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6563,7 +6563,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/258533.258660",
@@ -6581,7 +6581,7 @@
       "year": 1997,
       "publication_date": null,
       "venue": "Proceedings of the twenty-ninth annual ACM symposium on Theory of computing - STOC '97",
-      "citation_count": 2396,
+      "citation_count": 2399,
       "doi": "10.1145/258533.258660",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6615,7 +6615,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1294261.1294281",
@@ -6636,7 +6636,7 @@
       "year": 2007,
       "publication_date": null,
       "venue": "Proceedings of twenty-first ACM SIGOPS symposium on Operating systems principles",
-      "citation_count": 3589,
+      "citation_count": 3590,
       "doi": "10.1145/1294261.1294281",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6670,7 +6670,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/1.9781611975031.39",
@@ -6685,7 +6685,7 @@
       "year": 2018,
       "publication_date": null,
       "venue": "Proceedings of the Twenty-Ninth Annual ACM-SIAM Symposium on Discrete Algorithms",
-      "citation_count": 60,
+      "citation_count": 61,
       "doi": "10.1137/1.9781611975031.39",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6708,7 +6708,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/71.963420",
@@ -6721,7 +6721,7 @@
       "year": 2001,
       "publication_date": null,
       "venue": "IEEE Transactions on Parallel and Distributed Systems",
-      "citation_count": 1395,
+      "citation_count": 1396,
       "doi": "10.1109/71.963420",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6744,7 +6744,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/90.502236",
@@ -6758,7 +6758,7 @@
       "year": 1996,
       "publication_date": null,
       "venue": "IEEE/ACM Transactions on Networking",
-      "citation_count": 1461,
+      "citation_count": 1463,
       "doi": "10.1109/90.502236",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6781,7 +6781,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/s0097539795288490",
@@ -6820,7 +6820,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/129888.129894",
@@ -6857,7 +6857,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1365815.1365816",
@@ -6878,7 +6878,7 @@
       "year": 2008,
       "publication_date": null,
       "venue": "ACM Transactions on Computer Systems",
-      "citation_count": 3723,
+      "citation_count": 3724,
       "doi": "10.1145/1365815.1365816",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6912,7 +6912,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1773912.1773922",
@@ -6926,7 +6926,7 @@
       "year": 2010,
       "publication_date": null,
       "venue": "ACM SIGOPS Operating Systems Review",
-      "citation_count": 3438,
+      "citation_count": 3442,
       "doi": "10.1145/1773912.1773922",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6949,7 +6949,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/mm.2003.1196112",
@@ -6964,7 +6964,7 @@
       "year": 2003,
       "publication_date": null,
       "venue": "IEEE Micro",
-      "citation_count": 1195,
+      "citation_count": 1196,
       "doi": "10.1109/mm.2003.1196112",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -6987,7 +6987,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/1453856.1453922",
@@ -7025,7 +7025,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1327452.1327492",
@@ -7039,7 +7039,7 @@
       "year": 2008,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 21136,
+      "citation_count": 21146,
       "doi": "10.1145/1327452.1327492",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7073,7 +7073,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2934664",
@@ -7099,7 +7099,7 @@
       "year": 2016,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 3771,
+      "citation_count": 3782,
       "doi": "10.1145/2934664",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7122,7 +7122,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1272996.1273005",
@@ -7139,7 +7139,7 @@
       "year": 2007,
       "publication_date": null,
       "venue": "Proceedings of the 2nd ACM SIGOPS/EuroSys European Conference on Computer Systems 2007",
-      "citation_count": 2177,
+      "citation_count": 2175,
       "doi": "10.1145/1272996.1273005",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7173,7 +7173,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/66926.66937",
@@ -7210,7 +7210,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1807167.1807273",
@@ -7251,7 +7251,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/bf03037022",
@@ -7289,7 +7289,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/98163.98167",
@@ -7302,7 +7302,7 @@
       "year": 1990,
       "publication_date": null,
       "venue": "ACM Computing Surveys",
-      "citation_count": 2981,
+      "citation_count": 2982,
       "doi": "10.1145/98163.98167",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7325,7 +7325,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/41840.41841",
@@ -7342,7 +7342,7 @@
       "year": 1987,
       "publication_date": null,
       "venue": "Proceedings of the sixth annual ACM Symposium on Principles of distributed computing - PODC '87",
-      "citation_count": 1966,
+      "citation_count": 1968,
       "doi": "10.1145/41840.41841",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7365,7 +7365,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/235968.233330",
@@ -7404,7 +7404,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/279227.279229",
@@ -7417,7 +7417,7 @@
       "year": 1998,
       "publication_date": null,
       "venue": "ACM Transactions on Computer Systems",
-      "citation_count": 3575,
+      "citation_count": 3581,
       "doi": "10.1145/279227.279229",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7440,7 +7440,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3149.214121",
@@ -7455,7 +7455,7 @@
       "year": 1985,
       "publication_date": null,
       "venue": "Journal of the ACM",
-      "citation_count": 5550,
+      "citation_count": 5556,
       "doi": "10.1145/3149.214121",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7478,7 +7478,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3380787.3393681",
@@ -7515,7 +7515,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/226643.226647",
@@ -7529,7 +7529,7 @@
       "year": 1996,
       "publication_date": null,
       "venue": "Journal of the ACM",
-      "citation_count": 2980,
+      "citation_count": 2981,
       "doi": "10.1145/226643.226647",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7552,7 +7552,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/dsn.2002.1028914",
@@ -7567,7 +7567,7 @@
       "year": 2002,
       "publication_date": null,
       "venue": "Proceedings International Conference on Dependable Systems and Networks",
-      "citation_count": 213,
+      "citation_count": 214,
       "doi": "10.1109/dsn.2002.1028914",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7590,7 +7590,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/icdcsw.2006.83",
@@ -7627,7 +7627,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/800135.804414",
@@ -7640,7 +7640,7 @@
       "year": 1979,
       "publication_date": null,
       "venue": "Proceedings of the eleventh annual ACM symposium on Theory of computing - STOC '79",
-      "citation_count": 1581,
+      "citation_count": 1583,
       "doi": "10.1145/800135.804414",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7663,7 +7663,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3125644",
@@ -7701,7 +7701,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/1.9781611973075.76",
@@ -7716,7 +7716,7 @@
       "year": 2010,
       "publication_date": null,
       "venue": "Proceedings of the Twenty-First Annual ACM-SIAM Symposium on Discrete Algorithms",
-      "citation_count": 635,
+      "citation_count": 636,
       "doi": "10.1137/1.9781611973075.76",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7739,7 +7739,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2741948.2741964",
@@ -7757,7 +7757,7 @@
       "year": 2015,
       "publication_date": null,
       "venue": "Proceedings of the Tenth European Conference on Computer Systems",
-      "citation_count": 2203,
+      "citation_count": 2213,
       "doi": "10.1145/2741948.2741964",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -7791,7 +7791,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1755913.1755940",
@@ -7832,7 +7832,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1629575.1629601",
@@ -7873,7 +7873,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/2735508.2735514",
@@ -7916,7 +7916,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/1920841.1920853",
@@ -7966,7 +7966,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/582095.582099",
@@ -7983,7 +7983,7 @@
       "year": 1979,
       "publication_date": null,
       "venue": "Proceedings of the 1979 ACM SIGMOD international conference on Management of data - SIGMOD '79",
-      "citation_count": 2586,
+      "citation_count": 2588,
       "doi": "10.1145/582095.582099",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8017,7 +8017,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/2850583.2850594",
@@ -8035,7 +8035,7 @@
       "year": 2015,
       "publication_date": null,
       "venue": "Proceedings of the VLDB Endowment",
-      "citation_count": 1125,
+      "citation_count": 1128,
       "doi": "10.14778/2850583.2850594",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8058,7 +8058,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/275487.275492",
@@ -8071,7 +8071,7 @@
       "year": 1998,
       "publication_date": null,
       "venue": "Proceedings of the seventeenth ACM SIGACT-SIGMOD-SIGART symposium on Principles of database systems",
-      "citation_count": 819,
+      "citation_count": 820,
       "doi": "10.1145/275487.275492",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8094,7 +8094,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/128762.128764",
@@ -8131,7 +8131,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/1687553.1687564",
@@ -8175,7 +8175,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/icde.2013.6544839",
@@ -8214,7 +8214,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/3407790.3407832",
@@ -8253,7 +8253,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/42201.42205",
@@ -8291,7 +8291,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/276305.276336",
@@ -8328,7 +8328,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1376616.1376672",
@@ -8365,7 +8365,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/icde.1993.344061",
@@ -8402,7 +8402,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/320521.320530",
@@ -8439,7 +8439,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/335191.335449",
@@ -8476,7 +8476,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/32.52778",
@@ -8512,7 +8512,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/3303753.3303757",
@@ -8551,7 +8551,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1498698.1594230",
@@ -8589,7 +8589,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/348.318586",
@@ -8627,7 +8627,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/99935.99949",
@@ -8664,7 +8664,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/280277.280279",
@@ -8678,7 +8678,7 @@
       "year": 1998,
       "publication_date": null,
       "venue": "ACM Computing Surveys",
-      "citation_count": 1834,
+      "citation_count": 1835,
       "doi": "10.1145/280277.280279",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8701,7 +8701,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/170036.170081",
@@ -8739,7 +8739,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3149371",
@@ -8754,7 +8754,7 @@
       "year": 2017,
       "publication_date": null,
       "venue": "ACM Transactions on Storage",
-      "citation_count": 227,
+      "citation_count": 229,
       "doi": "10.1145/3149371",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8777,7 +8777,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1007568.1007609",
@@ -8815,7 +8815,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1994.2209",
@@ -8854,7 +8854,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/16856.16861",
@@ -8892,7 +8892,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/170036.170066",
@@ -8930,7 +8930,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/bf01386390",
@@ -8943,7 +8943,7 @@
       "year": 1959,
       "publication_date": null,
       "venue": "Numerische Mathematik",
-      "citation_count": 30623,
+      "citation_count": 30656,
       "doi": "10.1007/bf01386390",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -8966,7 +8966,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1090/qam/102435",
@@ -8979,7 +8979,7 @@
       "year": 1958,
       "publication_date": null,
       "venue": "Quarterly of Applied Mathematics",
-      "citation_count": 3774,
+      "citation_count": 3778,
       "doi": "10.1090/qam/102435",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9002,7 +9002,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/978-3-540-68552-4_24",
@@ -9018,7 +9018,7 @@
       "year": 2008,
       "publication_date": null,
       "venue": "Lecture Notes in Computer Science",
-      "citation_count": 928,
+      "citation_count": 930,
       "doi": "10.1007/978-3-540-68552-4_24",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9041,7 +9041,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/321879.321884",
@@ -9054,7 +9054,7 @@
       "year": 1975,
       "publication_date": null,
       "venue": "Journal of the ACM",
-      "citation_count": 1756,
+      "citation_count": 1758,
       "doi": "10.1145/321879.321884",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9077,7 +9077,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/364099.364331",
@@ -9114,7 +9114,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/362248.362272",
@@ -9128,7 +9128,7 @@
       "year": 1973,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 1375,
+      "citation_count": 1376,
       "doi": "10.1145/362248.362272",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9162,7 +9162,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1088/1742-5468/2008/10/p10008",
@@ -9178,7 +9178,7 @@
       "year": 2008,
       "publication_date": null,
       "venue": "Journal of Statistical Mechanics: Theory and Experiment",
-      "citation_count": 25839,
+      "citation_count": 25901,
       "doi": "10.1088/1742-5468/2008/10/p10008",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9201,7 +9201,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1073/pnas.122653799",
@@ -9215,7 +9215,7 @@
       "year": 2002,
       "publication_date": null,
       "venue": "Proceedings of the National Academy of Sciences",
-      "citation_count": 17661,
+      "citation_count": 17672,
       "doi": "10.1073/pnas.122653799",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9238,7 +9238,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1038/s41598-019-41695-z",
@@ -9253,7 +9253,7 @@
       "year": 2019,
       "publication_date": null,
       "venue": "Scientific Reports",
-      "citation_count": 7256,
+      "citation_count": 7293,
       "doi": "10.1038/s41598-019-41695-z",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9276,7 +9276,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/324133.324140",
@@ -9289,7 +9289,7 @@
       "year": 1999,
       "publication_date": null,
       "venue": "Journal of the ACM",
-      "citation_count": 9661,
+      "citation_count": 9670,
       "doi": "10.1145/324133.324140",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9312,7 +9312,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/511446.511513",
@@ -9325,7 +9325,7 @@
       "year": 2002,
       "publication_date": null,
       "venue": "Proceedings of the 11th international conference on World Wide Web",
-      "citation_count": 1989,
+      "citation_count": 1991,
       "doi": "10.1145/511446.511513",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9348,7 +9348,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/0201010",
@@ -9361,7 +9361,7 @@
       "year": 1972,
       "publication_date": null,
       "venue": "SIAM Journal on Computing",
-      "citation_count": 7970,
+      "citation_count": 7978,
       "doi": "10.1137/0201010",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9406,7 +9406,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/0204007",
@@ -9442,7 +9442,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/0898-1221(81)90008-0",
@@ -9478,7 +9478,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1090/s0002-9939-1956-0078686-7",
@@ -9491,7 +9491,7 @@
       "year": 1956,
       "publication_date": null,
       "venue": "Proceedings of the American Mathematical Society",
-      "citation_count": 6712,
+      "citation_count": 6717,
       "doi": "10.1090/s0002-9939-1956-0078686-7",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9514,7 +9514,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1002/j.1538-7305.1957.tb01515.x",
@@ -9527,7 +9527,7 @@
       "year": 1957,
       "publication_date": null,
       "venue": "Bell System Technical Journal",
-      "citation_count": 5659,
+      "citation_count": 5662,
       "doi": "10.1002/j.1538-7305.1957.tb01515.x",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9550,7 +9550,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/201019.201022",
@@ -9588,7 +9588,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/sc.2012.50",
@@ -9603,7 +9603,7 @@
       "year": 2012,
       "publication_date": null,
       "venue": "2012 International Conference for High Performance Computing, Networking, Storage and Analysis",
-      "citation_count": 519,
+      "citation_count": 520,
       "doi": "10.1109/sc.2012.50",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9626,7 +9626,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/321921.321925",
@@ -9662,7 +9662,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tpami.2004.75",
@@ -9678,7 +9678,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "citation_count": 1870,
+      "citation_count": 1871,
       "doi": "10.1109/tpami.2004.75",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9701,7 +9701,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/s10618-014-0365-y",
@@ -9716,7 +9716,7 @@
       "year": 2014,
       "publication_date": null,
       "venue": "Data Mining and Knowledge Discovery",
-      "citation_count": 2068,
+      "citation_count": 2069,
       "doi": "10.1007/s10618-014-0365-y",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9739,7 +9739,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/956750.956831",
@@ -9776,7 +9776,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/988672.988752",
@@ -9790,7 +9790,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "Proceedings of the 13th international conference on World Wide Web",
-      "citation_count": 1517,
+      "citation_count": 1518,
       "doi": "10.1145/988672.988752",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9813,7 +9813,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2517327.2442530",
@@ -9827,7 +9827,7 @@
       "year": 2013,
       "publication_date": null,
       "venue": "ACM SIGPLAN Notices",
-      "citation_count": 330,
+      "citation_count": 331,
       "doi": "10.1145/2517327.2442530",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9850,7 +9850,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1583991.1584053",
@@ -9901,7 +9901,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1807167.1807184",
@@ -9920,7 +9920,7 @@
       "year": 2010,
       "publication_date": null,
       "venue": "Proceedings of the 2010 ACM SIGMOD International Conference on Management of data",
-      "citation_count": 4215,
+      "citation_count": 4217,
       "doi": "10.1145/1807167.1807184",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9943,7 +9943,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/2212351.2212354",
@@ -9961,7 +9961,7 @@
       "year": 2012,
       "publication_date": null,
       "venue": "Proceedings of the VLDB Endowment",
-      "citation_count": 2088,
+      "citation_count": 2089,
       "doi": "10.14778/2212351.2212354",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -9984,7 +9984,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/79173.79181",
@@ -10019,7 +10019,7 @@
           "generated_at": "2026-12-08T18:43:24.442186Z"
         }
       ],
-      "last_refreshed": "2026-12-15",
+      "last_refreshed": "2026-12-18",
       "citation_source": "semantic_scholar"
     },
     {
@@ -10033,7 +10033,7 @@
       "year": 1948,
       "publication_date": null,
       "venue": "Bell System Technical Journal",
-      "citation_count": 100741,
+      "citation_count": 100956,
       "doi": "10.1002/j.1538-7305.1948.tb01338.x",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10056,7 +10056,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/214762.214771",
@@ -10071,7 +10071,7 @@
       "year": 1987,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 3426,
+      "citation_count": 3428,
       "doi": "10.1145/214762.214771",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10094,7 +10094,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tit.1977.1055714",
@@ -10108,7 +10108,7 @@
       "year": 1977,
       "publication_date": null,
       "venue": "IEEE Transactions on Information Theory",
-      "citation_count": 6481,
+      "citation_count": 6486,
       "doi": "10.1109/tit.1977.1055714",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10131,7 +10131,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tit.1978.1055934",
@@ -10145,7 +10145,7 @@
       "year": 1978,
       "publication_date": null,
       "venue": "IEEE Transactions on Information Theory",
-      "citation_count": 4061,
+      "citation_count": 4064,
       "doi": "10.1109/tit.1978.1055934",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10168,7 +10168,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1002/spe.2203",
@@ -10205,7 +10205,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tit.1975.1055349",
@@ -10218,7 +10218,7 @@
       "year": 1975,
       "publication_date": null,
       "venue": "IEEE Transactions on Information Theory",
-      "citation_count": 1399,
+      "citation_count": 1400,
       "doi": "10.1109/tit.1975.1055349",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10241,7 +10241,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1093/comjnl/42.3.193",
@@ -10277,7 +10277,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/2824032.2824078",
@@ -10330,7 +10330,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/3551793.3551852",
@@ -10368,7 +10368,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3264903",
@@ -10383,7 +10383,7 @@
       "year": 2018,
       "publication_date": null,
       "venue": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
-      "citation_count": 181,
+      "citation_count": 183,
       "doi": "10.1145/3264903",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10417,7 +10417,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/proc.1967.5493",
@@ -10431,7 +10431,7 @@
       "year": 1967,
       "publication_date": null,
       "venue": "Proceedings of the IEEE",
-      "citation_count": 211,
+      "citation_count": 212,
       "doi": "10.1109/proc.1967.5493",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10454,7 +10454,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/347059.347408",
@@ -10502,7 +10502,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/sfcs.2002.1181950",
@@ -10515,7 +10515,7 @@
       "year": 2002,
       "publication_date": null,
       "venue": "The 43rd Annual IEEE Symposium on Foundations of Computer Science, 2002. Proceedings.",
-      "citation_count": 2844,
+      "citation_count": 2848,
       "doi": "10.1109/sfcs.2002.1181950",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10538,7 +10538,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tit.2010.2054295",
@@ -10578,7 +10578,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/62044.62050",
@@ -10614,7 +10614,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/jrproc.1961.287814",
@@ -10651,7 +10651,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tcom.1982.1095369",
@@ -10687,7 +10687,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/dsn.2004.1311885",
@@ -10701,7 +10701,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "International Conference on Dependable Systems and Networks, 2004",
-      "citation_count": 508,
+      "citation_count": 509,
       "doi": "10.1109/dsn.2004.1311885",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10724,7 +10724,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/0108018",
@@ -10738,7 +10738,7 @@
       "year": 1960,
       "publication_date": null,
       "venue": "Journal of the Society for Industrial and Applied Mathematics",
-      "citation_count": 4778,
+      "citation_count": 4793,
       "doi": "10.1137/0108018",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10761,7 +10761,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1002/j.1538-7305.1950.tb00463.x",
@@ -10774,7 +10774,7 @@
       "year": 1950,
       "publication_date": null,
       "venue": "Bell System Technical Journal",
-      "citation_count": 7620,
+      "citation_count": 7637,
       "doi": "10.1002/j.1538-7305.1950.tb00463.x",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10797,7 +10797,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.7551/mitpress/4347.001.0001",
@@ -10810,7 +10810,7 @@
       "year": 1963,
       "publication_date": null,
       "venue": "",
-      "citation_count": 4978,
+      "citation_count": 4979,
       "doi": "10.7551/mitpress/4347.001.0001",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10833,7 +10833,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.17487/rfc896",
@@ -10869,7 +10869,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1142473.1142548",
@@ -10884,7 +10884,7 @@
       "year": 2006,
       "publication_date": null,
       "venue": "Proceedings of the 2006 ACM SIGMOD international conference on Management of data",
-      "citation_count": 741,
+      "citation_count": 742,
       "doi": "10.1145/1142473.1142548",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -10907,7 +10907,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1416944.1416947",
@@ -10947,7 +10947,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2492101.1555372",
@@ -10985,7 +10985,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/347059.347561",
@@ -11022,7 +11022,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/3-540-48184-2_32",
@@ -11035,7 +11035,7 @@
       "year": 1988,
       "publication_date": null,
       "venue": "Lecture Notes in Computer Science",
-      "citation_count": 2772,
+      "citation_count": 2783,
       "doi": "10.1007/3-540-48184-2_32",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11069,7 +11069,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/sp.1980.10006",
@@ -11082,7 +11082,7 @@
       "year": 1980,
       "publication_date": null,
       "venue": "1980 IEEE Symposium on Security and Privacy",
-      "citation_count": 1632,
+      "citation_count": 1635,
       "doi": "10.1109/sp.1980.10006",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11105,7 +11105,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1315245.1315318",
@@ -11124,7 +11124,7 @@
       "year": 2007,
       "publication_date": null,
       "venue": "Proceedings of the 14th ACM conference on Computer and communications security",
-      "citation_count": 3082,
+      "citation_count": 3084,
       "doi": "10.1145/1315245.1315318",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11158,7 +11158,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/0-387-34805-0_39",
@@ -11171,7 +11171,7 @@
       "year": 1990,
       "publication_date": null,
       "venue": "Lecture Notes in Computer Science",
-      "citation_count": 1125,
+      "citation_count": 1126,
       "doi": "10.1007/0-387-34805-0_39",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11194,7 +11194,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/978-3-540-25937-4_24",
@@ -11208,7 +11208,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "Lecture Notes in Computer Science",
-      "citation_count": 717,
+      "citation_count": 718,
       "doi": "10.1007/978-3-540-25937-4_24",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11231,7 +11231,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/11426639_2",
@@ -11268,7 +11268,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1315245.1315317",
@@ -11282,7 +11282,7 @@
       "year": 2007,
       "publication_date": null,
       "venue": "Proceedings of the 14th ACM conference on Computer and communications security",
-      "citation_count": 2013,
+      "citation_count": 2016,
       "doi": "10.1145/1315245.1315317",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11305,7 +11305,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.17487/rfc6962",
@@ -11320,7 +11320,7 @@
       "year": 2013,
       "publication_date": null,
       "venue": "",
-      "citation_count": 441,
+      "citation_count": 445,
       "doi": "10.17487/rfc6962",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11343,7 +11343,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tit.1976.1055638",
@@ -11357,7 +11357,7 @@
       "year": 1976,
       "publication_date": null,
       "venue": "IEEE Transactions on Information Theory",
-      "citation_count": 17767,
+      "citation_count": 17782,
       "doi": "10.1109/tit.1976.1055638",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11380,7 +11380,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.21236/ada606588",
@@ -11418,7 +11418,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/s102070100002",
@@ -11433,7 +11433,7 @@
       "year": 2001,
       "publication_date": null,
       "venue": "International Journal of Information Security",
-      "citation_count": 2612,
+      "citation_count": 2614,
       "doi": "10.1007/s102070100002",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11456,7 +11456,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1142473.1142488",
@@ -11495,7 +11495,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1149976.1149977",
@@ -11533,7 +11533,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/357172.357176",
@@ -11548,7 +11548,7 @@
       "year": 1982,
       "publication_date": null,
       "venue": "ACM Transactions on Programming Languages and Systems",
-      "citation_count": 7855,
+      "citation_count": 7868,
       "doi": "10.1145/357172.357176",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11571,7 +11571,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/571637.571640",
@@ -11585,7 +11585,7 @@
       "year": 2002,
       "publication_date": null,
       "venue": "ACM Transactions on Computer Systems",
-      "citation_count": 2984,
+      "citation_count": 2986,
       "doi": "10.1145/571637.571640",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11608,7 +11608,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3293611.3331591",
@@ -11625,7 +11625,7 @@
       "year": 2019,
       "publication_date": null,
       "venue": "Proceedings of the 2019 ACM Symposium on Principles of Distributed Computing",
-      "citation_count": 1642,
+      "citation_count": 1648,
       "doi": "10.1145/3293611.3331591",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11648,7 +11648,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tse.1983.236733",
@@ -11693,7 +11693,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/978-3-642-24550-3_29",
@@ -11709,7 +11709,7 @@
       "year": 2011,
       "publication_date": null,
       "venue": "Lecture Notes in Computer Science",
-      "citation_count": 1295,
+      "citation_count": 1302,
       "doi": "10.1007/978-3-642-24550-3_29",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11732,7 +11732,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tpami.2005.159",
@@ -11747,7 +11747,7 @@
       "year": 2005,
       "publication_date": null,
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "citation_count": 12039,
+      "citation_count": 12056,
       "doi": "10.1109/tpami.2005.159",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11770,7 +11770,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/s0004-3702(97)00043-x",
@@ -11784,7 +11784,7 @@
       "year": 1997,
       "publication_date": null,
       "venue": "Artificial Intelligence",
-      "citation_count": 10534,
+      "citation_count": 10544,
       "doi": "10.1016/s0004-3702(97)00043-x",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11807,7 +11807,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/bf01588971",
@@ -11822,7 +11822,7 @@
       "year": 1978,
       "publication_date": null,
       "venue": "Mathematical Programming",
-      "citation_count": 5874,
+      "citation_count": 5889,
       "doi": "10.1007/bf01588971",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11845,7 +11845,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1772690.1772862",
@@ -11858,7 +11858,7 @@
       "year": 2010,
       "publication_date": null,
       "venue": "Proceedings of the 19th international conference on World wide web",
-      "citation_count": 1687,
+      "citation_count": 1691,
       "doi": "10.1145/1772690.1772862",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11881,7 +11881,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.14778/2180912.2180915",
@@ -11898,7 +11898,7 @@
       "year": 2012,
       "publication_date": null,
       "venue": "Proceedings of the VLDB Endowment",
-      "citation_count": 892,
+      "citation_count": 893,
       "doi": "10.14778/2180912.2180915",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11921,7 +11921,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/235968.233324",
@@ -11936,7 +11936,7 @@
       "year": 1996,
       "publication_date": null,
       "venue": "ACM SIGMOD Record",
-      "citation_count": 2211,
+      "citation_count": 2212,
       "doi": "10.1145/235968.233324",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11959,7 +11959,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2939672.2939785",
@@ -11973,7 +11973,7 @@
       "year": 2016,
       "publication_date": null,
       "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
-      "citation_count": 80165,
+      "citation_count": 80624,
       "doi": "10.1145/2939672.2939785",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -11996,7 +11996,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1561/9781601984616",
@@ -12009,7 +12009,7 @@
       "year": 2010,
       "publication_date": null,
       "venue": "",
-      "citation_count": 3192,
+      "citation_count": 3188,
       "doi": "10.1561/9781601984616",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12032,7 +12032,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/16m1080173",
@@ -12047,7 +12047,7 @@
       "year": 2018,
       "publication_date": null,
       "venue": "SIAM Review",
-      "citation_count": 5084,
+      "citation_count": 5097,
       "doi": "10.1137/16m1080173",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12070,7 +12070,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3147.3165",
@@ -12083,7 +12083,7 @@
       "year": 1985,
       "publication_date": null,
       "venue": "ACM Transactions on Mathematical Software",
-      "citation_count": 2282,
+      "citation_count": 2285,
       "doi": "10.1145/3147.3165",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12106,7 +12106,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/j.ipl.2005.11.003",
@@ -12120,7 +12120,7 @@
       "year": 2006,
       "publication_date": null,
       "venue": "Information Processing Letters",
-      "citation_count": 484,
+      "citation_count": 486,
       "doi": "10.1016/j.ipl.2005.11.003",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12143,7 +12143,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/090771806",
@@ -12158,7 +12158,7 @@
       "year": 2011,
       "publication_date": null,
       "venue": "SIAM Review",
-      "citation_count": 5609,
+      "citation_count": 5620,
       "doi": "10.1137/090771806",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12181,7 +12181,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1080/14786440109462720",
@@ -12194,7 +12194,7 @@
       "year": 1901,
       "publication_date": null,
       "venue": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
-      "citation_count": 18169,
+      "citation_count": 18206,
       "doi": "10.1080/14786440109462720",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12217,7 +12217,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/s0022-0000(03)00025-4",
@@ -12230,7 +12230,7 @@
       "year": 2003,
       "publication_date": null,
       "venue": "Journal of Computer and System Sciences",
-      "citation_count": 1654,
+      "citation_count": 1655,
       "doi": "10.1016/s0022-0000(03)00025-4",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12253,7 +12253,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/170036.170072",
@@ -12268,7 +12268,7 @@
       "year": 1993,
       "publication_date": null,
       "venue": "ACM SIGMOD Record",
-      "citation_count": 4434,
+      "citation_count": 4435,
       "doi": "10.1145/170036.170072",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12313,7 +12313,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/335191.335372",
@@ -12328,7 +12328,7 @@
       "year": 2000,
       "publication_date": null,
       "venue": "ACM SIGMOD Record",
-      "citation_count": 3368,
+      "citation_count": 3366,
       "doi": "10.1145/335191.335372",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12362,7 +12362,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/mc.2009.263",
@@ -12377,7 +12377,7 @@
       "year": 2009,
       "publication_date": null,
       "venue": "Computer",
-      "citation_count": 14601,
+      "citation_count": 14615,
       "doi": "10.1109/mc.2009.263",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12400,7 +12400,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/371920.372071",
@@ -12416,7 +12416,7 @@
       "year": 2001,
       "publication_date": null,
       "venue": "Proceedings of the 10th international conference on World Wide Web",
-      "citation_count": 11001,
+      "citation_count": 11011,
       "doi": "10.1145/371920.372071",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12439,7 +12439,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/mic.2003.1167344",
@@ -12454,7 +12454,7 @@
       "year": 2003,
       "publication_date": null,
       "venue": "IEEE Internet Computing",
-      "citation_count": 7072,
+      "citation_count": 7077,
       "doi": "10.1109/mic.2003.1167344",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12477,7 +12477,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tpami.2010.57",
@@ -12492,7 +12492,7 @@
       "year": 2011,
       "publication_date": null,
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "citation_count": 4325,
+      "citation_count": 4335,
       "doi": "10.1109/tpami.2010.57",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12515,7 +12515,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1242572.1242591",
@@ -12553,7 +12553,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3448016.3457550",
@@ -12587,7 +12587,7 @@
       "year": 2021,
       "publication_date": null,
       "venue": "Proceedings of the 2021 International Conference on Management of Data",
-      "citation_count": 976,
+      "citation_count": 984,
       "doi": "10.1145/3448016.3457550",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12610,7 +12610,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tbdata.2019.2921572",
@@ -12625,7 +12625,7 @@
       "year": 2021,
       "publication_date": null,
       "venue": "IEEE Transactions on Big Data",
-      "citation_count": 8144,
+      "citation_count": 8172,
       "doi": "10.1109/tbdata.2019.2921572",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12648,7 +12648,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tpami.2014.2361319",
@@ -12685,7 +12685,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1214/aoms/1177729586",
@@ -12699,7 +12699,7 @@
       "year": 1951,
       "publication_date": null,
       "venue": "The Annals of Mathematical Statistics",
-      "citation_count": 13865,
+      "citation_count": 13887,
       "doi": "10.1214/aoms/1177729586",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12722,7 +12722,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/978-3-7908-2604-3_16",
@@ -12735,7 +12735,7 @@
       "year": 2010,
       "publication_date": null,
       "venue": "Proceedings of COMPSTAT'2010",
-      "citation_count": 7377,
+      "citation_count": 7385,
       "doi": "10.1007/978-3-7908-2604-3_16",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12758,7 +12758,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2487575.2488200",
@@ -12786,7 +12786,7 @@
       "year": 2013,
       "publication_date": null,
       "venue": "Proceedings of the 19th ACM SIGKDD international conference on Knowledge discovery and data mining",
-      "citation_count": 1166,
+      "citation_count": 1167,
       "doi": "10.1145/2487575.2488200",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12809,7 +12809,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/j.ijforecast.2003.09.015",
@@ -12822,7 +12822,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "International Journal of Forecasting",
-      "citation_count": 2288,
+      "citation_count": 2290,
       "doi": "10.1016/j.ijforecast.2003.09.015",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12845,7 +12845,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1080/01621459.1979.10481038",
@@ -12858,7 +12858,7 @@
       "year": 1979,
       "publication_date": null,
       "venue": "Journal of the American Statistical Association",
-      "citation_count": 13255,
+      "citation_count": 13271,
       "doi": "10.1080/01621459.1979.10481038",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12881,7 +12881,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1287/mnsc.6.3.324",
@@ -12894,7 +12894,7 @@
       "year": 1960,
       "publication_date": null,
       "venue": "Management Science",
-      "citation_count": 2984,
+      "citation_count": 2986,
       "doi": "10.1287/mnsc.6.3.324",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12917,7 +12917,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/10719839_9",
@@ -12954,7 +12954,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1541880.1541882",
@@ -12969,7 +12969,7 @@
       "year": 2009,
       "publication_date": null,
       "venue": "ACM Computing Surveys",
-      "citation_count": 16426,
+      "citation_count": 16476,
       "doi": "10.1145/1541880.1541882",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -12992,7 +12992,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3292500.3330680",
@@ -13014,7 +13014,7 @@
       "year": 2019,
       "publication_date": null,
       "venue": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
-      "citation_count": 903,
+      "citation_count": 906,
       "doi": "10.1145/3292500.3330680",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13037,7 +13037,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2783258.2788611",
@@ -13075,7 +13075,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1093/bioinformatics/btl355",
@@ -13090,7 +13090,7 @@
       "year": 2006,
       "publication_date": null,
       "venue": "Bioinformatics",
-      "citation_count": 909,
+      "citation_count": 911,
       "doi": "10.1093/bioinformatics/btl355",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13113,7 +13113,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/358841.358852",
@@ -13149,7 +13149,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/s007780050028",
@@ -13189,7 +13189,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/66926.66956",
@@ -13226,7 +13226,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tkde.2017.2740932",
@@ -13264,7 +13264,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/icde.2003.1260811",
@@ -13301,7 +13301,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1090/s0025-5718-1965-0178586-1",
@@ -13315,7 +13315,7 @@
       "year": 1965,
       "publication_date": null,
       "venue": "Mathematics of Computation",
-      "citation_count": 17561,
+      "citation_count": 17589,
       "doi": "10.1090/s0025-5718-1965-0178586-1",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13338,7 +13338,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/jproc.2004.840301",
@@ -13352,7 +13352,7 @@
       "year": 2005,
       "publication_date": null,
       "venue": "Proceedings of the IEEE",
-      "citation_count": 6009,
+      "citation_count": 6021,
       "doi": "10.1109/jproc.2004.840301",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13375,7 +13375,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2213977.2214029",
@@ -13391,7 +13391,7 @@
       "year": 2012,
       "publication_date": null,
       "venue": "Proceedings of the forty-fourth annual ACM symposium on Theory of computing",
-      "citation_count": 346,
+      "citation_count": 345,
       "doi": "10.1145/2213977.2214029",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13414,7 +13414,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/s10115-016-0987-z",
@@ -13428,7 +13428,7 @@
       "year": 2016,
       "publication_date": null,
       "venue": "Knowledge and Information Systems",
-      "citation_count": 1777,
+      "citation_count": 1779,
       "doi": "10.1007/s10115-016-0987-z",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13451,7 +13451,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/s00778-019-00555-y",
@@ -13465,7 +13465,7 @@
       "year": 2019,
       "publication_date": null,
       "venue": "The VLDB Journal",
-      "citation_count": 273,
+      "citation_count": 274,
       "doi": "10.1007/s00778-019-00555-y",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13488,7 +13488,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/321738.321743",
@@ -13502,7 +13502,7 @@
       "year": 1973,
       "publication_date": null,
       "venue": "Journal of the ACM",
-      "citation_count": 10125,
+      "citation_count": 10129,
       "doi": "10.1145/321738.321743",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13536,7 +13536,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tse.1986.6312961",
@@ -13574,7 +13574,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/263326.263344",
@@ -13611,7 +13611,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/227234.227246",
@@ -13624,7 +13624,7 @@
       "year": 1996,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 551,
+      "citation_count": 552,
       "doi": "10.1145/227234.227246",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13647,7 +13647,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/368996.369025",
@@ -13683,7 +13683,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1002/spe.4380090402",
@@ -13696,7 +13696,7 @@
       "year": 1979,
       "publication_date": null,
       "venue": "Software: Practice and Experience",
-      "citation_count": 881,
+      "citation_count": 882,
       "doi": "10.1002/spe.4380090402",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13719,7 +13719,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.2307/1909830",
@@ -13755,7 +13755,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/0304-3975(92)90135-3",
@@ -13792,7 +13792,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2038916.2038923",
@@ -13832,7 +13832,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1038/218306c0",
@@ -13868,7 +13868,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1186632.1186634",
@@ -13906,7 +13906,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/bf01584082",
@@ -13919,7 +13919,7 @@
       "year": 1971,
       "publication_date": null,
       "venue": "Mathematical Programming",
-      "citation_count": 1083,
+      "citation_count": 1085,
       "doi": "10.1007/bf01584082",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -13942,7 +13942,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2465351.2465387",
@@ -13981,7 +13981,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/324133.324234",
@@ -14018,7 +14018,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/277650.277725",
@@ -14056,7 +14056,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1073970.1073974",
@@ -14093,7 +14093,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/sffcs.1999.814600",
@@ -14109,7 +14109,7 @@
       "year": 1999,
       "publication_date": null,
       "venue": "40th Annual Symposium on Foundations of Computer Science (Cat. No.99CB37039)",
-      "citation_count": 989,
+      "citation_count": 990,
       "doi": "10.1109/sffcs.1999.814600",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14132,7 +14132,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/s007780000031",
@@ -14170,7 +14170,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/106973.106981",
@@ -14208,7 +14208,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1016/s0022-0000(74)80044-9",
@@ -14244,7 +14244,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/509907.509947",
@@ -14282,7 +14282,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/0117039",
@@ -14295,7 +14295,7 @@
       "year": 1969,
       "publication_date": null,
       "venue": "SIAM Journal on Applied Mathematics",
-      "citation_count": 2832,
+      "citation_count": 2834,
       "doi": "10.1137/0117039",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14318,7 +14318,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2517349.2522737",
@@ -14359,7 +14359,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2517349.2522716",
@@ -14398,7 +14398,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/69.846291",
@@ -14434,7 +14434,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/tkde.2004.77",
@@ -14454,7 +14454,7 @@
       "year": 2004,
       "publication_date": null,
       "venue": "IEEE Transactions on Knowledge and Data Engineering",
-      "citation_count": 1538,
+      "citation_count": 1540,
       "doi": "10.1109/tkde.2004.77",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14477,7 +14477,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1023/a:1007652502315",
@@ -14490,7 +14490,7 @@
       "year": 2001,
       "publication_date": null,
       "venue": "Machine Learning",
-      "citation_count": 2396,
+      "citation_count": 2397,
       "doi": "10.1023/a:1007652502315",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14513,7 +14513,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/bfb0014140",
@@ -14527,7 +14527,7 @@
       "year": 1996,
       "publication_date": null,
       "venue": "Lecture Notes in Computer Science",
-      "citation_count": 2961,
+      "citation_count": 2962,
       "doi": "10.1007/bfb0014140",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14550,7 +14550,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/253262.253325",
@@ -14589,7 +14589,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/253262.253327",
@@ -14638,7 +14638,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/0222058",
@@ -14652,7 +14652,7 @@
       "year": 1993,
       "publication_date": null,
       "venue": "SIAM Journal on Computing",
-      "citation_count": 2211,
+      "citation_count": 2215,
       "doi": "10.1137/0222058",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14675,7 +14675,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/1217856.1217858",
@@ -14713,7 +14713,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/3-540-48194-x_17",
@@ -14730,7 +14730,7 @@
       "year": 2001,
       "publication_date": null,
       "venue": "Lecture Notes in Computer Science",
-      "citation_count": 582,
+      "citation_count": 583,
       "doi": "10.1007/3-540-48194-x_17",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14753,7 +14753,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1137/0206024",
@@ -14768,7 +14768,7 @@
       "year": 1977,
       "publication_date": null,
       "venue": "SIAM Journal on Computing",
-      "citation_count": 3486,
+      "citation_count": 3493,
       "doi": "10.1137/0206024",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14791,7 +14791,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/359842.359859",
@@ -14805,7 +14805,7 @@
       "year": 1977,
       "publication_date": null,
       "venue": "Communications of the ACM",
-      "citation_count": 2644,
+      "citation_count": 2649,
       "doi": "10.1145/359842.359859",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14828,7 +14828,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1007/bf01206331",
@@ -14864,7 +14864,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/swat.1973.13",
@@ -14877,7 +14877,7 @@
       "year": 1973,
       "publication_date": null,
       "venue": "14th Annual Symposium on Switching and Automata Theory (swat 1973)",
-      "citation_count": 2117,
+      "citation_count": 2118,
       "doi": "10.1109/swat.1973.13",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14900,7 +14900,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/321941.321946",
@@ -14913,7 +14913,7 @@
       "year": 1976,
       "publication_date": null,
       "venue": "Journal of the ACM",
-      "citation_count": 1771,
+      "citation_count": 1772,
       "doi": "10.1145/321941.321946",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14936,7 +14936,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1126/science.1205438",
@@ -14957,7 +14957,7 @@
       "year": 2011,
       "publication_date": null,
       "venue": "Science",
-      "citation_count": 3686,
+      "citation_count": 3690,
       "doi": "10.1126/science.1205438",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -14980,7 +14980,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1214/009053607000000505",
@@ -14995,7 +14995,7 @@
       "year": 2007,
       "publication_date": null,
       "venue": "The Annals of Statistics",
-      "citation_count": 3512,
+      "citation_count": 3517,
       "doi": "10.1214/009053607000000505",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -15018,7 +15018,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/icdm.2008.17",
@@ -15033,7 +15033,7 @@
       "year": 2008,
       "publication_date": null,
       "venue": "2008 Eighth IEEE International Conference on Data Mining",
-      "citation_count": 10981,
+      "citation_count": 11045,
       "doi": "10.1109/icdm.2008.17",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -15056,7 +15056,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/335191.335388",
@@ -15072,7 +15072,7 @@
       "year": 2000,
       "publication_date": null,
       "venue": "ACM SIGMOD Record",
-      "citation_count": 3496,
+      "citation_count": 3503,
       "doi": "10.1145/335191.335388",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -15095,7 +15095,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/2133360.2133363",
@@ -15110,7 +15110,7 @@
       "year": 2012,
       "publication_date": null,
       "venue": "ACM Transactions on Knowledge Discovery from Data",
-      "citation_count": 2718,
+      "citation_count": 2727,
       "doi": "10.1145/2133360.2133363",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -15133,7 +15133,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/3068335",
@@ -15150,7 +15150,7 @@
       "year": 2017,
       "publication_date": null,
       "venue": "ACM Transactions on Database Systems",
-      "citation_count": 3757,
+      "citation_count": 3768,
       "doi": "10.1145/3068335",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -15173,7 +15173,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1145/304181.304187",
@@ -15189,7 +15189,7 @@
       "year": 1999,
       "publication_date": null,
       "venue": "ACM SIGMOD Record",
-      "citation_count": 3755,
+      "citation_count": 3761,
       "doi": "10.1145/304181.304187",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -15212,7 +15212,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1023/a:1009745219419",
@@ -15228,7 +15228,7 @@
       "year": 1998,
       "publication_date": null,
       "venue": "Data Mining and Knowledge Discovery",
-      "citation_count": 1913,
+      "citation_count": 1914,
       "doi": "10.1023/a:1009745219419",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -15251,7 +15251,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/icdm.2002.1184038",
@@ -15265,7 +15265,7 @@
       "year": 2002,
       "publication_date": null,
       "venue": "2002 IEEE International Conference on Data Mining, 2002. Proceedings.",
-      "citation_count": 2202,
+      "citation_count": 2203,
       "doi": "10.1109/icdm.2002.1184038",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -15288,7 +15288,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1126/science.298.5594.824",
@@ -15306,7 +15306,7 @@
       "year": 2002,
       "publication_date": null,
       "venue": "Science",
-      "citation_count": 8505,
+      "citation_count": 8510,
       "doi": "10.1126/science.298.5594.824",
       "arxiv_id": null,
       "semantic_scholar_id": null,
@@ -15329,7 +15329,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     },
     {
       "key": "doi:10.1109/icdm.2001.989534",
@@ -15366,7 +15366,7 @@
         }
       ],
       "citation_source": "openalex",
-      "last_refreshed": "2026-12-15"
+      "last_refreshed": "2026-12-18"
     }
   ],
   "refreshes": [
@@ -15403,7 +15403,18 @@
       "by_source": {
         "openalex": 365
       }
+    },
+    {
+      "refresh_id": "refresh-2026-12-18",
+      "refreshed_at": "2026-12-18T00:16:58.995146+00:00",
+      "papers_examined": 370,
+      "citations_updated": 205,
+      "total_citation_delta": 1887,
+      "oa_links_added": 0,
+      "by_source": {
+        "openalex": 365
+      }
     }
   ],
-  "last_refreshed_at": "2026-12-15T10:14:55.420889+00:00"
+  "last_refreshed_at": "2026-12-18T00:16:58.995146+00:00"
 }
